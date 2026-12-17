@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PolarShape",
+ "source": "ac47cb9fe5243e35cb9bf7b882fc0677d28f098b1dcf507bc2cfe5326588deb7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e8365f484a5602980ad7fe81996d6e19337c66bc1967955fbec6cc374153bf32",
+ "seconds": 30.02,
+ "imports": [
+  "PHI1Paper.PolarPrimitive"
+ ]
+}

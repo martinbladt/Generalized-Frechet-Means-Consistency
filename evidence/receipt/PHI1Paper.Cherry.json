@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Cherry",
+ "source": "f8147c40266ca8f0ecbb63f248cf1783f8187c162b1d36245e4892203d9c2edb",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "c04a254508368be3caded2b80869997df3a965645bcb4f960efb5ea85331910f",
+ "seconds": 2.0,
+ "imports": [
+  "PHI1Paper.FixedRank"
+ ]
+}

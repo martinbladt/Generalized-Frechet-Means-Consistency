@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutWindowLowerApproximation",
+ "source": "b9c2b3c9a71c0bc6548e64d2fb43b2d9a3bc6967748825d61bc5153136e69c97",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a457b8a9835ad4809f92e394c4633160b350a02feff9655cdb82259804c62596",
+ "seconds": 2.8,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutWindowLowerIntegral"
+ ]
+}

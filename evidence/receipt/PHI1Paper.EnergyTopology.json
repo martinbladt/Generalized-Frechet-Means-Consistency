@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EnergyTopology",
+ "source": "885f9b879028fa98d82d60d77f0f756061d6d90ff9548485eec73cc000ea480a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "772a1242e07bc5030b176a9b90ccda24b05cc997ae3e2aa1a1c98ae6a5e9ecc4",
+ "seconds": 38.58,
+ "imports": [
+  "PHI1Paper.EnergyHausdorff"
+ ]
+}

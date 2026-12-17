@@ -1,0 +1,9 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutNonnegativePower.lean:67:25: warning: Private declaration `powerCandidates` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutNonnegativePower.lean:68:12: warning: Private declaration `powerCandidates` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutNonnegativePower.lean:96:17: warning: Private declaration `powerCandidates` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.

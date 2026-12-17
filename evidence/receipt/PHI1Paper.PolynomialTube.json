@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.PolynomialTube",
+ "source": "3cb3491ba05ff82fefde91dc3583f5e557b77e82e22b426630b0c4bb81c33976",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "bacca1e46bfb24bd85ee8e545ff62bf0047b14313b2e61f2bd6c2b9f6de6c761",
+ "seconds": 1.81,
+ "imports": [
+  "PHI1Paper.FiniteCoordinateCompactness",
+  "PHI1Paper.QuadraticCoordinates",
+  "PHI1Paper.VaryPolynomial"
+ ]
+}

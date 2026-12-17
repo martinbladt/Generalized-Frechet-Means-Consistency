@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.LengthConverse",
+ "source": "7a4e8fdc774a88937cf02d383c4c4f4e508c02fafacb72f192b05dab539eea61",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "985787d550c9527ea0ab4ed50f8b5c049eb39261bbf9477280661d06a211c9d3",
+ "seconds": 3.47,
+ "imports": [
+  "PHI1Paper.IntegralDomination",
+  "PHI1Paper.ScalarIntermediateValue"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CutClosedConstraints",
+ "source": "cd4a8c116f5e547fe39a78636a7307666b77c5ec113004c753d30f5fa7ebc9ab",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "480653dc7d3247b64eef55da04df418c9ddcd05ef8bd49a6e37c654d9fcc0f2e",
+ "seconds": 1.73,
+ "imports": [
+  "PHI1Paper.FiniteCoordinateCompactness"
+ ]
+}

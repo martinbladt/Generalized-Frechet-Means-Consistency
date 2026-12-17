@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutFiniteIntegralSecondMoment",
+ "source": "d5803fd371a147e8b4d4096ef19bc74134a4687fb84bb336202bee8a7161d973",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f2e1f73f4b11db057e0be1c8e31e520ad8bc974323787f813f0de4008e653ba0",
+ "seconds": 3.98,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutFiniteIntegralApproximation",
+  "PHI1Paper.Native.ChoiceFreeCutMeasurableScalarOperations",
+  "PHI1Paper.Native.ChoiceFreeCutRelationalTruncation"
+ ]
+}

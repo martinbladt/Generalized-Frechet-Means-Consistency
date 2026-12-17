@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.CanonicalTreeSymmetry",
+ "source": "3f348175239c521c3e2f3cf5327d20fc6bf3a17c8b4b047eda2f7a1f19f58b7b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "19fa38ec3fbe15e749d63cb6370f6c9fc773bad9b37b6b1840bf3201d21ea364",
+ "seconds": 1.34,
+ "imports": [
+  "PHI1ACFree.AtomSymmetry",
+  "PHI1ACFree.NativeClusterCoefficients"
+ ]
+}

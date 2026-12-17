@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreePHI1TreeClusterEquivariance",
+ "source": "880e876db458ac9dd357cb944397883e12b888e642cdea1acb4ad97bcf72ced7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "49c9e577a49032c664afd5cc22fa90a221379dcabc86ee5cd6671d702760a67e",
+ "seconds": 1.62,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeMatrixBridge"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CutSupremum",
+ "source": "35d4aacbf42e971f1bc93962983b669b971a66b15c9c052447e8c9a057e961ee",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3ce6fffc3e76f4385b6ece9d3fe2fe05bfc1effd0eef3578a297b499d7ec00f9",
+ "seconds": 1.54,
+ "imports": [
+  "PHI1ACFree.CutScalars",
+  "PHI1ACFree.Native.ChoiceFreeSummableBounds"
+ ]
+}

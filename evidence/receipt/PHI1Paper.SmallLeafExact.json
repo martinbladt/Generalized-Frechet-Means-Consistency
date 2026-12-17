@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.SmallLeafExact",
+ "source": "f5299b06f34db2167ec5a85551284dbe5106dd6c6b489bc44d352323c5a73d44",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "dfce5354adbd5993644963a25ba6e583c8834d4ef61f046020af0cafbe2c3fe4",
+ "seconds": 1.56,
+ "imports": [
+  "PHI1Paper.SmallLeafProbe"
+ ]
+}

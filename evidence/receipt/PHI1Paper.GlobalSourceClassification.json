@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.GlobalSourceClassification",
+ "source": "4f11fe0b7ee7f0cac6345aeef39bc91b6abb525c46f88b2842ba51902b490c55",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "df005326a33719674944dd9551451fff1b60708bee34042e190020b782fe3852",
+ "seconds": 1.32,
+ "imports": [
+  "PHI1Paper.GlobalSourceIsometries",
+  "PHI1Paper.TreeFullSymmetry"
+ ]
+}

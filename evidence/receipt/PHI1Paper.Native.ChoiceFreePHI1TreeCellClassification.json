@@ -1,0 +1,16 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreePHI1TreeCellClassification",
+ "source": "337d641d37fe9cc36ec0ab85664efb700a62c5a0255f6e70a95356670be19e46",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "664bd0d218937a3161bc6ce6125a866bca3621520f1d9544cb3a5ab97df56b50",
+ "seconds": 2.59,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeCellAction",
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeCellRelabeling",
+  "PHI1Paper.Native.ChoiceFreePHI1TreeClusterEquivariance",
+  "PHI1Paper.Native.ChoiceFreePHI1TreeClusterIncidence",
+  "PHI1Paper.Native.ChoiceFreePHI1TreeFiniteWitnesses",
+  "PHI1Paper.Native.ChoiceFreePHI1TreePairVertices"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.CutEuclideanGram",
+ "source": "0bec4b69eab96d75bd147cdd34a9bb81130fa3b73947de57a22a5d9441b7e276",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fba57fe60043cbe17127e26359b66860e7ef82efe1373083d2d812d9951ac4f5",
+ "seconds": 1.63,
+ "imports": [
+  "PHI1ACFree.CutCoordinates",
+  "PHI1ACFree.Native.Geometry.ChoiceFreeCutEuclideanMetric"
+ ]
+}

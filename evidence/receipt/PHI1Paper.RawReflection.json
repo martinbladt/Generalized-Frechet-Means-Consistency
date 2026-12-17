@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RawReflection",
+ "source": "ee8b3396fa038a2d2431ed08c8090852ee73f22cabfce6226d8decc649f44718",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "65ddc458242d300b3a8dbf3c40ec58e471fde99b741341c68af2030298ba2cd1",
+ "seconds": 10.88,
+ "imports": [
+  "PHI1Paper.RawChange"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.MeasureTailExhaustion",
+ "source": "612d0c568788f913c76280127f87d609e5615a6a9e8540bece6e1a08718db3c7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "92ca7009c773caa7921e9b8814a1d11a32dd35019c9f37f0e40b28b266cf73a1",
+ "seconds": 1.63,
+ "imports": [
+  "PHI1Paper.MeasureExhaustion"
+ ]
+}

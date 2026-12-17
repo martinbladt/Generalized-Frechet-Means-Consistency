@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.SymmetricNeighborhoods",
+ "source": "9bcf341a2dc97a600bda8c9528fb170f83335c26322cf04767d6b238f9bddd78",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8ae99abe1cd267c4a4d6d77d8331a7aaf6466c5c6b491da51d2e141488d2e49b",
+ "seconds": 2.3,
+ "imports": [
+  "PHI1Paper.NormalNeighborhoods"
+ ]
+}

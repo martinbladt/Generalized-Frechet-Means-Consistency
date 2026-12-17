@@ -1,0 +1,2381 @@
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"PHI1Paper.CyclicEight.anchor","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.anchor
+Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) →
+  Fin (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.anchor
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.shift","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.shift
+(Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+  Equiv.{1, 1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.shift
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termC","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termC
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termC
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.isometry_of_dot","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.isometry_of_dot
+∀
+  {T :
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  (∀ (x y : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal),
+      @Eq.{1} PhiMeans.ChoiceFree.CutReal
+        (@PHI1Choice.FiniteGram.dot.{0} PhiMeans.ChoiceFree.CutReal
+          (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            PhiMeans.ChoiceFree.ConstructiveRational.instField PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) (T x) (T y))
+        (@PHI1Choice.FiniteGram.dot.{0} PhiMeans.ChoiceFree.CutReal
+          (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            PhiMeans.ChoiceFree.ConstructiveRational.instField PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) x y)) →
+    PHI1Paper.CyclicEight.Isometry T
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.isometry_of_dot
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termV_1","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termV_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termV_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"PHI1Paper.CyclicEight.anchor._proof_1","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.anchor._proof_1
+@NeZero.{0} Nat (@Zero.ofOfNat0.{0} Nat (instOfNatNat (nat_lit 0)))
+  (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+    (@OfNat.ofNat.{0} Nat (nat_lit 9) (instOfNatNat (nat_lit 9)))
+    (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.anchor._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termFour_1","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termFour_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termFour_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.shift._proof_2","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.shift._proof_2
+∀ (v x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal),
+  @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+    (@HSub.hSub.{0, 0, 0}
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+      (@instHSub.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+        (@SubNegMonoid.toSub.{0}
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+          (@AddGroup.toSubNegMonoid.{0}
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (@Pi.addGroup.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+              @AddGroupWithOne.toAddGroup.{0} PhiMeans.ChoiceFree.CutReal
+                (@Ring.toAddGroupWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                  (@CommRing.toRing.{0} PhiMeans.ChoiceFree.CutReal
+                    (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0}
+                      PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instField
+                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                      PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+                      PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))))))
+      (@HAdd.hAdd.{0, 0, 0}
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+        (@instHAdd.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+          (@AddZero.toAdd.{0}
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (@AddZeroClass.toAddZero.{0}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@AddMonoid.toAddZeroClass.{0}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@SubNegMonoid.toAddMonoid.{0}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (@AddGroup.toSubNegMonoid.{0}
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                    (@Pi.addGroup.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                      (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+                      @AddGroupWithOne.toAddGroup.{0} PhiMeans.ChoiceFree.CutReal
+                        (@Ring.toAddGroupWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                          (@CommRing.toRing.{0} PhiMeans.ChoiceFree.CutReal
+                            (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0}
+                              PhiMeans.ChoiceFree.ConstructiveRational
+                              PhiMeans.ChoiceFree.ConstructiveRational.instField
+                              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                              PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+                              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))))))))
+        x v)
+      v)
+    x
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.shift._proof_2
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.placed","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.placed
+∀ (em : ∀ (P : Prop), Or P (Not P))
+  {f :
+    PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+    ∃ U,
+      And
+        (PHI1Paper.CyclicEight.Isometry
+          (@DFunLike.coe.{1, 1, 1}
+            (Equiv.{1, 1}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (fun x => Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (@EquivLike.toFunLike.{1, 1, 1}
+              (Equiv.{1, 1}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@Equiv.instEquivLike.{1, 1}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)))
+            U))
+        (And
+          (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (@DFunLike.coe.{1, 1, 1}
+              (Equiv.{1, 1}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (fun x => Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@EquivLike.toFunLike.{1, 1, 1}
+                (Equiv.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@Equiv.instEquivLike.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)))
+              U
+              (f
+                (PHI1Paper.FourLink.mark em
+                  (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))) (nat_lit 0)
+                    (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))) ⋯ (nat_lit 0))))))
+            (@OfNat.ofNat.{0}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (nat_lit 0)
+              (@Zero.toOfNat0.{0}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+                  @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))
+          (And
+            (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@DFunLike.coe.{1, 1, 1}
+                (Equiv.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (fun x =>
+                  Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@EquivLike.toFunLike.{1, 1, 1}
+                  (Equiv.{1, 1}
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (@Equiv.instEquivLike.{1, 1}
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)))
+                U
+                (f
+                  (PHI1Paper.FourLink.mark em
+                    (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))) (nat_lit 7)
+                      (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))) ⋯ (nat_lit 7))))))
+              PHI1Paper.Shape.pole)
+            (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@DFunLike.coe.{1, 1, 1}
+                (Equiv.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (fun x =>
+                  Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@EquivLike.toFunLike.{1, 1, 1}
+                  (Equiv.{1, 1}
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (@Equiv.instEquivLike.{1, 1}
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)))
+                U
+                (f
+                  (PHI1Paper.FourLink.mark em
+                    (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))) (nat_lit 1)
+                      (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))) ⋯ (nat_lit 1))))))
+              PHI1Paper.Shape.first)))
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.placed
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termM","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termM
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termM
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___unexpand_PhiMeans_ChoiceFree_CutReal_1","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___unexpand_PhiMeans_ChoiceFree_CutReal_1
+Lean.PrettyPrinter.Unexpander
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___unexpand_PhiMeans_ChoiceFree_CutReal_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.CutEuclidean.distanceData.congr_simp","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.CutEuclidean.distanceData.congr_simp
+∀ {Q : Type u_1} [inst : Field.{u_1} Q] [inst_1 : LinearOrder.{u_1} Q]
+  [inst_2 :
+    @IsStrictOrderedRing.{u_1} Q
+      (@DivisionSemiring.toSemiring.{u_1} Q (@Semifield.toDivisionSemiring.{u_1} Q (@Field.toSemifield.{u_1} Q inst)))
+      (@SemilatticeInf.toPartialOrder.{u_1} Q
+        (@Lattice.toSemilatticeInf.{u_1} Q
+          (@DistribLattice.toLattice.{u_1} Q (@instDistribLatticeOfLinearOrder.{u_1} Q inst_1))))]
+  [inst_3 :
+    @DenselyOrdered.{u_1} Q
+      (@Preorder.toLT.{u_1} Q
+        (@PartialOrder.toPreorder.{u_1} Q
+          (@SemilatticeInf.toPartialOrder.{u_1} Q
+            (@Lattice.toSemilatticeInf.{u_1} Q
+              (@DistribLattice.toLattice.{u_1} Q (@instDistribLatticeOfLinearOrder.{u_1} Q inst_1))))))]
+  {n : Nat}
+  [inst_4 :
+    @Archimedean.{u_1} Q
+      (@Semiring.toAddCommMonoid.{u_1} Q
+        (@DivisionSemiring.toSemiring.{u_1} Q
+          (@Semifield.toDivisionSemiring.{u_1} Q (@Field.toSemifield.{u_1} Q inst))))
+      (@SemilatticeInf.toPartialOrder.{u_1} Q
+        (@Lattice.toSemilatticeInf.{u_1} Q
+          (@DistribLattice.toLattice.{u_1} Q (@instDistribLatticeOfLinearOrder.{u_1} Q inst_1))))],
+  @Eq.{u_1 + 1}
+    (@PhiMeans.ChoiceFree.DistanceData.{u_1, u_1}
+      (@PhiMeans.ChoiceFree.BracketedReal.{u_1} Q
+        (@MulZeroClass.toZero.{u_1} Q
+          (@instMulZeroClassOfSemiring.{u_1} Q
+            (@DivisionSemiring.toSemiring.{u_1} Q
+              (@Semifield.toDivisionSemiring.{u_1} Q (@Field.toSemifield.{u_1} Q inst)))))
+        (@SubNegMonoid.toSub.{u_1} Q
+          (@AddGroup.toSubNegMonoid.{u_1} Q
+            (@AddGroupWithOne.toAddGroup.{u_1} Q
+              (@Ring.toAddGroupWithOne.{u_1} Q (@DivisionRing.toRing.{u_1} Q (@Field.toDivisionRing.{u_1} Q inst))))))
+        (@Preorder.toLE.{u_1} Q
+          (@PartialOrder.toPreorder.{u_1} Q
+            (@SemilatticeInf.toPartialOrder.{u_1} Q
+              (@Lattice.toSemilatticeInf.{u_1} Q
+                (@DistribLattice.toLattice.{u_1} Q (@instDistribLatticeOfLinearOrder.{u_1} Q inst_1))))))
+        (@Preorder.toLT.{u_1} Q
+          (@PartialOrder.toPreorder.{u_1} Q
+            (@SemilatticeInf.toPartialOrder.{u_1} Q
+              (@Lattice.toSemilatticeInf.{u_1} Q
+                (@DistribLattice.toLattice.{u_1} Q (@instDistribLatticeOfLinearOrder.{u_1} Q inst_1)))))))
+      (@PhiMeans.ChoiceFree.CutEuclidean.Point.{u_1} Q inst inst_1 inst_2 inst_3 n)
+      (@PhiMeans.ChoiceFree.BracketedReal.instZero.{u_1} Q
+        (@Ring.toAddCommGroup.{u_1} Q (@DivisionRing.toRing.{u_1} Q (@Field.toDivisionRing.{u_1} Q inst))) inst_1 ⋯
+        inst_3)
+      (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{u_1} Q
+        (@Ring.toAddCommGroup.{u_1} Q (@DivisionRing.toRing.{u_1} Q (@Field.toDivisionRing.{u_1} Q inst))) inst_1 ⋯
+        inst_3)
+      (@PhiMeans.ChoiceFree.BracketedReal.instLE.{u_1} Q
+        (@Ring.toAddCommGroup.{u_1} Q (@DivisionRing.toRing.{u_1} Q (@Field.toDivisionRing.{u_1} Q inst))) inst_1))
+    (@PhiMeans.ChoiceFree.CutEuclidean.distanceData.{u_1} Q inst inst_1 inst_2 inst_3 n inst_4)
+    (@PhiMeans.ChoiceFree.CutEuclidean.distanceData.{u_1} Q inst inst_1 inst_2 inst_3 n inst_4)
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.CutEuclidean.distanceData.congr_simp
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.anchor_pairs","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.anchor_pairs
+∀ (em : ∀ (P : Prop), Or P (Not P))
+  {f :
+    PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+    @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+        (f
+          (PHI1Paper.FourLink.mark em
+            (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))) (nat_lit 0)
+              (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))) ⋯ (nat_lit 0)))))
+        (@OfNat.ofNat.{0}
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) (nat_lit 0)
+          (@Zero.toOfNat0.{0}
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+              @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))) →
+      ∀ (i j : Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))),
+        @Eq.{1} PhiMeans.ChoiceFree.CutReal
+          (@PHI1Choice.FiniteGram.dot.{0} PhiMeans.ChoiceFree.CutReal
+            (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              PhiMeans.ChoiceFree.ConstructiveRational.instField
+              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+              PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+            (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+            (f
+              (PHI1Paper.FourLink.mark em
+                (@Fin.succ (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))
+                  (PHI1Paper.CyclicEight.anchor i))))
+            (f
+              (PHI1Paper.FourLink.mark em
+                (@Fin.succ (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))
+                  (PHI1Paper.CyclicEight.anchor j)))))
+          (@PHI1ACFree.NormalizedCompletion.completion (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+            (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor i))
+            (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor j)))
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.anchor_pairs
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.shift._proof_1","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.shift._proof_1
+∀ (v x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal),
+  @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+    (@HAdd.hAdd.{0, 0, 0}
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+      (@instHAdd.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+        (@AddZero.toAdd.{0}
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+          (@AddZeroClass.toAddZero.{0}
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (@AddMonoid.toAddZeroClass.{0}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@SubNegMonoid.toAddMonoid.{0}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@AddGroup.toSubNegMonoid.{0}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (@Pi.addGroup.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                    (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+                    @AddGroupWithOne.toAddGroup.{0} PhiMeans.ChoiceFree.CutReal
+                      (@Ring.toAddGroupWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                        (@CommRing.toRing.{0} PhiMeans.ChoiceFree.CutReal
+                          (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0}
+                            PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instField
+                            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                            PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+                            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))))))))
+      (@HSub.hSub.{0, 0, 0}
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+        (@instHSub.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+          (@SubNegMonoid.toSub.{0}
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (@AddGroup.toSubNegMonoid.{0}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@Pi.addGroup.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+                @AddGroupWithOne.toAddGroup.{0} PhiMeans.ChoiceFree.CutReal
+                  (@Ring.toAddGroupWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                    (@CommRing.toRing.{0} PhiMeans.ChoiceFree.CutReal
+                      (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0}
+                        PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instField
+                        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                        PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+                        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))))))
+        x v)
+      v)
+    x
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.shift._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.instIsOrderedRingCutReal_pHI1Paper","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.instIsOrderedRingCutReal_pHI1Paper
+@IsOrderedRing.{0} PhiMeans.ChoiceFree.CutReal
+  (@CommSemiring.toSemiring.{0} PhiMeans.ChoiceFree.CutReal
+    (@CommRing.toCommSemiring.{0} PhiMeans.ChoiceFree.CutReal
+      (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        PhiMeans.ChoiceFree.ConstructiveRational.instField PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+        PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+  (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.instIsOrderedRingCutReal_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termV","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termV
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termV
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.Isometry","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.Isometry
+((Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+    Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+  Prop
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.Isometry
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termF_1","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termF_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termF_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termFour","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termFour
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termFour
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.fix_mark","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.fix_mark
+∀ (em : ∀ (P : Prop), Or P (Not P)) {i : Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))},
+  @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+      (@DFunLike.coe.{1, 1, 1} (Equiv.Perm.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+        (fun x => Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+        (@EquivLike.toFunLike.{1, 1, 1}
+          (Equiv.Perm.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+          (@Equiv.instEquivLike.{1, 1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))))
+        (PHI1Paper.FourLink.toMarks PHI1Paper.Shape.cycle) i)
+      i →
+    @Eq.{1} (PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (PHI1Paper.CyclicEight.generator (PHI1Paper.FourLink.mark em i)) (PHI1Paper.FourLink.mark em i)
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.fix_mark
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.Isometry.pairing","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.Isometry.pairing
+∀
+  {T :
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  PHI1Paper.CyclicEight.Isometry T →
+    @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+        (T
+          (@OfNat.ofNat.{0}
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (nat_lit 0)
+            (@Zero.toOfNat0.{0}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+                @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                  PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                  PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                  PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))
+        (@OfNat.ofNat.{0}
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) (nat_lit 0)
+          (@Zero.toOfNat0.{0}
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+              @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))) →
+      ∀ (x y : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal),
+        @Eq.{1} PhiMeans.ChoiceFree.CutReal
+          (@PHI1Choice.FiniteGram.dot.{0} PhiMeans.ChoiceFree.CutReal
+            (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              PhiMeans.ChoiceFree.ConstructiveRational.instField
+              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+              PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+            (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) (T x) (T y))
+          (@PHI1Choice.FiniteGram.dot.{0} PhiMeans.ChoiceFree.CutReal
+            (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              PhiMeans.ChoiceFree.ConstructiveRational.instField
+              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+              PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+            (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) x y)
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.Isometry.pairing
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___unexpand_Fin_2","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___unexpand_Fin_2
+Lean.PrettyPrinter.Unexpander
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___unexpand_Fin_2
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termC_1","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termC_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termC_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termF","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termF
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.termF
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.generator","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.generator
+PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+  PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.generator
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___unexpand_Fin_1","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___unexpand_Fin_1
+Lean.PrettyPrinter.Unexpander
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___unexpand_Fin_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.Isometry.cells","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.Isometry.cells
+∀
+  {T :
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  PHI1Paper.CyclicEight.Isometry T →
+    ∀
+      {f :
+        PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+          Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+      @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+        @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) fun d => T (f d)
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.Isometry.cells
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.anchors._proof_1","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.anchors._proof_1
+∀ (i j : Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))),
+  Or
+    (∀ (i_1 : Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))),
+      @Eq.{1} Bool
+          (@PHI1ACFree.MaskAlgebra.bit (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+            (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor i)) i_1)
+          Bool.true →
+        @Eq.{1} Bool
+            (@PHI1ACFree.MaskAlgebra.bit (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+              (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor j)) i_1)
+            Bool.true →
+          False)
+    (Or
+      (@PHI1ACFree.MaskAlgebra.Below (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+        (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor i))
+        (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor j)))
+      (@PHI1ACFree.MaskAlgebra.Below (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+        (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor j))
+        (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor i))))
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight.anchors._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"PHI1Paper.CyclicEight.anchors","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.anchors
+∀ (i j : Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))),
+  @PHI1ACFree.ClusterHeights.Compat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+    (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor i))
+    (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor j))
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.anchors
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termM_1","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termM_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightNormalization.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightNormalization___macroRules__private_PHI1Paper_EightNormalization_0_PHI1Paper_CyclicEight_termM_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.Ambient","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.Ambient
+(PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+    Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+  Prop
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.Ambient
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.normal_form","source_module":"PHI1Paper.EightNormalization"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.normal_form
+∀ (em : ∀ (P : Prop), Or P (Not P))
+  {f :
+    PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+    PHI1Paper.CyclicEight.Ambient f →
+      ∃ U,
+        And
+          (PHI1Paper.CyclicEight.Isometry
+            (@DFunLike.coe.{1, 1, 1}
+              (Equiv.{1, 1}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (fun x => Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@EquivLike.toFunLike.{1, 1, 1}
+                (Equiv.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@Equiv.instEquivLike.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)))
+              U))
+          (PHI1Paper.Shape.CyclicData em fun d =>
+            @DFunLike.coe.{1, 1, 1}
+              (Equiv.{1, 1}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (fun x => Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@EquivLike.toFunLike.{1, 1, 1}
+                (Equiv.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@Equiv.instEquivLike.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)))
+              U (f d))
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.normal_form
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.instIsOrderedRingCutReal_pHI1Paper","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.instIsOrderedRingCutReal_pHI1Paper
+@IsOrderedRing.{0} PhiMeans.ChoiceFree.CutReal
+  (@CommSemiring.toSemiring.{0} PhiMeans.ChoiceFree.CutReal
+    (@CommRing.toCommSemiring.{0} PhiMeans.ChoiceFree.CutReal
+      (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        PhiMeans.ChoiceFree.ConstructiveRational.instField PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+        PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+  (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.instIsOrderedRingCutReal_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termV","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termV
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termV
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"PHI1Paper.CyclicEight.local_failure._proof_1","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.local_failure._proof_1
+@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.local_failure._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termFour","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termFour
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termFour
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termC_1","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termC_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termC_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___unexpand_Fin_1","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___unexpand_Fin_1
+Lean.PrettyPrinter.Unexpander
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___unexpand_Fin_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.rigid","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.rigid
+(∀ (P : Prop), Or P (Not P)) →
+  ∀
+    {U :
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+    PHI1Paper.CyclicEight.Isometry U →
+      @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+          (U
+            (@OfNat.ofNat.{0}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (nat_lit 0)
+              (@Zero.toOfNat0.{0}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+                  @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))
+          (@OfNat.ofNat.{0}
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (nat_lit 0)
+            (@Zero.toOfNat0.{0}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+                @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                  PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                  PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                  PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))) →
+        @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (U PHI1Paper.Shape.pole) PHI1Paper.Shape.pole →
+          @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (U PHI1Paper.Shape.first) PHI1Paper.Shape.first →
+            @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (U PHI1Paper.Shape.rotated) PHI1Paper.Shape.rotated →
+              ∀ (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal),
+                @Eq.{1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (U x) x
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.rigid
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termF","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termF
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termF
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___unexpand_PhiMeans_ChoiceFree_CutReal_1","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___unexpand_PhiMeans_ChoiceFree_CutReal_1
+Lean.PrettyPrinter.Unexpander
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___unexpand_PhiMeans_ChoiceFree_CutReal_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termC","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termC
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termC
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.local_failure","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.local_failure
+∀ (em : ∀ (P : Prop), Or P (Not P))
+  {f :
+    PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+    PHI1Paper.CyclicEight.Ambient f →
+      ∀ {ε : PhiMeans.ChoiceFree.CutReal},
+        @LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+            (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+              (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                  PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                  PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                  PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+            (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 0)
+              (@Zero.toOfNat0.{0} PhiMeans.ChoiceFree.CutReal
+                (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                  PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                  PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                  PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+            ε →
+          ∃ x y,
+            And
+              (@Ne.{1}
+                (PHI1ACFree.SourceCentering.ProjectiveTree
+                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                x y)
+              (And
+                (@Eq.{1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (f x) (f y))
+                (And
+                  (@LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                    (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                      (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                        (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                          PhiMeans.ChoiceFree.ConstructiveRational
+                          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                    (@PHI1ACFree.SourceMetric.distance (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                      (@Subtype.val.{1}
+                        (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                        (fun d =>
+                          And
+                            (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                            (@Membership.mem.{0, 0}
+                              (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              (Set.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (@Set.instMembership.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              d))
+                        (@PHI1Paper.TreeRayPoints.star em (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                          PHI1Paper.CyclicEight.local_failure._proof_1))
+                      (@Subtype.val.{1}
+                        (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                        (fun d =>
+                          And
+                            (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                            (@Membership.mem.{0, 0}
+                              (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              (Set.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (@Set.instMembership.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              d))
+                        x))
+                    ε)
+                  (@LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                    (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                      (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                        (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                          PhiMeans.ChoiceFree.ConstructiveRational
+                          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                    (@PHI1ACFree.SourceMetric.distance (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                      (@Subtype.val.{1}
+                        (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                        (fun d =>
+                          And
+                            (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                            (@Membership.mem.{0, 0}
+                              (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              (Set.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (@Set.instMembership.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              d))
+                        (@PHI1Paper.TreeRayPoints.star em (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                          PHI1Paper.CyclicEight.local_failure._proof_1))
+                      (@Subtype.val.{1}
+                        (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                        (fun d =>
+                          And
+                            (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                            (@Membership.mem.{0, 0}
+                              (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              (Set.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (@Set.instMembership.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              d))
+                        y))
+                    ε)))
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.local_failure
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termM_1","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termM_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termM_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termFour_1","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termFour_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termFour_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___unexpand_Fin_2","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___unexpand_Fin_2
+Lean.PrettyPrinter.Unexpander
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___unexpand_Fin_2
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.Ambient.model","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.Ambient.model
+(∀ (P : Prop), Or P (Not P)) →
+  ∀ (i : PHI1Paper.CyclicEight.Case), PHI1Paper.CyclicEight.Ambient (PHI1Paper.CyclicEight.model i)
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.Ambient.model
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.classification","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.classification
+(∀ (P : Prop), Or P (Not P)) →
+  ∀
+    {f :
+      PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+    @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+      PHI1Paper.CyclicEight.Ambient f →
+        @ExistsUnique.{1} PHI1Paper.CyclicEight.Case fun i =>
+          PHI1Paper.CyclicEight.Congruent f (PHI1Paper.CyclicEight.model i)
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.classification
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termV_1","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termV_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termV_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termM","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termM
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight.termM
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.not_injective","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.not_injective
+(∀ (P : Prop), Or P (Not P)) →
+  ∀
+    {f :
+      PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+    @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+      PHI1Paper.CyclicEight.Ambient f →
+        Not
+          (@Function.Injective.{1, 1}
+            (PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) f)
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.not_injective
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.Congruent","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.Congruent
+(PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+    Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+  (PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+    Prop
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.Congruent
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.inequivalent","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.inequivalent
+(∀ (P : Prop), Or P (Not P)) →
+  ∀ {i j : PHI1Paper.CyclicEight.Case},
+    PHI1Paper.CyclicEight.Congruent (PHI1Paper.CyclicEight.model i) (PHI1Paper.CyclicEight.model j) →
+      @Eq.{1} PHI1Paper.CyclicEight.Case i j
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.inequivalent
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termF_1","source_module":"PHI1Paper.EightClassification"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termF_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightClassification.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightClassification___macroRules__private_PHI1Paper_EightClassification_0_PHI1Paper_CyclicEight_termF_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___unexpand_PhiMeans_ChoiceFree_CutReal_1","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___unexpand_PhiMeans_ChoiceFree_CutReal_1
+Lean.PrettyPrinter.Unexpander
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___unexpand_PhiMeans_ChoiceFree_CutReal_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termF_1","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termF_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termF_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___unexpand_Fin_2","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___unexpand_Fin_2
+Lean.PrettyPrinter.Unexpander
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___unexpand_Fin_2
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termM","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termM
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termM
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.impossible","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.impossible
+(∀ (P : Prop), Or P (Not P)) →
+  ∀
+    {f :
+      PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+    @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+      PHI1Paper.CyclicEight.Ambient f →
+        Not
+          (∃ J,
+            And
+              (@PHI1Paper.GeneralConeGram.PreservesFullConeCells
+                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) J)
+              (∀
+                (x :
+                  PHI1ACFree.SourceCentering.ProjectiveTree
+                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))),
+                @Eq.{1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (J
+                    (@PHI1Paper.GeneralConeGram.includeProjective
+                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) x))
+                  (f x)))
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.impossible
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termV_1","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termV_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termV_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termC","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termC
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termC
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"PHI1Paper.CyclicEight.retained._proof_1","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.retained._proof_1
+@LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.retained._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.retained","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.retained
+∀ (em : ∀ (P : Prop), Or P (Not P))
+  {f :
+    PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+    PHI1Paper.CyclicEight.Ambient f →
+      ∀ {Y : Type}
+        (J : PHI1ACFree.SourceConeMetric.ConeTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → Y)
+        (j : (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) → Y),
+        (∀
+            (x :
+              PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))),
+            @Eq.{1} Y
+              (J
+                (@PHI1Paper.GeneralConeGram.includeProjective
+                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) x))
+              (j (f x))) →
+          ∀ {ε : PhiMeans.ChoiceFree.CutReal},
+            @LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                  (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                    (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                      PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                      PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 0)
+                  (@Zero.toOfNat0.{0} PhiMeans.ChoiceFree.CutReal
+                    (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                      PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                      PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                ε →
+              ∃ x y,
+                And
+                  (@Ne.{1}
+                    (PHI1ACFree.SourceConeMetric.ConeTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                    x y)
+                  (And (@Eq.{1} Y (J x) (J y))
+                    (And
+                      (@LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                        (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                          (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                            (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                              PhiMeans.ChoiceFree.ConstructiveRational
+                              (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                  (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                              PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                        (@PHI1ACFree.SourceMetric.distance (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                          (@Subtype.val.{1}
+                            (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                            (fun d =>
+                              And
+                                (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                                (@Membership.mem.{0, 0}
+                                  (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  (Set.{0}
+                                    (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                      PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                  (@Set.instMembership.{0}
+                                    (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                      PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                  (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  d))
+                            (@PHI1Paper.TreeRayPoints.star em
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                              PHI1Paper.CyclicEight.retained._proof_1))
+                          (@Subtype.val.{1}
+                            (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                            (fun d =>
+                              @PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                            x))
+                        ε)
+                      (@LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                        (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                          (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                            (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                              PhiMeans.ChoiceFree.ConstructiveRational
+                              (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                  (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                              PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                        (@PHI1ACFree.SourceMetric.distance (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                          (@Subtype.val.{1}
+                            (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                            (fun d =>
+                              And
+                                (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                                (@Membership.mem.{0, 0}
+                                  (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  (Set.{0}
+                                    (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                      PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                  (@Set.instMembership.{0}
+                                    (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                      PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                  (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  d))
+                            (@PHI1Paper.TreeRayPoints.star em
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                              PHI1Paper.CyclicEight.retained._proof_1))
+                          (@Subtype.val.{1}
+                            (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                            (fun d =>
+                              @PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                            y))
+                        ε)))
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.retained
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termFour_1","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termFour_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termFour_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.instIsOrderedRingCutReal_pHI1Paper","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.instIsOrderedRingCutReal_pHI1Paper
+@IsOrderedRing.{0} PhiMeans.ChoiceFree.CutReal
+  (@CommSemiring.toSemiring.{0} PhiMeans.ChoiceFree.CutReal
+    (@CommRing.toCommSemiring.{0} PhiMeans.ChoiceFree.CutReal
+      (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        PhiMeans.ChoiceFree.ConstructiveRational.instField PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+        PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+  (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.instIsOrderedRingCutReal_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termV","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termV
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termV
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termC_1","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termC_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termC_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termF","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termF
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termF
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___unexpand_Fin_1","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___unexpand_Fin_1
+Lean.PrettyPrinter.Unexpander
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___unexpand_Fin_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.lifts","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN PHI1Paper.CyclicEight.lifts
+∀ (em : ∀ (P : Prop), Or P (Not P)) (i : PHI1Paper.CyclicEight.Case),
+  And
+    (Not
+      (∃ J,
+        And
+          (@PHI1Paper.GeneralConeGram.PreservesFullConeCells
+            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+            (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) J)
+          (∀
+            (x :
+              PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))),
+            @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (J
+                (@PHI1Paper.GeneralConeGram.includeProjective
+                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) x))
+              (PHI1Paper.CyclicEight.model i x))))
+    (∃ J,
+      And
+        (@PHI1Paper.GeneralConeGram.PreservesFullConeCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) J)
+        (And
+          (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → PhiMeans.ChoiceFree.CutReal)
+            (J (PHI1Paper.ConeAxis.origin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+            (@OfNat.ofNat.{0}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → PhiMeans.ChoiceFree.CutReal)
+              (nat_lit 0)
+              (@Zero.toOfNat0.{0}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → PhiMeans.ChoiceFree.CutReal)
+                (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                  (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+                  @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))
+          (And
+            (∀
+              (d :
+                PHI1ACFree.SourceCentering.ProjectiveTree
+                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))),
+              @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → PhiMeans.ChoiceFree.CutReal)
+                (J
+                  (@PHI1Paper.GeneralConeGram.includeProjective
+                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d))
+                fun i_1 =>
+                @Fin.cases.{1} (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (fun x => PhiMeans.ChoiceFree.CutReal)
+                  (@PHI1ACFree.SourceConeMetric.radialScale
+                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                    PHI1Paper.CyclicEight.retained._proof_1)
+                  (PHI1Paper.CyclicEight.model i d) i_1)
+            (And
+              (∀
+                (d :
+                  PHI1ACFree.SourceConeMetric.ConeTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))),
+                @Eq.{1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → PhiMeans.ChoiceFree.CutReal)
+                  (J
+                    (@PHI1Paper.ConeAmbientClassification.coneRelabel
+                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) PHI1Paper.Shape.cycle d))
+                  (PHI1Paper.Shape.up (J d)))
+              (And
+                (Not
+                  (@Function.Injective.{1, 1}
+                    (PHI1ACFree.SourceConeMetric.ConeTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → PhiMeans.ChoiceFree.CutReal)
+                    J))
+                (∀ (ε : PhiMeans.ChoiceFree.CutReal),
+                  @LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                      (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                        (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                          (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                            PhiMeans.ChoiceFree.ConstructiveRational
+                            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                      (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 0)
+                        (@Zero.toOfNat0.{0} PhiMeans.ChoiceFree.CutReal
+                          (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                      ε →
+                    ∃ x y,
+                      And
+                        (@Ne.{1}
+                          (PHI1ACFree.SourceConeMetric.ConeTree
+                            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                          x y)
+                        (And
+                          (@Eq.{1}
+                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+                              PhiMeans.ChoiceFree.CutReal)
+                            (J x) (J y))
+                          (And
+                            (@LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                              (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                                (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                                  (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                                    PhiMeans.ChoiceFree.ConstructiveRational
+                                    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                              (@PHI1ACFree.SourceMetric.distance
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                                (@Subtype.val.{1}
+                                  (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  (fun d =>
+                                    And
+                                      (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                        (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                                      (@Membership.mem.{0, 0}
+                                        (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                        (Set.{0}
+                                          (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                            PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                        (@Set.instMembership.{0}
+                                          (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                            PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                        (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                        d))
+                                  (@PHI1Paper.TreeRayPoints.star em
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                                    PHI1Paper.CyclicEight.retained._proof_1))
+                                (@Subtype.val.{1}
+                                  (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  (fun d =>
+                                    @PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                                  x))
+                              ε)
+                            (@LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                              (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                                (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                                  (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                                    PhiMeans.ChoiceFree.ConstructiveRational
+                                    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                              (@PHI1ACFree.SourceMetric.distance
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                                (@Subtype.val.{1}
+                                  (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  (fun d =>
+                                    And
+                                      (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                        (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                                      (@Membership.mem.{0, 0}
+                                        (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                        (Set.{0}
+                                          (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                            PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                        (@Set.instMembership.{0}
+                                          (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                            PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                        (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                        d))
+                                  (@PHI1Paper.TreeRayPoints.star em
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                                    PHI1Paper.CyclicEight.retained._proof_1))
+                                (@Subtype.val.{1}
+                                  (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  (fun d =>
+                                    @PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                                  y))
+                              ε)))))))))
+ORIGIN_TYPE_END PHI1Paper.CyclicEight.lifts
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termM_1","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termM_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight._aux_PHI1Paper_EightLifts___macroRules__private_PHI1Paper_EightLifts_0_PHI1Paper_CyclicEight_termM_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termFour","source_module":"PHI1Paper.EightLifts"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termFour
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.EightLifts.0.PHI1Paper.CyclicEight.termFour
+ORIGIN_MODULE_JSON {"declaration_count":22,"source_module":"PHI1Paper.EightClassification"}
+ORIGIN_MODULE_JSON {"declaration_count":18,"source_module":"PHI1Paper.EightLifts"}
+ORIGIN_MODULE_JSON {"declaration_count":32,"source_module":"PHI1Paper.EightNormalization"}
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.Ambient"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.Ambient
+(PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+    Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+  Prop
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.Ambient
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.Ambient.model"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.Ambient.model
+(∀ (P : Prop), Or P (Not P)) →
+  ∀ (i : PHI1Paper.CyclicEight.Case), PHI1Paper.CyclicEight.Ambient (PHI1Paper.CyclicEight.model i)
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.Ambient.model
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.Congruent"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.Congruent
+(PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+    Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+  (PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+    Prop
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.Congruent
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.Isometry"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.Isometry
+((Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+    Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+  Prop
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.Isometry
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.Isometry.cells"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.Isometry.cells
+∀
+  {T :
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  PHI1Paper.CyclicEight.Isometry T →
+    ∀
+      {f :
+        PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+          Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+      @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+        @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) fun d => T (f d)
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.Isometry.cells
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.Isometry.pairing"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.Isometry.pairing
+∀
+  {T :
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  PHI1Paper.CyclicEight.Isometry T →
+    @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+        (T
+          (@OfNat.ofNat.{0}
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (nat_lit 0)
+            (@Zero.toOfNat0.{0}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+                @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                  PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                  PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                  PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))
+        (@OfNat.ofNat.{0}
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) (nat_lit 0)
+          (@Zero.toOfNat0.{0}
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+              @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))) →
+      ∀ (x y : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal),
+        @Eq.{1} PhiMeans.ChoiceFree.CutReal
+          (@PHI1Choice.FiniteGram.dot.{0} PhiMeans.ChoiceFree.CutReal
+            (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              PhiMeans.ChoiceFree.ConstructiveRational.instField
+              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+              PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+            (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) (T x) (T y))
+          (@PHI1Choice.FiniteGram.dot.{0} PhiMeans.ChoiceFree.CutReal
+            (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              PhiMeans.ChoiceFree.ConstructiveRational.instField
+              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+              PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+            (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) x y)
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.Isometry.pairing
+ENDPOINT_JSON {"axioms":["propext"],"declaration":"PHI1Paper.CyclicEight.anchor"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.anchor
+Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))) →
+  Fin (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.anchor
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.anchor_pairs"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.anchor_pairs
+∀ (em : ∀ (P : Prop), Or P (Not P))
+  {f :
+    PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+    @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+        (f
+          (PHI1Paper.FourLink.mark em
+            (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))) (nat_lit 0)
+              (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))) ⋯ (nat_lit 0)))))
+        (@OfNat.ofNat.{0}
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) (nat_lit 0)
+          (@Zero.toOfNat0.{0}
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+              (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+              @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))) →
+      ∀ (i j : Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))),
+        @Eq.{1} PhiMeans.ChoiceFree.CutReal
+          (@PHI1Choice.FiniteGram.dot.{0} PhiMeans.ChoiceFree.CutReal
+            (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              PhiMeans.ChoiceFree.ConstructiveRational.instField
+              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+              PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+            (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+            (f
+              (PHI1Paper.FourLink.mark em
+                (@Fin.succ (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))
+                  (PHI1Paper.CyclicEight.anchor i))))
+            (f
+              (PHI1Paper.FourLink.mark em
+                (@Fin.succ (@OfNat.ofNat.{0} Nat (nat_lit 10) (instOfNatNat (nat_lit 10)))
+                  (PHI1Paper.CyclicEight.anchor j)))))
+          (@PHI1ACFree.NormalizedCompletion.completion (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+            (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor i))
+            (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor j)))
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.anchor_pairs
+ENDPOINT_JSON {"axioms":["propext"],"declaration":"PHI1Paper.CyclicEight.anchors"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.anchors
+∀ (i j : Fin (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))),
+  @PHI1ACFree.ClusterHeights.Compat (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+    (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor i))
+    (PHI1Paper.FourLink.label (PHI1Paper.CyclicEight.anchor j))
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.anchors
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.classification"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.classification
+(∀ (P : Prop), Or P (Not P)) →
+  ∀
+    {f :
+      PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+    @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+      PHI1Paper.CyclicEight.Ambient f →
+        @ExistsUnique.{1} PHI1Paper.CyclicEight.Case fun i =>
+          PHI1Paper.CyclicEight.Congruent f (PHI1Paper.CyclicEight.model i)
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.classification
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.fix_mark"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.fix_mark
+∀ (em : ∀ (P : Prop), Or P (Not P)) {i : Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))},
+  @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+      (@DFunLike.coe.{1, 1, 1} (Equiv.Perm.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))))
+        (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+        (fun x => Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+        (@EquivLike.toFunLike.{1, 1, 1}
+          (Equiv.Perm.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+          (@Equiv.instEquivLike.{1, 1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))))))
+        (PHI1Paper.FourLink.toMarks PHI1Paper.Shape.cycle) i)
+      i →
+    @Eq.{1} (PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+      (PHI1Paper.CyclicEight.generator (PHI1Paper.FourLink.mark em i)) (PHI1Paper.FourLink.mark em i)
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.fix_mark
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.generator"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.generator
+PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+  PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.generator
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.impossible"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.impossible
+(∀ (P : Prop), Or P (Not P)) →
+  ∀
+    {f :
+      PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+    @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+      PHI1Paper.CyclicEight.Ambient f →
+        Not
+          (∃ J,
+            And
+              (@PHI1Paper.GeneralConeGram.PreservesFullConeCells
+                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) J)
+              (∀
+                (x :
+                  PHI1ACFree.SourceCentering.ProjectiveTree
+                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))),
+                @Eq.{1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (J
+                    (@PHI1Paper.GeneralConeGram.includeProjective
+                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) x))
+                  (f x)))
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.impossible
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.inequivalent"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.inequivalent
+(∀ (P : Prop), Or P (Not P)) →
+  ∀ {i j : PHI1Paper.CyclicEight.Case},
+    PHI1Paper.CyclicEight.Congruent (PHI1Paper.CyclicEight.model i) (PHI1Paper.CyclicEight.model j) →
+      @Eq.{1} PHI1Paper.CyclicEight.Case i j
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.inequivalent
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.isometry_of_dot"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.isometry_of_dot
+∀
+  {T :
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  (∀ (x y : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal),
+      @Eq.{1} PhiMeans.ChoiceFree.CutReal
+        (@PHI1Choice.FiniteGram.dot.{0} PhiMeans.ChoiceFree.CutReal
+          (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            PhiMeans.ChoiceFree.ConstructiveRational.instField PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) (T x) (T y))
+        (@PHI1Choice.FiniteGram.dot.{0} PhiMeans.ChoiceFree.CutReal
+          (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            PhiMeans.ChoiceFree.ConstructiveRational.instField PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+          (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) x y)) →
+    PHI1Paper.CyclicEight.Isometry T
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.isometry_of_dot
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.lifts"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.lifts
+∀ (em : ∀ (P : Prop), Or P (Not P)) (i : PHI1Paper.CyclicEight.Case),
+  And
+    (Not
+      (∃ J,
+        And
+          (@PHI1Paper.GeneralConeGram.PreservesFullConeCells
+            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+            (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) J)
+          (∀
+            (x :
+              PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))),
+            @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (J
+                (@PHI1Paper.GeneralConeGram.includeProjective
+                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) x))
+              (PHI1Paper.CyclicEight.model i x))))
+    (∃ J,
+      And
+        (@PHI1Paper.GeneralConeGram.PreservesFullConeCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) J)
+        (And
+          (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → PhiMeans.ChoiceFree.CutReal)
+            (J (PHI1Paper.ConeAxis.origin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+            (@OfNat.ofNat.{0}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → PhiMeans.ChoiceFree.CutReal)
+              (nat_lit 0)
+              (@Zero.toOfNat0.{0}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → PhiMeans.ChoiceFree.CutReal)
+                (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                  (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+                  @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))
+          (And
+            (∀
+              (d :
+                PHI1ACFree.SourceCentering.ProjectiveTree
+                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))),
+              @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → PhiMeans.ChoiceFree.CutReal)
+                (J
+                  (@PHI1Paper.GeneralConeGram.includeProjective
+                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d))
+                fun i_1 =>
+                @Fin.cases.{1} (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))
+                  (fun x => PhiMeans.ChoiceFree.CutReal)
+                  (@PHI1ACFree.SourceConeMetric.radialScale
+                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                    PHI1Paper.CyclicEight.retained._proof_1)
+                  (PHI1Paper.CyclicEight.model i d) i_1)
+            (And
+              (∀
+                (d :
+                  PHI1ACFree.SourceConeMetric.ConeTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))),
+                @Eq.{1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → PhiMeans.ChoiceFree.CutReal)
+                  (J
+                    (@PHI1Paper.ConeAmbientClassification.coneRelabel
+                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) PHI1Paper.Shape.cycle d))
+                  (PHI1Paper.Shape.up (J d)))
+              (And
+                (Not
+                  (@Function.Injective.{1, 1}
+                    (PHI1ACFree.SourceConeMetric.ConeTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → PhiMeans.ChoiceFree.CutReal)
+                    J))
+                (∀ (ε : PhiMeans.ChoiceFree.CutReal),
+                  @LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                      (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                        (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                          (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                            PhiMeans.ChoiceFree.ConstructiveRational
+                            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                      (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 0)
+                        (@Zero.toOfNat0.{0} PhiMeans.ChoiceFree.CutReal
+                          (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                      ε →
+                    ∃ x y,
+                      And
+                        (@Ne.{1}
+                          (PHI1ACFree.SourceConeMetric.ConeTree
+                            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                          x y)
+                        (And
+                          (@Eq.{1}
+                            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+                              PhiMeans.ChoiceFree.CutReal)
+                            (J x) (J y))
+                          (And
+                            (@LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                              (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                                (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                                  (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                                    PhiMeans.ChoiceFree.ConstructiveRational
+                                    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                              (@PHI1ACFree.SourceMetric.distance
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                                (@Subtype.val.{1}
+                                  (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  (fun d =>
+                                    And
+                                      (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                        (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                                      (@Membership.mem.{0, 0}
+                                        (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                        (Set.{0}
+                                          (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                            PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                        (@Set.instMembership.{0}
+                                          (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                            PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                        (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                        d))
+                                  (@PHI1Paper.TreeRayPoints.star em
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                                    PHI1Paper.CyclicEight.retained._proof_1))
+                                (@Subtype.val.{1}
+                                  (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  (fun d =>
+                                    @PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                                  x))
+                              ε)
+                            (@LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                              (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                                (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                                  (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                                    PhiMeans.ChoiceFree.ConstructiveRational
+                                    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                              (@PHI1ACFree.SourceMetric.distance
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                                (@Subtype.val.{1}
+                                  (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  (fun d =>
+                                    And
+                                      (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                        (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                                      (@Membership.mem.{0, 0}
+                                        (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                        (Set.{0}
+                                          (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                            PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                        (@Set.instMembership.{0}
+                                          (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                            PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                            (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                        (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                        d))
+                                  (@PHI1Paper.TreeRayPoints.star em
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                                    PHI1Paper.CyclicEight.retained._proof_1))
+                                (@Subtype.val.{1}
+                                  (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  (fun d =>
+                                    @PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                                  y))
+                              ε)))))))))
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.lifts
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.local_failure"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.local_failure
+∀ (em : ∀ (P : Prop), Or P (Not P))
+  {f :
+    PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+    PHI1Paper.CyclicEight.Ambient f →
+      ∀ {ε : PhiMeans.ChoiceFree.CutReal},
+        @LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+            (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+              (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                  PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                  PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                  PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+            (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 0)
+              (@Zero.toOfNat0.{0} PhiMeans.ChoiceFree.CutReal
+                (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                  PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                  PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                  PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+            ε →
+          ∃ x y,
+            And
+              (@Ne.{1}
+                (PHI1ACFree.SourceCentering.ProjectiveTree
+                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                x y)
+              (And
+                (@Eq.{1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (f x) (f y))
+                (And
+                  (@LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                    (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                      (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                        (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                          PhiMeans.ChoiceFree.ConstructiveRational
+                          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                    (@PHI1ACFree.SourceMetric.distance (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                      (@Subtype.val.{1}
+                        (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                        (fun d =>
+                          And
+                            (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                            (@Membership.mem.{0, 0}
+                              (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              (Set.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (@Set.instMembership.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              d))
+                        (@PHI1Paper.TreeRayPoints.star em (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                          PHI1Paper.CyclicEight.local_failure._proof_1))
+                      (@Subtype.val.{1}
+                        (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                        (fun d =>
+                          And
+                            (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                            (@Membership.mem.{0, 0}
+                              (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              (Set.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (@Set.instMembership.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              d))
+                        x))
+                    ε)
+                  (@LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                    (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                      (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                        (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                          PhiMeans.ChoiceFree.ConstructiveRational
+                          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                    (@PHI1ACFree.SourceMetric.distance (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                      (@Subtype.val.{1}
+                        (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                        (fun d =>
+                          And
+                            (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                            (@Membership.mem.{0, 0}
+                              (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              (Set.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (@Set.instMembership.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              d))
+                        (@PHI1Paper.TreeRayPoints.star em (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                          PHI1Paper.CyclicEight.local_failure._proof_1))
+                      (@Subtype.val.{1}
+                        (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                          (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                        (fun d =>
+                          And
+                            (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                            (@Membership.mem.{0, 0}
+                              (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              (Set.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (@Set.instMembership.{0}
+                                (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                  PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                              (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                              d))
+                        y))
+                    ε)))
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.local_failure
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.normal_form"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.normal_form
+∀ (em : ∀ (P : Prop), Or P (Not P))
+  {f :
+    PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+    PHI1Paper.CyclicEight.Ambient f →
+      ∃ U,
+        And
+          (PHI1Paper.CyclicEight.Isometry
+            (@DFunLike.coe.{1, 1, 1}
+              (Equiv.{1, 1}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (fun x => Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@EquivLike.toFunLike.{1, 1, 1}
+                (Equiv.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@Equiv.instEquivLike.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)))
+              U))
+          (PHI1Paper.Shape.CyclicData em fun d =>
+            @DFunLike.coe.{1, 1, 1}
+              (Equiv.{1, 1}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (fun x => Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@EquivLike.toFunLike.{1, 1, 1}
+                (Equiv.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@Equiv.instEquivLike.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)))
+              U (f d))
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.normal_form
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.not_injective"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.not_injective
+(∀ (P : Prop), Or P (Not P)) →
+  ∀
+    {f :
+      PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+    @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+        (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+      PHI1Paper.CyclicEight.Ambient f →
+        Not
+          (@Function.Injective.{1, 1}
+            (PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) f)
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.not_injective
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.placed"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.placed
+∀ (em : ∀ (P : Prop), Or P (Not P))
+  {f :
+    PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+    ∃ U,
+      And
+        (PHI1Paper.CyclicEight.Isometry
+          (@DFunLike.coe.{1, 1, 1}
+            (Equiv.{1, 1}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (fun x => Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (@EquivLike.toFunLike.{1, 1, 1}
+              (Equiv.{1, 1}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@Equiv.instEquivLike.{1, 1}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)))
+            U))
+        (And
+          (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (@DFunLike.coe.{1, 1, 1}
+              (Equiv.{1, 1}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (fun x => Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@EquivLike.toFunLike.{1, 1, 1}
+                (Equiv.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@Equiv.instEquivLike.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)))
+              U
+              (f
+                (PHI1Paper.FourLink.mark em
+                  (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))) (nat_lit 0)
+                    (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))) ⋯ (nat_lit 0))))))
+            (@OfNat.ofNat.{0}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (nat_lit 0)
+              (@Zero.toOfNat0.{0}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+                  @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))
+          (And
+            (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@DFunLike.coe.{1, 1, 1}
+                (Equiv.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (fun x =>
+                  Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@EquivLike.toFunLike.{1, 1, 1}
+                  (Equiv.{1, 1}
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (@Equiv.instEquivLike.{1, 1}
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)))
+                U
+                (f
+                  (PHI1Paper.FourLink.mark em
+                    (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))) (nat_lit 7)
+                      (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))) ⋯ (nat_lit 7))))))
+              PHI1Paper.Shape.pole)
+            (@Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@DFunLike.coe.{1, 1, 1}
+                (Equiv.{1, 1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (fun x =>
+                  Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@EquivLike.toFunLike.{1, 1, 1}
+                  (Equiv.{1, 1}
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal))
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (@Equiv.instEquivLike.{1, 1}
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)))
+                U
+                (f
+                  (PHI1Paper.FourLink.mark em
+                    (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11)))) (nat_lit 1)
+                      (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 11) (instOfNatNat (nat_lit 11))) ⋯ (nat_lit 1))))))
+              PHI1Paper.Shape.first)))
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.placed
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.retained"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.retained
+∀ (em : ∀ (P : Prop), Or P (Not P))
+  {f :
+    PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) →
+      Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+  @PHI1Paper.GeneralTreeGram.PreservesFullCells (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+      (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) f →
+    PHI1Paper.CyclicEight.Ambient f →
+      ∀ {Y : Type}
+        (J : PHI1ACFree.SourceConeMetric.ConeTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) → Y)
+        (j : (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) → Y),
+        (∀
+            (x :
+              PHI1ACFree.SourceCentering.ProjectiveTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))),
+            @Eq.{1} Y
+              (J
+                (@PHI1Paper.GeneralConeGram.includeProjective
+                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) x))
+              (j (f x))) →
+          ∀ {ε : PhiMeans.ChoiceFree.CutReal},
+            @LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                  (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                    (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                      PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                      PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 0)
+                  (@Zero.toOfNat0.{0} PhiMeans.ChoiceFree.CutReal
+                    (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                      PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                      PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                ε →
+              ∃ x y,
+                And
+                  (@Ne.{1}
+                    (PHI1ACFree.SourceConeMetric.ConeTree (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                    x y)
+                  (And (@Eq.{1} Y (J x) (J y))
+                    (And
+                      (@LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                        (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                          (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                            (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                              PhiMeans.ChoiceFree.ConstructiveRational
+                              (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                  (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                              PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                        (@PHI1ACFree.SourceMetric.distance (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                          (@Subtype.val.{1}
+                            (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                            (fun d =>
+                              And
+                                (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                                (@Membership.mem.{0, 0}
+                                  (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  (Set.{0}
+                                    (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                      PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                  (@Set.instMembership.{0}
+                                    (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                      PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                  (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  d))
+                            (@PHI1Paper.TreeRayPoints.star em
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                              PHI1Paper.CyclicEight.retained._proof_1))
+                          (@Subtype.val.{1}
+                            (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                            (fun d =>
+                              @PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                            x))
+                        ε)
+                      (@LT.lt.{0} PhiMeans.ChoiceFree.CutReal
+                        (@Preorder.toLT.{0} PhiMeans.ChoiceFree.CutReal
+                          (@PartialOrder.toPreorder.{0} PhiMeans.ChoiceFree.CutReal
+                            (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0}
+                              PhiMeans.ChoiceFree.ConstructiveRational
+                              (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                  (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                    PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                              PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                        (@PHI1ACFree.SourceMetric.distance (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                          (@Subtype.val.{1}
+                            (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                            (fun d =>
+                              And
+                                (@PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                                (@Membership.mem.{0, 0}
+                                  (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  (Set.{0}
+                                    (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                      PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                  (@Set.instMembership.{0}
+                                    (PhiMeans.ChoiceFree.TreeClusterGeometry.Matrix.{0}
+                                      PhiMeans.ChoiceFree.TreeClusterGeometry.C
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))))
+                                  (PhiMeans.ChoiceFree.TreeClusterGeometry.projectiveSlice
+                                    (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                                  d))
+                            (@PHI1Paper.TreeRayPoints.star em
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4)))
+                              PHI1Paper.CyclicEight.retained._proof_1))
+                          (@Subtype.val.{1}
+                            (PHI1ACFree.SourceCentering.Matrix.{0} PhiMeans.ChoiceFree.CutReal
+                              (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))))
+                            (fun d =>
+                              @PhiMeans.ChoiceFree.TreeClusterGeometry.IsUltrametric
+                                (@OfNat.ofNat.{0} Nat (nat_lit 4) (instOfNatNat (nat_lit 4))) d)
+                            y))
+                        ε)))
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.retained
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.rigid"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.rigid
+(∀ (P : Prop), Or P (Not P)) →
+  ∀
+    {U :
+      (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+        Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal},
+    PHI1Paper.CyclicEight.Isometry U →
+      @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+          (U
+            (@OfNat.ofNat.{0}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (nat_lit 0)
+              (@Zero.toOfNat0.{0}
+                (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                  (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+                  @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))
+          (@OfNat.ofNat.{0}
+            (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (nat_lit 0)
+            (@Zero.toOfNat0.{0}
+              (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (@Pi.instZero.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))))
+                (fun a => PhiMeans.ChoiceFree.CutReal) fun i =>
+                @PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                  PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                  PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                  PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))) →
+        @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+            (U PHI1Paper.Shape.pole) PHI1Paper.Shape.pole →
+          @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+              (U PHI1Paper.Shape.first) PHI1Paper.Shape.first →
+            @Eq.{1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                (U PHI1Paper.Shape.rotated) PHI1Paper.Shape.rotated →
+              ∀ (x : Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal),
+                @Eq.{1}
+                  (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+                  (U x) x
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.rigid
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PHI1Paper.CyclicEight.shift"}
+ENDPOINT_TYPE_BEGIN PHI1Paper.CyclicEight.shift
+(Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal) →
+  Equiv.{1, 1} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+    (Fin (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3))) → PhiMeans.ChoiceFree.CutReal)
+ENDPOINT_TYPE_END PHI1Paper.CyclicEight.shift
+PHI1_CONTINUATION_AUDIT_PASSED PHI1Paper.Audits.DeltaAmbient10
+PHI1_AUDIT_ENGINE_STARTED PHI1Paper.Audits.DeltaAmbient10

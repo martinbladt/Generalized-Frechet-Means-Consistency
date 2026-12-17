@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.DiagonalBudget",
+ "source": "d03aba44556e4ae7551344bb50e88575f2a29287b0224b4678432826a317580b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "091700f39606eeb6f5f3678c5a55380a99c85222629ac4a95adbacd0db95cc94",
+ "seconds": 2.66,
+ "imports": [
+  "PHI1Paper.CatalogGrid"
+ ]
+}

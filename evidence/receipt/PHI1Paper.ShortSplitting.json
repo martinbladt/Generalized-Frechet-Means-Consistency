@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ShortSplitting",
+ "source": "c0b6b591ef2f39c44fa60879c91b1f5ed77af2ac183f1fb19d61c30bfb6094ec",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "89b7ebaa83ecac190ed1698f17e2fb3fd5ec262cbcc94866b8b7f9552817d5e8",
+ "seconds": 2.15,
+ "imports": [
+  "PHI1Paper.NormalAtlas"
+ ]
+}

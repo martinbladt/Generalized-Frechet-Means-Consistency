@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutFiniteAtomicIntegral",
+ "source": "6867272b1f4d1659c2b774a155f1bd3c86a1a3e22a77ae59523a49366df5d884",
+ "code": 0,
+ "log": "e9ab8e9e1d8fcee6378a273131cee7800c55a9a46a3d8561027e8f9a349dd11f",
+ "olean": "33c2d0df9ef74f18545a62d706682e4bc7a8d589c018bc538c11546c5db6cc44",
+ "seconds": 2.86,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutExtendedEquivariance",
+  "PHI1Paper.Native.ChoiceFreeCutMeasureFiniteGluing",
+  "PHI1Paper.Native.ChoiceFreeCutRelationalSimple"
+ ]
+}

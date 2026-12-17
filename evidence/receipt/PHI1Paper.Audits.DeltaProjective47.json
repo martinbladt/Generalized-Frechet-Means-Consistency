@@ -1,0 +1,20 @@
+{
+ "module": "PHI1Paper.Audits.DeltaProjective47",
+ "source": "8e5639a2b6f46597141848c40fe2f91d030d1256ddc28af058e5008de7859605",
+ "code": 0,
+ "log": "24e5cc4cb2fd127e33325a83898716a20b690b902e646690fa47a60f3130fd31",
+ "olean": "9dce88bf582fcce14306d064d741cf843fffd240c5e7a32fefea29cc44983df4",
+ "seconds": 17.68,
+ "imports": [
+  "CutLocus47.ProjectiveAmbient",
+  "CutLocus47.ProjectiveConcrete",
+  "CutLocus47.ProjectiveMaps",
+  "CutLocus47.ProjectiveNoChoice",
+  "CutLocus47.ProjectiveOrder",
+  "CutLocus47.ProjectiveOscillator",
+  "CutLocus47.ProjectiveReal",
+  "CutLocus47.ProjectiveScalar",
+  "CutLocus47.ProjectiveSymmetry",
+  "PHI1ACFree.Audits.Engine"
+ ]
+}

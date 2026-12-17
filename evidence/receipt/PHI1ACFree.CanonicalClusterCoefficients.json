@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.CanonicalClusterCoefficients",
+ "source": "aa018a33c1910327762c20c42d66dac3d1a9d262cb57cf2814185388012b91eb",
+ "code": 0,
+ "log": "6d860dc1f8c11e2e9da92348888c7c6438ec6af748c3afe04e96816bcf88cb5a",
+ "olean": "3a1241fd977fa5520293afeeffa4da8f65bfc8d254f63385179671c07e424d60",
+ "seconds": 1.87,
+ "imports": [
+  "PHI1ACFree.ClusterCoefficientAlgebra"
+ ]
+}

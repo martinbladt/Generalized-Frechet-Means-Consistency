@@ -1,0 +1,17 @@
+{
+ "module": "PHI1Paper.Audits.BridgeLayer17",
+ "source": "0132f7f3db08567bbf06e5eb190c2ceec5a073d0c749b99e86fa4ddaa7bd2fae",
+ "code": 0,
+ "log": "e078d57fcc040e3230451662de707f7c1b42d53d2f0428de0d63df1b4534fd64",
+ "olean": "c0cd7646652d422ccdc52e3480ae7bfdb21aa98b740efac243cc5117d3a9070b",
+ "seconds": 1.55,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.BridgeDiametro",
+  "PHI1Paper.BridgeMeasure",
+  "PHI1Paper.BridgeMetric",
+  "PHI1Paper.BridgeRat",
+  "PHI1Paper.BridgeReal",
+  "PHI1Paper.BridgeSampling"
+ ]
+}

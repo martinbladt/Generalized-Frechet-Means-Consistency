@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreePHI1UniformFiniteIntegral",
+ "source": "35753c52022937242a846a50e33472f2908e653168ffe576b948949ca5280dd1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "5a896b9749073d74d6da5155900f45f2f39daee657035ae78770408e4654a7c1",
+ "seconds": 2.52,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutCompleteProbabilityUniform",
+  "PHI1Paper.Native.ChoiceFreeCutFiniteIntegralSLLN",
+  "PHI1Paper.Native.ChoiceFreeCutRationalAveragePresentation"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LossClassAlgebra",
+ "source": "7fab2064f64fff234e1d61bd2afd0aade2d699b52a72068f4b3c50d30ea0bf64",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a671620ffbfb1305da13ebc705f3f5ec839f2a83fed2d2147763b4a42858fcda",
+ "seconds": 2.42,
+ "imports": [
+  "PHI1Paper.Population"
+ ]
+}

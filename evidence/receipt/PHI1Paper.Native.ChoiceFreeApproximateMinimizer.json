@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeApproximateMinimizer",
+ "source": "9ac01a6a19445e2b220afc0364935a4e9b4df990ed01847cedb791b72fb1ea52",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2490d2b6689df4936f0e548b0aa9173d1e3771a81e9128c04a934784cb57ad1e",
+ "seconds": 1.81,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutDistance"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LinkCrossing",
+ "source": "f5b37cd21a4a4966ecae6ca60a786e2683d532e8214c82e809df06bf2c4bcc52",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "18f7ec00fd136fca9c571f3eb49571c538156b1d4f3b270cd4390253af65c203",
+ "seconds": 1.79,
+ "imports": [
+  "PHI1Paper.LinkHeight"
+ ]
+}

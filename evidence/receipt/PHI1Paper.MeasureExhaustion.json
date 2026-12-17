@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.MeasureExhaustion",
+ "source": "0b2847c2a92c837f1e4f2889a11262b2e7fff8b82fb8ab6348fe52e41ef01309",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "61d986dc815a7f6402a839b3469a00077eefb4488ec7881fbe0dd4a5999511fb",
+ "seconds": 1.59,
+ "imports": [
+  "PHI1Paper.LossElementary",
+  "PHI1Paper.Native.ChoiceFreeCutMeasureLimitsOfEM"
+ ]
+}

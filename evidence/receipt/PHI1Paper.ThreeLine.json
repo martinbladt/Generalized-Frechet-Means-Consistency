@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ThreeLine",
+ "source": "c5e022b8975cc85045e9e492baff99c730493934982e950ec8e21f5b344e7709",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "395e99247e34c879975d5c2ef897feac8ec5b5eee258ae03b47df6ed101ab271",
+ "seconds": 2.03,
+ "imports": [
+  "PHI1Paper.FixedRank"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeInverseCutExtension",
+ "source": "a4ef818c042accfb2aa68de4c4d82a8c56c54bde4c115c362efb8100c4f43f59",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "45b8d5d540e1bc4f893f9501c0b59a0b25b53f68305a6d3e3ad47d7e6994b89e",
+ "seconds": 2.45,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeMonotoneCutExtension"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.IsolatedSymmetries",
+ "source": "7c499c4d8f3292423026f9cef7b8b8a373779dc7d0d80b6949d27dd332c85f43",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "05c3a500e61ba7d198e60bf91393ac4f4c9ea71565505f4d7db970fe11a377c6",
+ "seconds": 2.93,
+ "imports": [
+  "PHI1Paper.NormalAtlas"
+ ]
+}

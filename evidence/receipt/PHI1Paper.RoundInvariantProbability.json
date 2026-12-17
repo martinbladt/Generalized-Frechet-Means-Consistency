@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.RoundInvariantProbability",
+ "source": "5dcbb97214e9d0f061dd5786df6b2382c500294aa75d22418c566929a1fb011a",
+ "code": 0,
+ "log": "b8cb595be5a63f5ef4f503997117e0f2e9c4377324bb792d2716a5a44e01bf2c",
+ "olean": "31a1cbe492cb99e9e852bc3ccdf26ce1104f27bc82eb080204d66093599e1f3a",
+ "seconds": 2.44,
+ "imports": [
+  "PHI1Paper.RadialSquareSupport",
+  "PHI1Paper.SpherePolarAlgebra"
+ ]
+}

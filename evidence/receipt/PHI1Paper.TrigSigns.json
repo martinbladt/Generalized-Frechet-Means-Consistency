@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TrigSigns",
+ "source": "4fe41c21f3b79980ab1d66e428f3eb4ca090f402be7a9195593dcf271fc65a77",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2096ad44f84d175c9aea75c233977c999a3ed8df442420fff2389553249fdf20",
+ "seconds": 29.57,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutScaleBalance",
+  "PHI1Paper.TrigTaylor"
+ ]
+}

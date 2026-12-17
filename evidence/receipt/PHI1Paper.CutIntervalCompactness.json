@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CutIntervalCompactness",
+ "source": "f81dfad391d01d3aae41a0cd00884e11a38769fcdf8ab172715178d5a7edab8e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "69a876bd3d64e4d59b4a579608f7019c97404e2822f532cadb3e99af42a1e8d8",
+ "seconds": 1.56,
+ "imports": [
+  "PHI1ACFree.CompactMinimum",
+  "PHI1Paper.CutSupremum"
+ ]
+}

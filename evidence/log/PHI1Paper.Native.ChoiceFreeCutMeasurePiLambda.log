@@ -1,0 +1,10 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutMeasurePiLambda.lean:55:0: warning: Definition `PhiMeans.ChoiceFree.MeasureUniqueness.generatedMeasurableSpace` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutMeasurePiLambda.lean:85:4: warning: 'change D (A ∩ univ)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutMeasurePiLambda.lean:90:4: warning: 'change D (A ∩ (E \ F))' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutMeasurePiLambda.lean:94:4: warning: 'change D (A ∩ (⋃ n, f n))' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EnergyChord",
+ "source": "4aaa9d5408aaf6d4b97be5c9aa5f9437f154c69adef9f0c3faec86a78519741e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9a2113c013b466e6f0f3f9943d8ecd811717cf9a8571d51ff6610d2a368f314b",
+ "seconds": 23.87,
+ "imports": [
+  "PHI1Paper.EnergyBase"
+ ]
+}

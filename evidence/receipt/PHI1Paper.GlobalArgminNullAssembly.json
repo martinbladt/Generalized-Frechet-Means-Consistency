@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.GlobalArgminNullAssembly",
+ "source": "b5560a68b30d1a528fbe39b691b06df5f80d41faf56154ff67ac7a5bd6d1579b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0e7508bbaa6531d3bf52f256863330890dac056653bc047117a177898931f694",
+ "seconds": 1.26,
+ "imports": [
+  "PHI1Paper.GlobalArgminConsistency",
+  "PHI1Paper.Native.ChoiceFreeCutMeasureLimitsOfEM"
+ ]
+}

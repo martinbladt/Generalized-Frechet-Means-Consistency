@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.LocalBallBounds",
+ "source": "d6a6387224c795be85234e60bdd225d2ee3f11391009518c56ffc4b961bd6bcc",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "395f446e6fc86519d512b0285e6ed7ec8f4a422f35a5ac08ca4f68fda64fbab5",
+ "seconds": 2.56,
+ "imports": [
+  "PHI1Paper.GlobalOuterNull",
+  "PHI1Paper.Native.ChoiceFreeCutMeasureFiniteGluing"
+ ]
+}

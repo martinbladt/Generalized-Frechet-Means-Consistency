@@ -1,0 +1,17 @@
+{
+ "module": "PHI1Paper.ChebyshevIntegral",
+ "source": "8e00815faf455777db77ae87c798e0ce2e1e996019e6e9b4ab434fc5567cf169",
+ "code": 0,
+ "log": "46f5bf819330e2312b617e7938c2031c4ffa08c3fe3b27000bd0f6e0b011fd98",
+ "olean": "07713eef668658069ed9f96ded052f9dc504e5c94edcecaa7d4801061cf11ca4",
+ "seconds": 4.0,
+ "imports": [
+  "PHI1Paper.HausdorffDistance",
+  "PHI1Paper.Native.ChoiceFreeCompactChebyshev",
+  "PHI1Paper.Native.ChoiceFreeFiniteChebyshev",
+  "PHI1Paper.Population",
+  "PHI1Paper.PowerTangent",
+  "PHI1Paper.ProperSupportCore",
+  "PHI1Paper.SupportIntegral"
+ ]
+}

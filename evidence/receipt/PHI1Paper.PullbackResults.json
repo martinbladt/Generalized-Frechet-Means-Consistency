@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PullbackResults",
+ "source": "a700419bc5f6f2625e7094d59de40ca18f61e464dfc81d66c6b8557a569b49f7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "15ee545acdad57798dcd5f5b802c0953b58e642ff06fac66bae5f7594e9a0b0a",
+ "seconds": 4.07,
+ "imports": [
+  "PHI1Paper.PullbackLength"
+ ]
+}

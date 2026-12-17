@@ -1,0 +1,3 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutSymmetric.lean:70:4: warning: 'change S.toFun x ≤ f x' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

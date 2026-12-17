@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TrigUniformTaylor",
+ "source": "947a76af7728108ca30267c15ab3bbe3fd58b312ab0f821dd22713ef0fe54cea",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6f71239d5e46c7fb9363ff07bf0f841373e1facb4b61643fc74b8f3daa88b900",
+ "seconds": 5.54,
+ "imports": [
+  "PHI1ACFree.Native.Geometry.ChoiceFreeCutEuclideanMetric",
+  "PHI1Paper.TrigTaylor"
+ ]
+}

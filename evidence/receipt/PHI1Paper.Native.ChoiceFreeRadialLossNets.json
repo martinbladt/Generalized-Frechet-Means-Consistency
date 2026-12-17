@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeRadialLossNets",
+ "source": "aa8e73a36545096216065ba5f7ff2cb88eb2e821b1c7426506cd1a7dc4ebefb5",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "becdd0d4144dbe2b0f8eb0ffed4c81d01efa1a08acc99056378a44370a25430c",
+ "seconds": 1.93,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeLocalizedBrackets"
+ ]
+}

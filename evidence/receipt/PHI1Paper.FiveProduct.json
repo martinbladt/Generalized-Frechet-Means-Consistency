@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FiveProduct",
+ "source": "7a437535106b3c5091f12c72fbb613c72224dacc3585f634ce5c7166f5517b3c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "98b18f3b3411c0d2c7d61a79aec4295774854ed36a41e5cb8b4f8b6eb640fcf5",
+ "seconds": 6.0,
+ "imports": [
+  "PHI1Paper.FiveRationalData"
+ ]
+}

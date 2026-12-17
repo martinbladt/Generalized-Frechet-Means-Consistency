@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.CompatibleGram",
+ "source": "7c25c1515eff594fe09e3c2dfd3a011185b69b2b668d4d3a32aaba20687d74b3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d5655af14929351ed7bc49e41031d9c2351c05ee7b3f0aca2bc5e3339dc8a7f2",
+ "seconds": 1.6,
+ "imports": [
+  "PHI1ACFree.AtomMarginals"
+ ]
+}

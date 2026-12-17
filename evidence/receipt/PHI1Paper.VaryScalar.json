@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.VaryScalar",
+ "source": "e61c0c89d324f9e0d0396fc5c031d9ea3a65a84e0dc80ff8f775197bc3c123c9",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e062b0e99f7e385e08429170c4fab38e00b33e855b9f69b60452c8efc91c94ee",
+ "seconds": 2.99,
+ "imports": [
+  "PHI1Paper.AlgebraicSelection",
+  "PHI1Paper.ScalarIntermediateValue"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EuclideanResults",
+ "source": "2e47036874c3cc6594a019a4c1bb8387f99bfe0b095f8ecaa97691702e629383",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "cb72960a1743e0d31135a5fd00ef3e661c4ada152bec2c8d8a2581b886ae0d20",
+ "seconds": 2.6,
+ "imports": [
+  "PHI1Paper.FlatRoutes"
+ ]
+}

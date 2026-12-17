@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ProjectiveAmbientClassification",
+ "source": "13e86c1b8d8999e46eb5c933bbc33111ad9caec043d57597d029a2db8a12a820",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "c9ed871ca63ff74301844223ef42d4768de13d2eecba95837ef842e704548fb9",
+ "seconds": 2.1,
+ "imports": [
+  "PHI1Paper.CanonicalAmbientAction",
+  "PHI1Paper.TreeRayCoordinateBridge"
+ ]
+}

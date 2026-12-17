@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreePairStructuredMatrix",
+ "source": "58c9879d502de4f1c970669f5ba694e0a89360b30d90f77205c66d649edcd637",
+ "code": 0,
+ "log": "b92ea2dc668ed17a7fc869644a855cb6e1cbf51faf71c925ee7757901175b9c5",
+ "olean": "c38ae72ca260b7ad11effd58dff79387d949399a4ab00b5b720782c39afd6061",
+ "seconds": 2.55,
+ "imports": [
+  "PHI1Paper.StructuredGramRigidity",
+  "PHI1Paper.TreeBalancedCollision"
+ ]
+}

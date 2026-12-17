@@ -1,0 +1,15 @@
+{
+ "module": "PHI1Paper.RayConverse",
+ "source": "bf8af74fd5ce034703b67033d94737f2d57e3e8b55a2294f433a7c9291d0f73b",
+ "code": 0,
+ "log": "a455007bece2bb4d1f16a6614d53a0f7eeb2ad320804d2e38c33405ae7648069",
+ "olean": "24ce0ec3803f628219dc3ab0c857c17f1576bd5fb08f4614e9adc9d2c9c20944",
+ "seconds": 5.63,
+ "imports": [
+  "PHI1Paper.BorelSingleton",
+  "PHI1Paper.Native.ChoiceFreeRationalEnumeration",
+  "PHI1Paper.Population",
+  "PHI1Paper.RayGrowth",
+  "PHI1Paper.RelationalMeasure"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeComplementRepresentations",
+ "source": "2cd4dc07296eca51c580321cd8caecbabf9320c3bc7a8d45ee9fde440855cd6d",
+ "code": 0,
+ "log": "cc39b0871f770bd002fafa8aa267b4d2ba7dc24011cf9483be82e516128760e9",
+ "olean": "bfb0cd3a46dac079f76caf0d535c44e04ad5fbd084477e5f26c01ed38be8c2d2",
+ "seconds": 2.06,
+ "imports": [
+  "PHI1Paper.AmbientExtensionFreedom",
+  "PHI1Paper.TreeEquivariantExistence"
+ ]
+}

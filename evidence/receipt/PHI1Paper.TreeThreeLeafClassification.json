@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.TreeThreeLeafClassification",
+ "source": "a69fd0f5118acdb0519ee2fbcbe041c5ffef4915fb284cfd04691240e405dae6",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "881b0b0d1b0a4242023a6537fb524b79fe5a5f3e2343f8687e246acc7c924d15",
+ "seconds": 2.05,
+ "imports": [
+  "PHI1Paper.ConeRankShift",
+  "PHI1Paper.FiniteThreeGramRank",
+  "PHI1Paper.TreeThreeLeafCollision",
+  "PHI1Paper.TreeThreeLeafSymmetries"
+ ]
+}

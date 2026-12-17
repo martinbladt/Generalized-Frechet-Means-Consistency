@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.NormalData",
+ "source": "494fee540ed8baddfb6050a90ecbbffae255300758f91789203496087b72a834",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "496f0a9668385852455123b1edcae32fa871a4efa07bce360b80fe308ab43258",
+ "seconds": 2.46,
+ "imports": [
+  "PHI1Paper.LocalSpeed"
+ ]
+}

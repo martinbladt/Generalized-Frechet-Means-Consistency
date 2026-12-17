@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.AtlasArticle",
+ "source": "4462172a8c94ec17656ffb83aa5e7ab85ea133195e4db12810f31c52021efd01",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1e5b29c0fe9898796ffd876608c9da6fafb6f15efb0811aa5f4889eb8dd4f2e3",
+ "seconds": 7.77,
+ "imports": [
+  "PHI1Paper.AtlasArc",
+  "PHI1Paper.AtlasLee",
+  "PHI1Paper.CanonicalRay",
+  "PHI1Paper.SetPopulation"
+ ]
+}

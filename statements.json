@@ -1,0 +1,2002 @@
+{
+ "rows": [
+  {
+   "paper": "Proposition 2.2",
+   "title": "Equivariance under isometries: F_{T*μ}∘T = F_μ and the φ-mean set of T*μ is T of the φ-mean set of μ",
+   "label": "equivariance",
+   "article": [
+    "Equivariance under isometries",
+    "Let $(\\mathcal X,\\rho_\\mathcal X)$ and $(\\mathcal Y,\\rho_\\mathcal Y)$ be metric spaces and let $T:\\mathcal X\\to\\mathcal Y$ be an isometry (i.e.\\ a distance-preserving bijection). Then for every $\\phi\\in\\Phi$ and every $\\mu\\in\\mathcal P(\\mathcal X)$,\n$$F^\\phi_{T_\\ast\\mu}\\circ T=F^\\phi_\\mu \\qquad\\text{and}\\qquad \\mathfrak m^\\phi_{T_\\ast\\mu}=T(\\mathfrak m^\\phi_\\mu).$$"
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PHI1ACFree.ArticleEquivariance.equivariance",
+     "module": "PHI1ACFree.ArticleEquivariance",
+     "file": "src/PHI1ACFree/ArticleEquivariance.lean",
+     "line": 53,
+     "start": 51,
+     "end": 59,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Literal two-part conclusion of PHI1 Proposition `equivariance`, for every\nsupplied finite Borel measure and hence every supplied probability law. -/\ntheorem equivariance (e : X ≃ Y)\n    (hIso : ∀ a b, dy.dist (e a) (e b)=dx.dist a b)\n    (μ : @CutMeasure X (cutBorelSpace dx)) (loss : CutReal → CutReal) :\n    (∀ x, @radialObjective Y (cutBorelSpace dy) (imageLaw dx dy e hIso μ) dy loss (e x) =\n      @radialObjective X (cutBorelSpace dx) μ dx loss x) ∧\n    @radialMinimizers Y (cutBorelSpace dy) (imageLaw dx dy e hIso μ) dy loss =\n      e '' @radialMinimizers X (cutBorelSpace dx) μ dx loss :=",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Theorem 3.1",
+   "title": "Consistency of empirical φ-means for one loss φ∈Φ_ex",
+   "label": "Cons",
+   "article": [
+    "",
+    "Let $(\\mathcal X,\\rho)$ be a metric space with the Heine--Borel property, $\\phi\\in\\Phi_{\\mathrm{ex}}$, and $\\mu\\in\\mathcal P(\\mathcal X)$ be such that $F^\\phi_\\mu$ is finite somewhere. Then, as $n\\to\\infty$,\n$$\\rho_\\infty\\left(\\mathfrak m^\\phi_n,\\mathfrak m^\\phi\\right)\\overset{\\boldsymbol\\mu-\\mathrm{as}}{\\to}0.$$"
+   ],
+   "note": "The conclusion is stated for a sample of pairwise independent measurable maps on a complete probability space, each with law μ: the population and the empirical mean sets are nonempty and compact, and there is a measurable null set outside which the one-sided Hausdorff distance tends to 0 at every sample point. In the Mathlib form the losses are the functions φ : ℝ → ℝ that are convex on [0,∞), vanish at 0, are nonnegative and strictly increasing there, and satisfy φ(x+1) ≤ G(φ(x)+φ(1)) for some G ≥ 1 (`FiniteGrowthLossR`); the mean set is the set of minimizers of the lower integral x ↦ ∫ φ(d(x,y)) dμ(y).",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.Cons_Hausdorff_of_complete",
+     "module": "PHI1Paper.FixedHausdorff",
+     "file": "src/PHI1Paper/FixedHausdorff.lean",
+     "line": 65,
+     "start": 61,
+     "end": 78,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Article `Cons` with a literal cut-valued one-sided Hausdorff distance.\nThe positive sample sizes are indexed as `n+1`. The population and every\npositive-prefix empirical mean set are nonempty and compact, proved rather\nthan assumed. The proof fields used in the distance are propositions. -/\ntheorem Cons_Hausdorff_of_complete (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure X) (ν : CutMeasure Ω) (hProb : μ.total = 1)\n    (hComplete : MeasureUniqueness.IsCompleteCutMeasure ν)\n    (d : DistanceData C X) (hBorel : BorelCompatible d) (hProper : ProperMetric d)\n    (φ : C → C) (hφ : FiniteGrowthLoss φ) (hSome : FiniteSomewhere μ d φ)\n    (T : ℕ → Ω → X) (hT : ∀ k, Measurable (T k))\n    (hMap : ∀ k, ν.map (T k) (hT k) = μ)\n    (hind : ∀ i j, i ≠ j → CutEventIndependent ν (hT i) (hT j)) :\n    let A (ω : Ω) (n : ℕ) := cutArgminSet (cutEmpiricalRadialCost d φ (fun i => T i ω) (n+1)) univ\n    let B := meanSet μ d φ\n    ∃ hB : B.Nonempty, ∃ hBc : HasFiniteCutOpenSubcovers.{u,u} d B,\n    ∃ hA : ∀ ω n, (A ω n).Nonempty ∧ HasFiniteCutOpenSubcovers.{u,u} d (A ω n),\n    ∃ E : Set Ω, ∃ hE : MeasurableSet E, ν.value E hE = 0 ∧ ∀ ω ∉ E,\n      CutConvergesTo (fun n => oneSidedHausdorff em d (A ω n) B (hA ω n).1 (hA ω n).2 hB) 0 := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.Cons_Hausdorff_of_complete",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 34,
+     "start": 34,
+     "end": 34,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.Cons_Hausdorff_of_complete",
+     "role": "wrapper"
+    },
+    {
+     "name": "PHI1Paper.Bridge.consistency_mathlib",
+     "module": "PHI1Paper.BridgeSampling",
+     "file": "src/PHI1Paper/BridgeSampling.lean",
+     "line": 134,
+     "start": 129,
+     "end": 143,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- **Almost sure Hausdorff consistency** (Theorem `Cons_Hausdorff` of the archive) for Mathlib\nmeasures.  `T k : Ω → X` are pairwise independent random variables with law `P` on a complete\nprobability space.  Almost surely the empirical mean sets of the first `n+1` observations lie\neventually in every `ε`-neighbourhood of the population mean set; all these mean sets are\nnon-empty and compact. -/\ntheorem consistency_mathlib (P : Measure X) [IsProbabilityMeasure P] (hφ : FiniteGrowthLossR φ)\n    (hSome : ∃ p, radialL P φ p ≠ ⊤)\n    (ν : Measure Ω) [IsProbabilityMeasure ν] [ν.IsComplete]\n    (T : ℕ → Ω → X) (hT : ∀ k, Measurable (T k)) (hMap : ∀ k, ν.map (T k) = P)\n    (hind : ∀ i j, i ≠ j → IndepFun (T i) (T j) ν) :\n    (meanSetR P φ).Nonempty ∧ IsCompact (meanSetR P φ) ∧\n    (∀ ω n, (empMeanSet φ (fun i => T i ω) (n + 1)).Nonempty ∧\n        IsCompact (empMeanSet φ (fun i => T i ω) (n + 1))) ∧\n    ∀ᵐ ω ∂ν, ∀ ε > 0, ∃ N : ℕ, ∀ n ≥ N, ∀ x ∈ empMeanSet φ (fun i => T i ω) (n + 1),\n      ∃ y ∈ meanSetR P φ, dist x y < ε := by",
+     "role": "mathlib"
+    }
+   ]
+  },
+  {
+   "paper": "Theorem 3.2",
+   "title": "Uniform consistency over a compact family of losses",
+   "label": "UnifCons",
+   "article": [
+    "",
+    "Let $(\\mathcal X,\\rho)$ be a metric space with the Heine--Borel property, $\\mu\\in\\mathcal P(\\mathcal X)$, and $\\Psi\\subseteq\\Phi_{\\mathrm{ex}}$ a non-empty compact family dominated from above by an envelope $\\psi\\in\\Phi_{\\mathrm{ex}}$ such that $F^\\psi_\\mu$ is finite at one, hence every, point of $\\mathcal X$.  Assume that $F^\\phi_\\mu$ has a unique minimizer for every $\\phi\\in\\Psi$. Then as $n\\to\\infty$,\n$$\\sup_{\\phi\\in\\Psi}\\rho_{\\infty}(\\mathfrak m_n^\\phi,\\mathfrak m^\\phi)\\overset{\\boldsymbol\\mu-\\mathrm{as}}{\\to}0.$$"
+   ],
+   "note": "The compactness of the family Ψ is the hypothesis `HasLossOpenSubcovers Ψ`: every cover of Ψ by sets that are open in the compact-open topology on [0,∞) (defined directly by uniform closeness on bounded intervals) has a finite subcover. In the Mathlib form it is `HasLossOpenSubcoversR`; its equivalence with `IsCompact` in a topology of Mathlib is not proved. The envelope ψ ∈ Φ_ex with F^ψ_μ finite somewhere and the unique minimizer of each F^φ_μ, φ ∈ Ψ, are hypotheses, as in the article.",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.UnifCons_Hausdorff",
+     "module": "PHI1Paper.UniformHausdorff",
+     "file": "src/PHI1Paper/UniformHausdorff.lean",
+     "line": 112,
+     "start": 110,
+     "end": 125,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Literal supremum-distance convergence for the article's dominated\ncompact family theorem, with an actual scalar sequence at every n+1. -/\ntheorem UnifCons_Hausdorff (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure X) (ν : CutMeasure Ω) (hProb : μ.total = 1)\n    (hComplete : MeasureUniqueness.IsCompleteCutMeasure ν)\n    (d : DistanceData C X) (hBorel : BorelCompatible d) (hProper : ProperMetric d)\n    (Ψ : Set (C → C)) (hne : Ψ.Nonempty) (ψ : C → C) (hψ : FiniteGrowthLoss ψ)\n    (hΨ : ∀ φ ∈ Ψ, FiniteGrowthLoss φ) (hDom : ∀ φ ∈ Ψ, ∀ t, 0 ≤ t → φ t ≤ ψ t)\n    (hSome : FiniteSomewhere μ d ψ) (hCompact : HasLossOpenSubcovers.{u} Ψ)\n    (hUnique : ∀ φ : Ψ, ∀ x ∈ meanSet μ d φ.val, ∀ y ∈ meanSet μ d φ.val, x = y)\n    (T : ℕ → Ω → X) (hT : ∀ i, Measurable (T i))\n    (hMap : ∀ i, ν.map (T i) (hT i) = μ)\n    (hind : ∀ i j, i ≠ j → CutEventIndependent ν (hT i) (hT j)) :\n    ∃ E : Set Ω, ∃ hE : MeasurableSet E, ν.value E hE = 0 ∧\n      ∀ ω ∉ E, CutConvergesTo\n        (fun n => dominatedHausdorffSup em μ hProb d hBorel hProper Ψ hne ψ hψ hΨ hDom hSome hCompact (fun i => T i ω) n) 0 := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.UnifCons_Hausdorff",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 35,
+     "start": 35,
+     "end": 35,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.UnifCons_Hausdorff",
+     "role": "wrapper"
+    },
+    {
+     "name": "PHI1Paper.Bridge.uniformConsistency_mathlib",
+     "module": "PHI1Paper.BridgeSampling",
+     "file": "src/PHI1Paper/BridgeSampling.lean",
+     "line": 268,
+     "start": 262,
+     "end": 278,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- **Uniform consistency** (the headline theorem of the paper, `UnifCons` of the archive) for\nMathlib measures.  Let `Ψ` be a family of losses of the class `Φ_ex`, dominated by a loss `ψ`\nfor which the radial objective of `P` is finite somewhere, compact in the compact-open topology,\nand such that every `φ ∈ Ψ` has a unique population mean.  Then almost surely, for every\n`ε > 0` the empirical mean sets of all `φ ∈ Ψ` are, from some sample size on and simultaneously\nfor all `φ ∈ Ψ`, within `ε` of the population mean. -/\ntheorem uniformConsistency_mathlib (P : Measure X) [IsProbabilityMeasure P]\n    (Ψ : Set (ℝ → ℝ)) {ψ : ℝ → ℝ} (hψ : FiniteGrowthLossR ψ)\n    (hΨ : ∀ φ ∈ Ψ, FiniteGrowthLossR φ) (hDom : ∀ φ ∈ Ψ, ∀ t, 0 ≤ t → φ t ≤ ψ t)\n    (hSome : ∃ p, radialL P ψ p ≠ ⊤) (hCompact : HasLossOpenSubcoversR.{u} Ψ)\n    (hUnique : ∀ φ ∈ Ψ, ∀ x ∈ meanSetR P φ, ∀ y ∈ meanSetR P φ, x = y)\n    (ν : Measure Ω) [IsProbabilityMeasure ν] [ν.IsComplete]\n    (T : ℕ → Ω → X) (hT : ∀ k, Measurable (T k)) (hMap : ∀ k, ν.map (T k) = P)\n    (hind : ∀ i j, i ≠ j → IndepFun (T i) (T j) ν) :\n    (∀ φ ∈ Ψ, (meanSetR P φ).Nonempty ∧ IsCompact (meanSetR P φ)) ∧\n    ∀ᵐ ω ∂ν, ∀ ε > 0, ∃ N : ℕ, ∀ n ≥ N, ∀ φ ∈ Ψ,\n      ∀ x ∈ empMeanSet φ (fun i => T i ω) (n + 1), ∀ y ∈ meanSetR P φ, dist x y < ε := by",
+     "role": "mathlib"
+    }
+   ]
+  },
+  {
+   "paper": "Theorem 3.3",
+   "title": "Consistency under a centred moment condition",
+   "label": "centered-consistency",
+   "article": [
+    "Consistency under a centred moment condition",
+    "Let $(\\mathcal X,\\rho)$ have the Heine--Borel property, $\\mu\\in\\mathcal P(\\mathcal X)$, and $\\Psi\\subseteq\\Phi$ be non-empty and compact. For $R>0$ define\n\\begin{equation}\nH_R(r):=\\sup_{\\phi\\in\\Psi}\\bigl[\\phi(r+R)-\\phi(r)\\bigr],\\qquad r\\geq0.\n\\end{equation}\nAssume that $\\int H_R(\\rho(z,y))\\,\\mu(\\mathrm{d} y)<\\infty$ for every $R>0$ at some $z\\in\\mathcal X$. Then the criteria $G^\\phi_{\\mu,z}$ are finite and continuous, with non-empty compact minimizer sets $\\mathfrak m^\\phi_{\\mu,z}:=\\operatorname*{arg\\,min}_{x\\in\\mathcal X}G^\\phi_{\\mu,z}(x)$. If $\\Psi$ is a singleton, or if each $\\mathfrak m^\\phi_{\\mu,z}$ is a singleton, then\n\\[\n\\sup_{\\phi\\in\\Psi}\\rho_\\infty(\\mathfrak m^\\phi_n,\\mathfrak m^\\phi_{\\mu,z})\n\\overset{\\boldsymbol\\mu-\\mathrm{as}}{\\longrightarrow}0.\n\\]"
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.centered_consistency_Hausdorff",
+     "module": "PHI1Paper.CenteredHausdorff",
+     "file": "src/PHI1Paper/CenteredHausdorff.lean",
+     "line": 155,
+     "start": 152,
+     "end": 170,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Literal supremum-distance convergence from the article, under its\nchoice-free complete supplied sampling-space convention. Both the\nsingleton/nonunique and compact/unique branches are included. -/\ntheorem centered_consistency_Hausdorff (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure X) (ν : CutMeasure Ω) (hProb : μ.total = 1)\n    (hComplete : MeasureUniqueness.IsCompleteCutMeasure ν)\n    (d : DistanceData C X) (hBorel : BorelCompatible d) (hProper : ProperMetric d)\n    (Ψ : Set (C → C)) (hne : Ψ.Nonempty)\n    (hΨ : ∀ φ ∈ Ψ, AdmissibleLoss φ) (hCompact : HasLossOpenSubcovers.{u} Ψ) (z : X)\n    (hMoment : HasCenteredMoment em μ d Ψ hne hΨ hCompact z)\n    (hRegular : Ψ.Subsingleton ∨ (∀ φ : Ψ,\n      ∀ x ∈ cutArgminSet (centeredObjective em μ d Ψ hne hΨ hCompact z hMoment φ) univ,\n      ∀ y ∈ cutArgminSet (centeredObjective em μ d Ψ hne hΨ hCompact z hMoment φ) univ, x = y))\n    (T : ℕ → Ω → X) (hT : ∀ i, Measurable (T i))\n    (hMap : ∀ i, ν.map (T i) (hT i) = μ)\n    (hind : ∀ i j, i ≠ j → CutEventIndependent ν (hT i) (hT j)) :\n    ∃ E : Set Ω, ∃ hE : MeasurableSet E, ν.value E hE = 0 ∧\n      ∀ ω ∉ E, CutConvergesTo\n        (fun n => centeredHausdorffSup em μ hProb d hBorel hProper Ψ hne hΨ hCompact z hMoment (fun i => T i ω) n) 0 := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.centered_consistency_Hausdorff",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 37,
+     "start": 37,
+     "end": 37,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.centered_consistency_Hausdorff",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Corollary 1",
+   "title": "Continuity of population means",
+   "label": "cor:continuous-loss-means",
+   "article": [
+    "Continuity of population means",
+    "Under the assumptions of Theorem 3.2 or Theorem 3.3, suppose the population minimizer is unique for each $\\phi\\in\\Psi$. Denote it by $x_\\phi$, using the corresponding population criterion. Then $\\phi\\mapsto x_\\phi$ is continuous from $\\Psi$ with the compact-open topology to $(\\mathcal X,\\rho)$."
+   ],
+   "note": "The graph of φ ↦ x_φ is proved functional and continuous for every type of points (`SetTarget.ordinary`, `SetTarget.centered`, `Minimizers.continuous`). That it is a function on a set `X` in the usual sense is `meanFunction_of_graph`, with the hypothesis `HasDescriptions` (a point specified uniquely can be extracted); the form without hypotheses uses `Classical.choice`.",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.Minimizers.continuous",
+     "module": "PHI1Paper.MinimizerContinuity",
+     "file": "src/PHI1Paper/MinimizerContinuity.lean",
+     "line": 36,
+     "start": 34,
+     "end": 40,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- For an arbitrary carrier, the continuous map assertion for any function\nspecified by its minimizing property. No recovery of data from Prop occurs. -/\ntheorem continuous (d : DistanceData C X) (M : Ψ → Set X)\n    (h : ∃! G, ContinuousMeanGraph d M G)\n    (f : Ψ → X) (m : ∀ φ, f φ∈M φ) :\n    @Continuous Ψ X (lossWindowTopology Ψ) (cutDistanceTopology d) f ∧\n    ∀ g : Ψ → X, (∀ φ, g φ∈M φ) → g=f := by",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.SetTarget.ordinary",
+     "module": "PHI1Paper.SetPopulation",
+     "file": "src/PHI1Paper/SetPopulation.lean",
+     "line": 83,
+     "start": 83,
+     "end": 93,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "theorem ordinary (S : ZFSet.{u}) [MeasurableSpace (El S)] (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure (El S)) (hProb : μ.total = 1) (d : DistanceData C (El S))\n    (hBorel : BorelCompatible d) (hProper : ProperMetric d)\n    (Ψ : Set (C → C)) (hne : Ψ.Nonempty) (ψ : C → C) (hψ : FiniteGrowthLoss ψ)\n    (hΨ : ∀ φ ∈ Ψ, FiniteGrowthLoss φ)\n    (hDom : ∀ φ ∈ Ψ, ∀ t, 0 ≤ t → φ t ≤ ψ t)\n    (hSome : FiniteSomewhere μ d ψ) (hCompact : HasLossOpenSubcovers.{u+1} Ψ)\n    (hUnique : ∀ φ : Ψ, ∀ x ∈ meanSet μ d φ.val, ∀ y ∈ meanSet μ d φ.val, x = y)\n    :\n    ∃! m : Ψ → (El S), (∀ φ, m φ ∈ (fun φ : Ψ => meanSet μ d φ.val) φ) ∧\n      @Continuous Ψ (El S) (lossWindowTopology Ψ) (cutDistanceTopology d) m :=",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.SetTarget.centered",
+     "module": "PHI1Paper.SetPopulation",
+     "file": "src/PHI1Paper/SetPopulation.lean",
+     "line": 96,
+     "start": 96,
+     "end": 106,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "theorem centered (S : ZFSet.{u}) [MeasurableSpace (El S)] (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure (El S)) (hProb : μ.total = 1) (d : DistanceData C (El S))\n    (hBorel : BorelCompatible d) (hProper : ProperMetric d)\n    (Ψ : Set (C → C)) (hne : Ψ.Nonempty)\n    (hΨ : ∀ φ ∈ Ψ, AdmissibleLoss φ) (hCompact : HasLossOpenSubcovers.{u+1} Ψ) (z : (El S))\n    (hMoment : HasCenteredMoment em μ d Ψ hne hΨ hCompact z)\n    (hUnique : ∀ φ : Ψ, ∀ x ∈ cutArgminSet (centeredObjective em μ d Ψ hne hΨ hCompact z hMoment φ) univ,\n      ∀ y ∈ cutArgminSet (centeredObjective em μ d Ψ hne hΨ hCompact z hMoment φ) univ, x = y)\n    :\n    ∃! m : Ψ → (El S), (∀ φ, m φ ∈ (fun φ : Ψ => cutArgminSet (centeredObjective em μ d Ψ hne hΨ hCompact z hMoment φ) univ) φ) ∧\n      @Continuous Ψ (El S) (lossWindowTopology Ψ) (cutDistanceTopology d) m :=",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.meanFunction_of_graph",
+     "module": "PHI1Paper.MeanFunction",
+     "file": "src/PHI1Paper/MeanFunction.lean",
+     "line": 113,
+     "start": 111,
+     "end": 116,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Existence and uniqueness of a continuous data-valued function whenever\nthe type has descriptions, with no supplied map of minimizers. -/\ntheorem meanFunction_of_graph (d : DistanceData C X) (M : Ψ → Set X)\n    (h : ∃! G : Set (Ψ × X), ContinuousMeanGraph d M G) (hX : HasDescriptions X) :\n    ∃! m : Ψ → X, (∀ φ, m φ ∈ M φ) ∧\n      @Continuous Ψ X (lossWindowTopology Ψ) (cutDistanceTopology d) m := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.meanFunction_of_graph",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 56,
+     "start": 56,
+     "end": 56,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.meanFunction_of_graph",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Corollary 2",
+   "title": "Data-dependent losses",
+   "label": "cor:data-dependent-losses",
+   "article": [
+    "Data-dependent losses",
+    "Under the assumptions of Corollary 1, let $\\hat\\phi_n$ and $\\phi_\\infty$ be $\\Psi$-valued random variables with $\\hat\\phi_n\\to\\phi_\\infty$ almost surely in the compact-open topology. Then\n\\[\n\\rho_\\infty\\bigl(\\mathfrak m_n^{\\hat\\phi_n},\\{x_{\\phi_\\infty}\\}\\bigr)\n\\overset{\\boldsymbol\\mu-\\mathrm{as}}{\\longrightarrow}0.\n\\]\nThe losses $\\hat\\phi_n$ may be selected from the same observations used to form $\\mathfrak m_n^{\\hat\\phi_n}$."
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.ordinary_dataDependent_Hausdorff",
+     "module": "PHI1Paper.OrdinaryVaryingLosses",
+     "file": "src/PHI1Paper/OrdinaryVaryingLosses.lean",
+     "line": 101,
+     "start": 97,
+     "end": 122,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Literal Hausdorff convergence for data-dependent losses in the\nordinary envelope setting. The target is the original population mean\nset of the limiting loss; the loss and empirical objective may use the\nsame observations. -/\ntheorem ordinary_dataDependent_Hausdorff (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure X) (ν : CutMeasure Ω) (hProb : μ.total = 1)\n    (hComplete : MeasureUniqueness.IsCompleteCutMeasure ν)\n    (d : DistanceData C X) (hBorel : BorelCompatible d) (hProper : ProperMetric d)\n    (Ψ : Set (C → C)) (hne : Ψ.Nonempty) (ψ : C → C) (hψ : FiniteGrowthLoss ψ)\n    (hΨ : ∀ φ ∈ Ψ, FiniteGrowthLoss φ)\n    (hDom : ∀ φ ∈ Ψ, ∀ t, 0 ≤ t → φ t ≤ ψ t)\n    (hSome : FiniteSomewhere μ d ψ) (hCompact : HasLossOpenSubcovers.{u} Ψ)\n    (hUnique : ∀ φ : Ψ, ∀ x ∈ meanSet μ d φ.val, ∀ y ∈ meanSet μ d φ.val, x = y)\n    (T : ℕ → Ω → X) (hT : ∀ i, Measurable (T i))\n    (hMap : ∀ i, ν.map (T i) (hT i) = μ)\n    (hind : ∀ i j, i ≠ j → CutEventIndependent ν (hT i) (hT j))\n    (φn : Ω → ℕ → Ψ) (φlim : Ω → Ψ)\n    (hLoss : ∃ L : Set Ω, ∃ hL : MeasurableSet L, ν.value L hL = 0 ∧\n      ∀ ω ∉ L, LossWindowConverges (fun n => (φn ω n).val) (φlim ω).val) :\n    let A (ω : Ω) (n : ℕ) := cutArgminSet (cutEmpiricalRadialCost d (φn ω (n+1)).val (fun i => T i ω) (n+1)) univ\n    let P (ω : Ω) := meanSet μ d (φlim ω).val\n    let hA (ω : Ω) (n : ℕ) := empirical_argmin_nonempty_compact_of_admissible em d hProper (φn ω (n+1)).val\n      (hΨ _ (φn ω (n+1)).property).admissible (fun i => T i ω) (Nat.succ_pos n)\n    let hP (ω : Ω) := (familyMean_nonempty_compact em μ hProb d hBorel hProper Ψ ψ hψ hΨ hDom hSome (φlim ω)).1\n    ∃ E : Set Ω, ∃ hE : MeasurableSet E, ν.value E hE = 0 ∧\n      ∀ ω ∉ E, CutConvergesTo (fun n => oneSidedHausdorff em d (A ω n) (P ω) (hA ω n).1 (hA ω n).2 (hP ω)) 0 := by",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.centered_dataDependent_Hausdorff",
+     "module": "PHI1Paper.CenteredVaryingLosses",
+     "file": "src/PHI1Paper/CenteredVaryingLosses.lean",
+     "line": 243,
+     "start": 240,
+     "end": 265,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Literal one-sided Hausdorff convergence for data-dependent losses.\nThe limiting target is the unique population argmin set; no random\npopulation minimizer function is chosen. -/\ntheorem centered_dataDependent_Hausdorff (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure X) (ν : CutMeasure Ω) (hProb : μ.total = 1)\n    (hComplete : MeasureUniqueness.IsCompleteCutMeasure ν)\n    (d : DistanceData C X) (hBorel : BorelCompatible d) (hProper : ProperMetric d)\n    (Ψ : Set (C → C)) (hne : Ψ.Nonempty)\n    (hΨ : ∀ φ ∈ Ψ, AdmissibleLoss φ) (hCompact : HasLossOpenSubcovers.{u} Ψ) (z : X)\n    (hMoment : HasCenteredMoment em μ d Ψ hne hΨ hCompact z)\n    (hUnique : ∀ φ : Ψ, ∀ x ∈ cutArgminSet (centeredObjective em μ d Ψ hne hΨ hCompact z hMoment φ) univ,\n      ∀ y ∈ cutArgminSet (centeredObjective em μ d Ψ hne hΨ hCompact z hMoment φ) univ, x = y)\n    (T : ℕ → Ω → X) (hT : ∀ i, Measurable (T i))\n    (hMap : ∀ i, ν.map (T i) (hT i) = μ)\n    (hind : ∀ i j, i ≠ j → CutEventIndependent ν (hT i) (hT j))\n    (φn : Ω → ℕ → Ψ) (φlim : Ω → Ψ)\n    (hLoss : ∃ L : Set Ω, ∃ hL : MeasurableSet L, ν.value L hL = 0 ∧\n      ∀ ω ∉ L, LossWindowConverges (fun n => (φn ω n).val) (φlim ω).val) :\n    let F := centeredObjective em μ d Ψ hne hΨ hCompact z hMoment\n    let A (ω : Ω) (n : ℕ) := cutArgminSet (cutEmpiricalRadialCost d (φn ω (n+1)).val (fun i => T i ω) (n+1)) univ\n    let P (ω : Ω) := cutArgminSet (F (φlim ω)) univ\n    let hA (ω : Ω) (n : ℕ) := empirical_argmin_nonempty_compact_of_admissible em d hProper (φn ω (n+1)).val\n      (hΨ _ (φn ω (n+1)).property) (fun i => T i ω) (Nat.succ_pos n)\n    let hP (ω : Ω) := (centered_populationMin_nonempty_compact em μ hProb d hBorel hProper Ψ hne hΨ hCompact z hMoment (φlim ω)).1\n    ∃ E : Set Ω, ∃ hE : MeasurableSet E, ν.value E hE = 0 ∧\n      ∀ ω ∉ E, CutConvergesTo (fun n => oneSidedHausdorff em d (A ω n) (P ω) (hA ω n).1 (hA ω n).2 (hP ω)) 0 := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.ordinary_dataDependent_Hausdorff",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 39,
+     "start": 39,
+     "end": 39,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.ordinary_dataDependent_Hausdorff",
+     "role": "wrapper"
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.centered_dataDependent_Hausdorff",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 38,
+     "start": 38,
+     "end": 38,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.centered_dataDependent_Hausdorff",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Proposition 3.4",
+   "title": "Exact equatorial mean set on S²",
+   "label": "prop:s2-equator-meanset",
+   "article": [
+    "An exact equatorial mean set on $\\mathbb S^2$",
+    "Let $N,S\\in\\mathbb S^2$ be antipodal points and let\n\\begin{align*}\n\\mu_{\\mathrm{eq}}=\\tfrac12\\delta_N+\\tfrac12\\delta_S.\n\\end{align*}\nFor the squared loss $\\phi(t)=t^2$, the $\\phi$-mean set of $\\mu_{\\mathrm{eq}}$ is exactly the equator\n\\begin{align*}\nE=\\{x\\in\\mathbb S^2:d(x,N)=d(x,S)=\\pi/2\\}.\n\\end{align*}"
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.CutEuclidean.cutRoundAngular_antipodalPair_meanSet",
+     "module": "PHI1Paper.RoundAngularMeans",
+     "file": "src/PHI1Paper/RoundAngularMeans.lean",
+     "line": 151,
+     "start": 150,
+     "end": 156,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The printed two-point formulation, allowing a supplied antipodal point q. -/\ntheorem cutRoundAngular_antipodalPair_meanSet (em : ∀ P : Prop, P ∨ ¬P)\n    (p q : CutCartesianUnitSphere) (hpq : q.1 = -p.1) :\n    let d := cutRoundAngularDistance em\n    letI : MeasurableSpace CutCartesianUnitSphere := cutBorelSpace d\n    ExtendedCutIntegral.radialMinimizers (cutEqualTwoAtomMeasure em p q) d (fun t => t*t) =\n      {x : CutCartesianUnitSphere | d.dist x p = cutHalf*cutPi ∧ d.dist x q = cutHalf*cutPi} := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Lemma 4.1",
+   "title": "Finite somewhere iff finite everywhere (forward part, and converse with a countable base)",
+   "label": "lemFinite",
+   "article": [
+    "",
+    "Let $\\mathcal X$ be a metric space with the Heine--Borel property.\nIf $\\mu\\in\\mathcal P(\\mathcal X)$ and $\\phi\\in\\Phi_{\\mathrm{ex}}$, then $F_\\mu^\\phi$ is finite somewhere iff it is finite everywhere. Conversely, if $\\mathcal X$ is an unbounded, complete, locally compact, length metric space with a countable base, $\\phi\\in\\Phi$, and for every $\\mu\\in\\mathcal P(\\mathcal X)$, $F^\\phi_\\mu$ is finite everywhere iff it is finite somewhere, then $\\phi\\in\\Phi_{\\mathrm{ex}}$."
+   ],
+   "note": "`lemFinite_forward` is the forward part. `growth_from_basis` is the converse for an unbounded locally compact length space with a countable base; it does not use completeness. The proof in Section 4 passes through the Hopf–Rinow theorem and a geodesic ray; with a countable base this is formalized without choice (`Hausdorff.Rinow.hopf_rinow_graphs`, in section 3 below).",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.lemFinite_forward",
+     "module": "PHI1Paper.Population",
+     "file": "src/PHI1Paper/Population.lean",
+     "line": 139,
+     "start": 137,
+     "end": 141,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- PHI1 `lemFinite`, forward implication only. This theorem does not\nclaim the article's converse characterization on unbounded ray spaces. -/\ntheorem lemFinite_forward (em : ∀ P : Prop, P ∨ ¬ P) (μ : CutMeasure X)\n    (d : DistanceData C X) (φ : C → C) (hφ : FiniteGrowthLoss φ)\n    (hSome : FiniteSomewhere μ d φ) : ∀ x, FiniteAt μ d φ x := by",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.CountableCharts.growth_from_basis",
+     "module": "PHI1Paper.BasisGrowth",
+     "file": "src/PHI1Paper/BasisGrowth.lean",
+     "line": 97,
+     "start": 95,
+     "end": 104,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- No sequence of points, description principle, completeness or\ncountable choice. A countable local basis suffices. -/\ntheorem growth_from_basis (em : ∀ P : Prop, P ∨ ¬ P)\n    (d : DistanceData C X) (p : X) (length : Intrinsic d)\n    (hu : ∀ R : C, ∃ x, R ≤ d.dist p x) (loc : ∀ x, CompactAt d x)\n    (second : ∃ A : ℕ → Set X, Basis d A)\n    (φ : C → C) (hφ : AdmissibleLoss φ) :\n    letI : MeasurableSpace X := cutBorelSpace d\n    (∀ μ : CutMeasure X, μ.total = 1 → FiniteSomewhere μ d φ → ∀ x, FiniteAt μ d φ x) →\n      FiniteGrowthLoss φ := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.lemFinite_forward",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 54,
+     "start": 54,
+     "end": 54,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.lemFinite_forward",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Remark 3",
+   "title": "The countable base is redundant under the axiom of choice",
+   "label": "rem:countable-base",
+   "article": [
+    "",
+    "Assuming the axiom of Countable Choice, the countable base assumption becomes redundant."
+   ],
+   "note": "`lemFinite_converse_length_of_pointCC` has the hypothesis `PointCC`, countable choice for sequences of sets of points of `X`; it gives the converse of Lemma 4.1 for every unbounded length space in which one point has a compact neighbourhood. The form without hypotheses removes `PointCC`, and `countable_base_of_length` is the argument of the remark for Mathlib's metric spaces: a complete locally compact length space is proper and has a countable base.",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.lemFinite_converse_length_of_pointCC",
+     "module": "PHI1Paper.LengthConverse",
+     "file": "src/PHI1Paper/LengthConverse.lean",
+     "line": 220,
+     "start": 218,
+     "end": 226,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The geometric clause of lemFinite with the explicitly stated\ncountable choice, restricted to sequences of sets of points of X. -/\ntheorem lemFinite_converse_length_of_pointCC (em : ∀ P : Prop, P ∨ ¬ P)\n    (cc : PointCC X) (d : DistanceData C X) (p : X) (h : Intrinsic d)\n    (hu : ∀ R : C, ∃ x, R ≤ d.dist p x) (hc : CompactAt d p)\n    (φ : C → C) (hφ : AdmissibleLoss φ) :\n    letI : MeasurableSpace X := cutBorelSpace d\n    (∀ μ : CutMeasure X, μ.total = 1 → FiniteSomewhere μ d φ → ∀ x, FiniteAt μ d φ x) →\n      FiniteGrowthLoss φ := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.lemFinite_converse_length_of_pointCC",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 55,
+     "start": 55,
+     "end": 55,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.lemFinite_converse_length_of_pointCC",
+     "role": "wrapper"
+    },
+    {
+     "name": "PHI1Paper.ClassicalHopfRinow.countable_base_of_length",
+     "module": "PHI1Paper.ClassicalHopfRinow",
+     "file": "src/PHI1Paper/ClassicalHopfRinow.lean",
+     "line": 161,
+     "start": 158,
+     "end": 163,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- **Remark `rem:countable-base`.** A complete, locally compact length space has the\nHeine–Borel property and a countable base, so it is separable. The countable-base hypothesis of\nLemma `lemFinite` is therefore redundant. -/\ntheorem countable_base_of_length [CompleteSpace X] [LocallyCompactSpace X]\n    (hX : IsLengthSpace X) :\n    ProperSpace X ∧ SecondCountableTopology X ∧ TopologicalSpace.SeparableSpace X := by",
+     "role": "mathlib_hr"
+    }
+   ]
+  },
+  {
+   "paper": "Lemma 4.2",
+   "title": "If F is finite somewhere, it is finite everywhere and locally Lipschitz",
+   "label": "Lipschitz",
+   "article": [
+    "",
+    "Let $\\mathcal X$ be a metric space with the Heine--Borel property and $\\mu\\in\\mathcal P(\\mathcal X)$. For all $\\phi\\in\\Phi_{\\mathrm{ex}}$, if $F_\\mu^\\phi$ is finite somewhere, then it is finite everywhere and locally Lipschitz continuous."
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.lipschitz",
+     "module": "PHI1Paper.Population",
+     "file": "src/PHI1Paper/Population.lean",
+     "line": 175,
+     "start": 172,
+     "end": 182,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- PHI1 `Lipschitz`: the actual finite extended objective is finite\neverywhere and locally Lipschitz from precisely the finite-growth and\nfinite-somewhere assumptions. This part needs no properness hypothesis. -/\ntheorem lipschitz (em : ∀ P : Prop, P ∨ ¬ P) (μ : CutMeasure X)\n    (d : DistanceData C X) (φ : C → C) (hφ : FiniteGrowthLoss φ)\n    (hSome : FiniteSomewhere μ d φ) :\n    ∃ hFin : ∀ x, FiniteAt μ d φ x,\n      ∀ p₀, ∃ L : C, 0 ≤ L ∧ ∀ p z,\n        d.dist p₀ p ≤ cutPopulationHalf 1 → d.dist p₀ z ≤ cutPopulationHalf 1 →\n        cutDistanceData.dist (finiteObjective em μ d φ hφ.admissible hFin p)\n          (finiteObjective em μ d φ hφ.admissible hFin z) ≤ L*d.dist p z :=",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.lipschitz",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 40,
+     "start": 40,
+     "end": 40,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.lipschitz",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Theorem 4.3",
+   "title": "The φ-mean set is nonempty and compact, with diameter at most 2φ⁻¹(inf F)",
+   "label": "diametro",
+   "article": [
+    "",
+    "Let $\\mathcal X$ be a metric space with the Heine--Borel property, $\\mu\\in\\mathcal P(\\mathcal X)$, and $\\phi\\in\\Phi_{\\mathrm{ex}}$. If $F^\\phi_\\mu$ is finite somewhere, then $\\mathfrak m^\\phi_\\mu$ is a non-empty compact set with diameter bounded by\n$$\\mathrm{diam}(\\mathfrak m^\\phi_\\mu)\\leq 2\\phi^{-1}\\bigl(\\inf_{x\\in\\mathcal X}F^\\phi_\\mu(x)\\bigr).$$"
+   ],
+   "note": "The Mathlib form assumes a proper metric space whose measurable sets contain the open sets, a probability measure, and a loss with `FiniteGrowthLossR`; the mean set is the set of minimizers of the lower integral.",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.diametro",
+     "module": "PHI1Paper.Population",
+     "file": "src/PHI1Paper/Population.lean",
+     "line": 202,
+     "start": 199,
+     "end": 212,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- PHI1 `diametro`: compactness and nonemptiness of the entire mean\nset, an attained greatest lower bound of the objective, an inverse at\nthat value, and the least upper bound of all pairwise distances. -/\ntheorem diametro (em : ∀ P : Prop, P ∨ ¬ P) (μ : CutMeasure X)\n    (hProb : μ.total = 1) (d : DistanceData C X)\n    (hBorel : BorelCompatible d) (hProper : ProperMetric d)\n    (φ : C → C) (hφ : FiniteGrowthLoss φ) (hSome : FiniteSomewhere μ d φ) :\n    HasFiniteCutOpenSubcovers.{u,u} d (meanSet μ d φ) ∧\n      ∃ hFin : ∀ x, FiniteAt μ d φ x,\n        ∃ m ∈ meanSet μ d φ, ∃ r : C, 0 ≤ r ∧\n          φ r = finiteObjective em μ d φ hφ.admissible hFin m ∧\n          IsGLB (Set.range (finiteObjective em μ d φ hφ.admissible hFin))\n            (finiteObjective em μ d φ hφ.admissible hFin m) ∧\n          ∃ D : C, IsLUB (cutPairDistances d (meanSet μ d φ)) D ∧ D ≤ r+r :=",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.diametro",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 41,
+     "start": 41,
+     "end": 41,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.diametro",
+     "role": "wrapper"
+    },
+    {
+     "name": "PHI1Paper.Bridge.diametro_mathlib",
+     "module": "PHI1Paper.BridgeDiametro",
+     "file": "src/PHI1Paper/BridgeDiametro.lean",
+     "line": 81,
+     "start": 77,
+     "end": 86,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- **Theorem 4.3** for Mathlib metric spaces.  If `X` is proper, `P` is a Borel probability\nmeasure, `φ ∈ Φ_ex` and the radial objective is finite at one point, then it is finite\neverywhere, the mean set is non-empty and compact, and its diameter is at most `2 r` where\n`φ r` is the minimal value of the objective. -/\ntheorem diametro_mathlib [ProperSpace X] (hφ : FiniteGrowthLossR φ)\n    (hSome : ∃ p, radialL P φ p ≠ ⊤) :\n    (∀ x, radialL P φ x ≠ ⊤) ∧ IsCompact (meanSetR P φ) ∧ (meanSetR P φ).Nonempty ∧\n      ∃ m ∈ meanSetR P φ, ∃ r : ℝ, 0 ≤ r ∧ φ r = (radialL P φ m).toReal ∧\n        (∀ z, (radialL P φ m).toReal ≤ (radialL P φ z).toReal) ∧\n        ∀ x ∈ meanSetR P φ, ∀ y ∈ meanSetR P φ, dist x y ≤ 2 * r := by",
+     "role": "mathlib"
+    }
+   ]
+  },
+  {
+   "paper": "Lemma 4.4",
+   "title": "Argmin convergence (deterministic lemma)",
+   "label": "argmin",
+   "article": [
+    "Argmin convergence",
+    "Let $\\mathcal X$ be a metric space with the Heine--Borel property, $T$ a non-empty index set, and $(F^t)_{t\\in T}$, $(F^t_n)_{t\\in T,\\,n\\geq 1}$ two families of continuous functions $\\mathcal X\\to\\mathbb R$. Assume:\n\\begin{enumerate}\n\\item[(H1)] For every $t\\in T$, $\\mathfrak m^t:=\\operatorname*{arg\\,min}_{x\\in\\mathcal X}F^t(x)$ is non-empty compact, $m_t:=\\inf F^t>-\\infty$, and $M:=\\sup_{t\\in T}m_t<\\infty$.\n\\item[(H2)] (Uniform tightness.) There is a compact $A\\subseteq\\mathcal X$ with $\\bigcup_{t\\in T}\\mathfrak m^t\\subseteq A$ and a finite $N_0$ such that\n$$\\inf_{t\\in T}\\inf_{y\\notin A}\\min\\bigl(F^t_n(y),F^t(y)\\bigr)\\geq M+1\\qquad\\text{for all }n\\geq N_0.$$\n\\item[(H3)] (Uniform convergence on $A$.) $\\displaystyle\\sup_{t\\in T}\\sup_{x\\in A}|F^t_n(x)-F^t(x)|\\to 0$ as $n\\to\\infty$.\n\\item[(H4)] (Uniform well-separated minima.) For every $\\varepsilon>0$,\n$$\\Delta(\\varepsilon):=\\inf_{t\\in T}\\Bigl(\\inf_{\\substack{x\\in A\\\\ \\rho(x,\\mathfrak m^t)\\geq\\varepsilon}}F^t(x)-m_t\\Bigr)>0,$$\nwith the convention that the inner infimum is $+\\infty$ whenever its constraint set is empty.\n\\end{enumerate}\nThen the sets $\\mathfrak m^t_n:=\\operatorname*{arg\\,min}_{x\\in\\mathcal X}F^t_n(x)$ are non-empty and compact for all sufficiently large $n$, uniformly in $t\\in T$. Moreover, $\\displaystyle\\sup_{t\\in T}\\rho_\\infty(\\mathfrak m^t_n,\\mathfrak m^t)\\to 0$."
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.argmin_Hausdorff",
+     "module": "PHI1Paper.ArgminTheorem",
+     "file": "src/PHI1Paper/ArgminTheorem.lean",
+     "line": 184,
+     "start": 178,
+     "end": 208,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- PHI1 Lemma `argmin`, with H1--H4 expressed using actual finite and\nextended extrema. The Heine--Borel premise and population continuity are\nretained from the article, although the proof needs only the supplied\ncompact trap and continuity of the empirical objectives on it. No unique\nminimizers, given moduli, chosen witnesses or early empirical attainment\nare assumed. The conclusion constructs the literal supremum on a valid tail. -/\ntheorem argmin_Hausdorff\n    (em : ∀ P : Prop, P ∨ ¬ P) (d : DistanceData C X) (_hProper : ProperMetric d)\n    (F : T → X → C) (G : ℕ → T → X → C) (hT : Nonempty T)\n    (_hF : ∀ t, @Continuous X C (cutDistanceTopology d) (cutDistanceTopology cutDistanceData) (F t))\n    (hG : ∀ n t, @Continuous X C (cutDistanceTopology d) (cutDistanceTopology cutDistanceData) (G n t))\n    (hH1 : ∀ t, (cutArgminSet (F t) univ).Nonempty ∧\n      HasFiniteCutOpenSubcovers.{u,u} d (cutArgminSet (F t) univ))\n    (hBound : ∃ B : C, ∀ t, argminMinimumValue em (F t) (hH1 t).1 ≤ B)\n    (A : Set X) (hCompact : HasFiniteCutOpenSubcovers.{u,u} d A)\n    (hIn : ∀ t, cutArgminSet (F t) univ ⊆ A)\n    (hH2 : ∃ N : ℕ, ∀ n ≥ N,\n      finiteLowerCut (argminMinimumSup em F hT (fun t => (hH1 t).1) hBound+1) ⊆\n        argminExteriorInfimum F G A n)\n    (hH3 : ∀ η : C, HasPositiveLowerBound η → ∃ N : ℕ, ∀ n ≥ N,\n      argminObjectiveErrorSup F G A n ⊆ finiteLowerCut η)\n    (hH4 : ∀ ε : C, HasPositiveLowerBound ε →\n      (0 : Q) ∈ argminSeparationInfimum em d F (fun t => (hH1 t).1) A ε) :\n    ∃ N : ℕ,\n    ∃ hEmp : ∀ n t, (cutArgminSet (G (n+N) t) univ).Nonempty ∧\n      HasFiniteCutOpenSubcovers.{u,u} d (cutArgminSet (G (n+N) t) univ),\n    ∃ hTailBound : ∀ n, ∃ B : C, ∀ t,\n      oneSidedHausdorff em d (cutArgminSet (G (n+N) t) univ)\n        (cutArgminSet (F t) univ) (hEmp n t).1 (hEmp n t).2 (hH1 t).1 ≤ B,\n      (∀ n t, cutArgminSet (G (n+N) t) univ ⊆ A) ∧\n      CutConvergesTo (argminTailHausdorffSup em d F G N hT (fun t => (hH1 t).1) hEmp hTailBound) 0 := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.argmin_Hausdorff",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 42,
+     "start": 42,
+     "end": 42,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.argmin_Hausdorff",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Lemma 4.5",
+   "title": "Uniform almost-sure convergence of the empirical objective on a compact set, one loss",
+   "label": "compactGC",
+   "article": [
+    "",
+    "For any non-empty compact set $K\\subseteq\\mathcal X$ and $\\phi\\in\\Phi_{\\mathrm{ex}}$ such that $F^\\phi_\\mu$ is finite at one, hence every, point of $\\mathcal X$, as $n\\to\\infty$,\n$$\\sup_{x\\in K}\\bigl|F^\\phi_n(x)-F^\\phi_\\mu(x)\\bigr|\\overset{\\boldsymbol\\mu-\\mathrm{as}}{\\to}0.$$"
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.compactGC_errorSup",
+     "module": "PHI1Paper.UniformErrorSuprema",
+     "file": "src/PHI1Paper/UniformErrorSuprema.lean",
+     "line": 87,
+     "start": 85,
+     "end": 100,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Fixed-loss compact Glivenko--Cantelli with an actual error-supremum\nsequence. The original finite-somewhere hypothesis supplies all integrals. -/\ntheorem compactGC_errorSup (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure X) (ν : CutMeasure Ω) (hProb : μ.total = 1)\n    (hComplete : MeasureUniqueness.IsCompleteCutMeasure ν)\n    (d : DistanceData C X) (hBorel : BorelCompatible d)\n    (φ : C → C) (hφ : FiniteGrowthLoss φ) (hSome : FiniteSomewhere μ d φ)\n    (T : ℕ → Ω → X) (hT : ∀ k, Measurable (T k))\n    (hMap : ∀ k, ν.map (T k) (hT k) = μ)\n    (hind : ∀ i j, i ≠ j → CutEventIndependent ν (hT i) (hT j))\n    {K : Set X} (hCompact : HasFiniteCutOpenSubcovers.{u,u} d K) :\n    ∃ hFin : ∀ x, FiniteAt μ d φ x,\n    ∃ E : Set Ω, ∃ hE : MeasurableSet E, ν.value E hE = 0 ∧\n      ∀ ω ∉ E, ∀ η : C, HasPositiveLowerBound η → ∃ N : ℕ, ∀ n ≥ N,\n        uniformErrorSup K (fun n => cutEmpiricalRadialCost d φ (fun i => T i ω) n)\n          (finiteObjective em μ d φ hφ.admissible hFin) n ⊆ finiteLowerCut η := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.compactGC_errorSup",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 43,
+     "start": 43,
+     "end": 43,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.compactGC_errorSup",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Lemma 4.6",
+   "title": "A compact set contains the mean set and, from a random integer on, all low values of F and F_n lie inside it, one loss",
+   "label": "compactTight",
+   "article": [
+    "",
+    "Let $\\phi\\in\\Phi_{\\mathrm{ex}}$ be such that $F^\\phi_\\mu$ is finite at one, hence every, point of $\\mathcal X$, and set $m:=\\inf_{x\\in\\mathcal X}F^\\phi_\\mu(x)$. There is an a.s.\\ finite random integer $N$ and a compact set $A\\subseteq\\mathcal X$ containing $\\mathfrak m^\\phi$ such that for all $n\\geq N$,\n$$\\inf_{y\\notin A}\\min\\bigl(F^\\phi_\\mu(y),F^\\phi_n(y)\\bigr)\\geq m+1.$$"
+   ],
+   "note": "The random integer N is expressed by a measurable null set E: for every ω ∉ E there is an N with the stated inclusions for all n ≥ N.",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.compactTight",
+     "module": "PHI1Paper.FixedHausdorff",
+     "file": "src/PHI1Paper/FixedHausdorff.lean",
+     "line": 25,
+     "start": 22,
+     "end": 40,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The literal compactTight threshold `m+1` in the manuscript. A universal\nlower bound off the ball expresses the displayed infimum inequality,\nincluding the empty-complement convention. Completeness is not needed. -/\ntheorem compactTight (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure X) (ν : CutMeasure Ω) (hProb : μ.total = 1)\n    (d : DistanceData C X) (hBorel : BorelCompatible d) (hProper : ProperMetric d)\n    (φ : C → C) (hφ : FiniteGrowthLoss φ) (hSome : FiniteSomewhere μ d φ)\n    (T : ℕ → Ω → X) (hT : ∀ k, Measurable (T k))\n    (hMap : ∀ k, ν.map (T k) (hT k) = μ)\n    (hind : ∀ i j, i ≠ j → CutEventIndependent ν (hT i) (hT j)) :\n    ∃ hFin : ∀ x, FiniteAt μ d φ x,\n    ∃ z ∈ meanSet μ d φ,\n      let F := finiteObjective em μ d φ hφ.admissible hFin\n      IsGLB (Set.range F) (F z) ∧\n      ∃ R : ℕ, meanSet μ d φ ⊆ cutIntegerClosedBall d z R ∧\n        HasFiniteCutOpenSubcovers.{u,u} d (cutIntegerClosedBall d z R) ∧\n        ∃ E : Set Ω, ∃ hE : MeasurableSet E, ν.value E hE = 0 ∧\n          ∀ ω ∉ E, ∃ N : ℕ, ∀ n ≥ N, ∀ x ∉ cutIntegerClosedBall d z R,\n            F z+1 ≤ F x ∧ F z+1 ≤ cutEmpiricalRadialCost d φ (fun i => T i ω) n x := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.compactTight",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 44,
+     "start": 44,
+     "end": 44,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.compactTight",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Lemma 4.7",
+   "title": "Uniform almost-sure convergence of the empirical objective on a compact set, uniformly over a dominated family of losses",
+   "label": "compactGCUnif",
+   "article": [
+    "",
+    "Let $\\Psi\\subseteq\\Phi_{\\mathrm{ex}}$ be non-empty and dominated from above by an envelope $\\psi\\in\\Phi_{\\mathrm{ex}}$ such that $F^\\psi_\\mu$ is finite at one point. Then for any non-empty compact $K\\subseteq\\mathcal X$, as $n\\to\\infty$,\n$$\\sup_{\\phi\\in\\Psi}\\sup_{x\\in K}|F^\\phi_n(x)-F^\\phi_\\mu(x)|\\overset{\\boldsymbol\\mu-\\mathrm{as}}{\\to}0.$$"
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.compactGCUnif_errorSup",
+     "module": "PHI1Paper.UniformErrorSuprema",
+     "file": "src/PHI1Paper/UniformErrorSuprema.lean",
+     "line": 107,
+     "start": 105,
+     "end": 123,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Joint loss/centre uniform law with its actual all-index extended\nerror supremum. No compactness or nonemptiness of the loss family is added. -/\ntheorem compactGCUnif_errorSup (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure X) (ν : CutMeasure Ω) (hProb : μ.total = 1)\n    (hComplete : MeasureUniqueness.IsCompleteCutMeasure ν)\n    (d : DistanceData C X) (hBorel : BorelCompatible d)\n    (Ψ : Set (C → C)) (ψ : C → C) (hψ : FiniteGrowthLoss ψ)\n    (hΨ : ∀ φ ∈ Ψ, AdmissibleLoss φ) (hDom : ∀ φ ∈ Ψ, ∀ t, 0 ≤ t → φ t ≤ ψ t)\n    (hSome : FiniteSomewhere μ d ψ) {K : Set X} (hCompact : HasFiniteCutOpenSubcovers.{u,u} d K)\n    (T : ℕ → Ω → X) (hT : ∀ k, Measurable (T k))\n    (hMap : ∀ k, ν.map (T k) (hT k) = μ)\n    (hind : ∀ i j, i ≠ j → CutEventIndependent ν (hT i) (hT j)) :\n    let hFin := family_finiteAt em μ d Ψ ψ hψ hSome hDom\n    ∃ E : Set Ω, ∃ hE : MeasurableSet E, ν.value E hE = 0 ∧\n      ∀ ω ∉ E, ∀ η : C, HasPositiveLowerBound η → ∃ N : ℕ, ∀ n ≥ N,\n        uniformErrorSup (univ : Set (Ψ × K))\n          (fun n p => cutEmpiricalRadialCost d p.1.val (fun i => T i ω) n p.2.val)\n          (fun p => finiteObjective em μ d p.1.val (hΨ p.1.val p.1.property) (hFin p.1) p.2.val)\n          n ⊆ finiteLowerCut η := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.compactGCUnif_errorSup",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 45,
+     "start": 45,
+     "end": 45,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.compactGCUnif_errorSup",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Lemma 4.8",
+   "title": "The class {φ(d(z,·)) : φ∈Ψ} is Glivenko–Cantelli",
+   "label": "glivenko",
+   "article": [
+    "",
+    "Let $\\mu\\in\\mathcal P(\\mathcal X)$ and $\\Psi\\subseteq\\Phi_{\\mathrm{ex}}$ be non-empty and dominated from above by an envelope $\\psi\\in\\Phi_{\\mathrm{ex}}$ such that $F^\\psi_\\mu$ is finite at one point. Then for any $z\\in\\mathcal X$, the class of functions $\\mathcal F:=\\{f_\\phi:x\\mapsto\\phi(\\rho(z,x)):\\phi\\in\\Psi\\}$ is $\\mu$-Glivenko--Cantelli."
+   ],
+   "note": "The proof in the article uses bracketing numbers; the formal proof uses finite approximations directly. The statement is the same.",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.glivenko_errorSup",
+     "module": "PHI1Paper.UniformErrorSuprema",
+     "file": "src/PHI1Paper/UniformErrorSuprema.lean",
+     "line": 130,
+     "start": 128,
+     "end": 146,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The one-centre Glivenko--Cantelli theorem with its actual supremum\nover all dominated losses, on exactly the original almost-sure event. -/\ntheorem glivenko_errorSup (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure X) (ν : CutMeasure Ω) (hProb : μ.total = 1)\n    (hComplete : MeasureUniqueness.IsCompleteCutMeasure ν)\n    (d : DistanceData C X) (hBorel : BorelCompatible d)\n    (Ψ : Set (C → C)) (ψ : C → C) (hψ : FiniteGrowthLoss ψ)\n    (hΨ : ∀ φ ∈ Ψ, AdmissibleLoss φ) (hDom : ∀ φ ∈ Ψ, ∀ t, 0 ≤ t → φ t ≤ ψ t)\n    (hSome : FiniteSomewhere μ d ψ) (z : X)\n    (T : ℕ → Ω → X) (hT : ∀ k, Measurable (T k))\n    (hMap : ∀ k, ν.map (T k) (hT k) = μ)\n    (hind : ∀ i j, i ≠ j → CutEventIndependent ν (hT i) (hT j)) :\n    let hFin := family_finiteAt em μ d Ψ ψ hψ hSome hDom\n    ∃ E : Set Ω, ∃ hE : MeasurableSet E, ν.value E hE = 0 ∧\n      ∀ ω ∉ E, ∀ η : C, HasPositiveLowerBound η → ∃ N : ℕ, ∀ n ≥ N,\n        uniformErrorSup (univ : Set Ψ)\n          (fun n φ => cutEmpiricalRadialCost d φ.val (fun i => T i ω) n z)\n          (fun φ => finiteObjective em μ d φ.val (hΨ φ.val φ.property) (hFin φ) z)\n          n ⊆ finiteLowerCut η := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.glivenko_errorSup",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 46,
+     "start": 46,
+     "end": 46,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.glivenko_errorSup",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Lemma 4.9",
+   "title": "Compact localization uniformly over a dominated, non-degenerate family of losses",
+   "label": "compactTightUnif",
+   "article": [
+    "",
+    "Let $\\Psi\\subseteq\\Phi_{\\mathrm{ex}}$ be non-empty and dominated from above by an envelope $\\psi\\in\\Phi_{\\mathrm{ex}}$ such that $F^\\psi_\\mu$ is finite at one point, and non-degenerate, i.e.\\ $\\phi_*:=\\inf_{\\phi\\in\\Psi}\\phi(1)>0$. Set $\\lambda:=\\inf F^\\psi_\\mu$. There is an a.s.\\ finite random integer $N$ and a compact set $A\\subseteq\\mathcal X$ containing $\\bigcup_{\\phi\\in\\Psi}\\mathfrak m^\\phi$ such that for all $n\\geq N$,\n$$\\inf_{\\phi\\in\\Psi}\\inf_{y\\notin A}\\min\\bigl(F^\\phi_\\mu(y),F^\\phi_n(y)\\bigr)\\geq \\lambda+1.$$"
+   ],
+   "note": "As in Lemma 4.6, the random integer N is expressed by a measurable null set.",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.compactTightUnif",
+     "module": "PHI1Paper.UniformLocalization",
+     "file": "src/PHI1Paper/UniformLocalization.lean",
+     "line": 137,
+     "start": 133,
+     "end": 157,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Article `compactTightUnif`, in relational form: the envelope minimum\nis attained, all population mean sets are trapped, and outside one compact\nset both objectives are bounded below by the envelope minimum plus one.\nWe retain the stronger sublevel-trap conclusion for empirical minima. -/\ntheorem compactTightUnif (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure X) (ν : CutMeasure Ω) (hProb : μ.total = 1)\n    (d : DistanceData C X) (hBorel : BorelCompatible d) (hProper : ProperMetric d)\n    (Ψ : Set (C → C)) (ψ : C → C) (hψ : FiniteGrowthLoss ψ)\n    (hΨ : ∀ φ ∈ Ψ, AdmissibleLoss φ) (hDom : ∀ φ ∈ Ψ, ∀ t, 0 ≤ t → φ t ≤ ψ t)\n    (hSome : FiniteSomewhere μ d ψ) {a : C} (ha : HasPositiveLowerBound a)\n    (haΨ : ∀ φ ∈ Ψ, a ≤ φ 1)\n    (T : ℕ → Ω → X) (hT : ∀ k, Measurable (T k))\n    (hMap : ∀ k, ν.map (T k) (hT k) = μ)\n    (hind : ∀ i j, i ≠ j → CutEventIndependent ν (hT i) (hT j)) :\n    let hFin := family_finiteAt em μ d Ψ ψ hψ hSome hDom\n    let F (φ : Ψ) := finiteObjective em μ d φ.val (hΨ φ.val φ.property) (hFin φ)\n    let G (ω : Ω) (n : ℕ) (φ : Ψ) := cutEmpiricalRadialCost d φ.val (fun i => T i ω) n\n    let P := finiteObjective em μ d ψ hψ.admissible (lemFinite_forward em μ d ψ hψ hSome)\n    ∃ z ∈ meanSet μ d ψ, IsGLB (Set.range P) (P z) ∧ ∃ K : Set X,\n      HasFiniteCutOpenSubcovers.{u,u} d K ∧ (∀ φ : Ψ, meanSet μ d φ.val ⊆ K) ∧\n      (∀ φ : Ψ, ∀ x ∉ K, P z+1 ≤ F φ x) ∧\n      ∃ E : Set Ω, ∃ hE : MeasurableSet E, ν.value E hE = 0 ∧\n        ∀ ω ∉ E, ∃ N : ℕ, ∀ n ≥ N, 0 < n ∧\n          (∀ φ : Ψ, ∀ x ∉ K, P z+1 ≤ G ω n φ x) ∧\n          (∀ φ : Ψ, cutArgminSet (G ω n φ) univ ⊆ K) := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.compactTightUnif",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 47,
+     "start": 47,
+     "end": 47,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.compactTightUnif",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Lemma 4.10",
+   "title": "For Ψ compact and dominated, the family of restrictions of F^φ to A, φ∈Ψ, is compact in C(A)",
+   "label": "contt",
+   "article": [
+    "",
+    "Let $\\Psi\\subseteq\\Phi_{\\mathrm{ex}}$ be compact and dominated from above by an envelope $\\psi\\in\\Phi_{\\mathrm{ex}}$ such that $F^\\psi_\\mu$ is finite at one point. Then for any non-empty compact $A\\subseteq\\mathcal X$, the family $\\mathcal F:=\\{F^\\phi_\\mu|_A:\\phi\\in\\Psi\\}$ is a compact subset of $C(A)$."
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.contt_continuousObjectives",
+     "module": "PHI1Paper.ArticleCompactFamilies",
+     "file": "src/PHI1Paper/ArticleCompactFamilies.lean",
+     "line": 21,
+     "start": 18,
+     "end": 32,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Article `contt` in the actual native space of continuous functions\non K, equipped with its constructed supremum metric. Both continuity and\nthe required supremum bounds are derived, rather than supplied as data. -/\ntheorem contt_continuousObjectives [MeasurableSpace X]\n    (em : ∀ P : Prop, P ∨ ¬ P) (μ : CutMeasure X) (hProb : μ.total = 1)\n    (d : DistanceData C X) (hBorel : BorelCompatible d)\n    (Ψ : Set (C → C)) (ψ : C → C) (hψ : FiniteGrowthLoss ψ)\n    (hΨ : ∀ φ ∈ Ψ, FiniteGrowthLoss φ)\n    (hDom : ∀ φ ∈ Ψ, ∀ t, 0 ≤ t → φ t ≤ ψ t)\n    (hSome : FiniteSomewhere μ d ψ) (hΨCompact : HasLossOpenSubcovers.{w} Ψ)\n    {K : Set X} (hCompact : HasFiniteCutOpenSubcovers.{u,u} d K) (hKne : K.Nonempty) :\n    let hFin := family_finiteAt em μ d Ψ ψ hψ hSome hDom\n    let F (φ : Ψ) := finiteObjective em μ d φ.val (hΨ φ.val φ.property).admissible (hFin φ)\n    HasFiniteCutOpenSubcovers.{u,w} (continuousObjectiveDistanceData em d hCompact hKne)\n      (continuousObjectiveRestrictions d K (Set.range F)) := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.contt_continuousObjectives",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 48,
+     "start": 48,
+     "end": 48,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.contt_continuousObjectives",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Lemma 4.11",
+   "title": "Uniform positive separation gap for a compact family in C(A) with unique minimizers",
+   "label": "epi",
+   "article": [
+    "",
+    "Let $A$ be compact and let $\\mathcal F\\subseteq C(A)$ be compact in the sup norm. Assume every $F\\in\\mathcal F$ has a unique minimizer $x_F\\in A$. Then for every $\\varepsilon>0$,\n\\begin{align*}\n\\inf_{F\\in\\mathcal F}\\Bigl(\\inf_{\\substack{x\\in A\\\\ \\rho(x,x_F)\\geq\\varepsilon}}F(x)-F(x_F)\\Bigr)>0,\n\\end{align*}\nwith the convention that the inner infimum is $+\\infty$ if the displayed set is empty."
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.epi_continuousObjectives",
+     "module": "PHI1Paper.ArticleCompactFamilies",
+     "file": "src/PHI1Paper/ArticleCompactFamilies.lean",
+     "line": 44,
+     "start": 41,
+     "end": 52,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Article `epi` with compactness in the actual supremum metric on C(K)\nand the literal extended nested separation infimum. Empty competitor\nsets have the previously proved +infinity interpretation. -/\ntheorem epi_continuousObjectives (em : ∀ P : Prop, P ∨ ¬ P)\n    (d : DistanceData C X) {K : Set X}\n    (hCompact : HasFiniteCutOpenSubcovers.{u,u} d K) (hKne : K.Nonempty)\n    (A : Set (X → C)) (hCont : ∀ f ∈ A, CutContinuousOn d K f)\n    (hA : HasFiniteCutOpenSubcovers.{u,u} (continuousObjectiveDistanceData em d hCompact hKne)\n      (continuousObjectiveRestrictions d K A))\n    (hUnique : ∀ f ∈ A, UniqueMinOn K f)\n    {ε : C} (hε : HasPositiveLowerBound ε) :\n    (0 : Q) ∈ compactFamilySeparation d K A ε :=",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.epi_continuousObjectives",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 49,
+     "start": 49,
+     "end": 49,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.epi_continuousObjectives",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Proposition 5.1",
+   "title": "Chebyshev limit: the p-mean sets converge to the Chebyshev centre set as p→∞",
+   "label": "chebyshev",
+   "article": [
+    "",
+    "Let $\\mathcal X$ be a Heine--Borel metric space, $\\mu\\in\\mathcal P(\\mathcal X)$ with compact support $K$, and $\\phi_p(t):=t^p$ for $p\\geq 1$. Then, as $p\\to\\infty$,\n$$\\rho_\\infty\\bigl(\\mathfrak m^{\\phi_p}_\\mu,\\,\\mathfrak m^\\infty_\\mu\\bigr)\\to 0.$$"
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.chebyshev",
+     "module": "PHI1Paper.ChebyshevLimit",
+     "file": "src/PHI1Paper/ChebyshevLimit.lean",
+     "line": 275,
+     "start": 273,
+     "end": 281,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- PHI1 `chebyshev`: actual finite one-sided Hausdorff convergence,\nquantified over all real p >= 1 rather than over a sequence of exponents. -/\ntheorem chebyshev (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure X) (hProb : μ.total = 1) (d : DistanceData C X)\n    (hBorel : CutBorelMeasurable d) (hProper : ProperMetric d)\n    (hKc : HasFiniteCutOpenSubcovers.{u,u} d (cutMeasureSupport d μ)) :\n    ∀ ε : Q, 0 < ε → ∃ N : ℕ, ∀ p : C, ∀ hp : 1 ≤ p, (N : C) ≤ p →\n      0 ≤ chebyshevHausdorff em μ hProb d hBorel hProper hKc p hp ∧\n      chebyshevHausdorff em μ hProb d hBorel hProper hKc p hp ≤ q ε := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.chebyshev",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 50,
+     "start": 50,
+     "end": 50,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.chebyshev",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Proposition 5.2",
+   "title": "Explicit two-point power mean",
+   "label": "prop:two-point-phi-p",
+   "article": [
+    "Explicit two-point power mean",
+    "Let $L>0$, let $a\\in(0,1)$, and consider the probability measure\n\\begin{align*}\n\\mu=a\\,\\delta_0+(1-a)\\,\\delta_L\n\\end{align*}\non the interval $[0,L]$ with the Euclidean distance. For $p\\ge1$, set\n\\begin{align*}\nF_p(t):=a|t|^p+(1-a)|L-t|^p,\\qquad t\\in[0,L].\n\\end{align*}\nIf $p>1$, then $F_p$ has the unique minimizer\n\\begin{align*}\n t_p=\n \\frac{(1-a)^{1/(p-1)}}{a^{1/(p-1)}+(1-a)^{1/(p-1)}}\\,L, \\quad\\mbox{equivalently},\\quad\n\\frac{t_p}{L-t_p}=\\left(\\frac{1-a}{a}\\right)^{1/(p-1)}.\n\\end{align*}\nFor $p=1$, the minimizer is $0$ if $a>1/2$, is $L$ if $a<1/2$, and is the whole interval $[0,L]$ if $a=1/2$. Moreover, if $a\\ne1/2$, then $t_p\\to0$ as $p\\downarrow1$ when $a>1/2$, while $t_p\\to L$ as $p\\downarrow1$ when $a<1/2$, and in all cases $t_p\\to L/2$ as $p\\to\\infty$."
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.twoPointInterval_power_explicit",
+     "module": "PHI1Paper.TwoPointPowerInterval",
+     "file": "src/PHI1Paper/TwoPointPowerInterval.lean",
+     "line": 36,
+     "start": 34,
+     "end": 41,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- At every exponent greater than one there is exactly one power mean,\nand its coordinate is the displayed closed-form split. -/\ntheorem twoPointInterval_power_explicit (em : ∀ P : Prop, P ∨ ¬ P) (L a : PositiveCut)\n    (hb : HasPositiveLowerBound (1-a.1)) (p : C) (hp : 1 ≤ p)\n    (hExp : HasPositiveLowerBound (p-1)) (x : TwoPointInterval L.1) :\n    x ∈ radialMinimizers (twoPointIntervalMeasure em L a hb) (twoPointIntervalMetric L.1)\n      (cutNonnegativePower p hp) ↔ x.1 =\n        (cutTwoPointPowerPart L a ⟨1-a.1,hb⟩ ⟨p-1,hExp⟩).1 :=",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.twoPointInterval_power_existsUnique",
+     "module": "PHI1Paper.TwoPointPowerInterval",
+     "file": "src/PHI1Paper/TwoPointPowerInterval.lean",
+     "line": 45,
+     "start": 45,
+     "end": 49,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "theorem twoPointInterval_power_existsUnique (em : ∀ P : Prop, P ∨ ¬ P) (L a : PositiveCut)\n    (hb : HasPositiveLowerBound (1-a.1)) (p : C) (hp : 1 ≤ p)\n    (hExp : HasPositiveLowerBound (p-1)) :\n    ∃! x : TwoPointInterval L.1, x ∈ radialMinimizers (twoPointIntervalMeasure em L a hb)\n      (twoPointIntervalMetric L.1) (cutNonnegativePower p hp) := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.twoPointInterval_power_existsUnique",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 58,
+     "start": 58,
+     "end": 58,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.twoPointInterval_power_existsUnique",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Proposition 5.3",
+   "title": "Scale invariance of two-point φ-means characterizes φ(t)=c t^p",
+   "label": "prop:two-point-scale-invariance",
+   "article": [
+    "Scale invariance of two-point $\\phi$-means",
+    "Let $\\phi\\in\\Phi$. For $w\\in(0,1)$ and $L>0$, set\n\\[\nA_\\phi(w,L):=\\left\\{\\frac{x}{L}:x\\in\\mathfrak m^\\phi_{w\\delta_0+(1-w)\\delta_L}\\right\\},\n\\]\nwhere the mean is taken on $[0,L]$ with the Euclidean distance. The set $A_\\phi(w,L)$ is independent of $L>0$ for every $w\\in(0,1)$ if and only if $\\phi(t)=c\\,t^p$ for some $c>0$ and $p\\geq1$."
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.twoPoint_scale_invariance",
+     "module": "PHI1Paper.TwoPointScaleInvariance",
+     "file": "src/PHI1Paper/TwoPointScaleInvariance.lean",
+     "line": 246,
+     "start": 245,
+     "end": 249,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Literal native `prop:two-point-scale-invariance`, including the zero endpoint. -/\ntheorem twoPoint_scale_invariance (em : ∀ P : Prop, P ∨ ¬ P)\n    {φ : C → C} (hφ : AdmissibleLoss φ) :\n    ActualTwoPointScaleInvariant em φ ↔ ∃ (c p : C), HasPositiveLowerBound c ∧\n      ∃ hp : 1 ≤ p, ∀ t : C, 0 ≤ t → φ t = c*cutNonnegativePower p hp t := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.twoPoint_scale_invariance",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 51,
+     "start": 51,
+     "end": 51,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.twoPoint_scale_invariance",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Lemma 6.1",
+   "title": "Bisectors have volume zero",
+   "label": "bisector",
+   "article": [
+    "",
+    "Let $\\mathcal X$ be a complete connected Riemannian manifold and $p,q\\in\\mathcal X$ two distinct points. Then the bisector\n$$\\mathcal X^{p,q}:=\\{z\\in\\mathcal X:\\rho(z,p)=\\rho(z,q)\\}$$\nhas volume measure zero."
+   ],
+   "note": "Manifolds are given by atlases (see section 1); Lemma 6.1 assumes a countable base and sequential completeness. The formal proof covers the bisector directly by sets of small total volume; it is not the cut-locus argument of Appendix B.",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Riemannian.bisector_null",
+     "module": "PHI1Paper.GateArticle",
+     "file": "src/PHI1Paper/GateArticle.lean",
+     "line": 103,
+     "start": 101,
+     "end": 109,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- PHI1, bisector. Second countability is the topological predicate.\nThe first conclusion has no volume parameter. -/\ntheorem Riemannian.bisector_null [SecondCountableTopology (↥Z)]\n    (a : Riemannian J₀) (comp : Complete (a.canonical em)) {p q : ↥Z} (ne : p≠q)\n    {c : C} (hc : 0≤c) :\n    let d := a.canonical em\n    letI : MeasurableSpace (↥Z) := cutBorelSpace d\n    (∀ δ t : C, 0<δ → 0<t → Budget d n c (bisector d p q) δ t) ∧\n    ∀ H : Supplied d n c, MeasurableSet (bisector d p q) ∧ H.mass (bisector d p q)=some 0 := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Theorem 6.2",
+   "title": "Uniqueness of the φ-mean of isotropic densities on symmetric spaces",
+   "label": "symm",
+   "article": [
+    "",
+    "Let $\\mathcal X$ be a symmetric space and let $\\mu=\\mu_{f,\\hat x}$. Let $\\phi:\\mathbb R_+\\to\\mathbb R_+$ be any strictly increasing function (\\emph{not} necessarily convex or in $\\Phi_{\\mathrm{ex}}$) for which $F^\\phi_\\mu(x)<\\infty$ for every $x\\in\\mathcal X$. Then the unique $\\phi$-mean of $\\mu$ is $\\mathfrak m^\\phi_\\mu=\\{\\hat x\\}$."
+   ],
+   "note": "At each point the formal statement assumes an involutive isometry fixing the point whose differential there is minus the identity.",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Riemannian.symmetric_mean",
+     "module": "PHI1Paper.GateArticle",
+     "file": "src/PHI1Paper/GateArticle.lean",
+     "line": 122,
+     "start": 120,
+     "end": 132,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- PHI1, symmetric space. The proof uses no second countability or\ncompleteness and no convexity, growth, or continuity of the loss. -/\ntheorem Riemannian.symmetric_mean (a : Riemannian J₀) (r : Reflections J₀ IsOpen)\n    (p : ↥Z) (c : C) :\n    let d := a.canonical em\n    letI : MeasurableSpace (↥Z) := cutBorelSpace d\n    ∀ (H : Supplied d n c) (μ : CutMeasure (↥Z)) (ρ φ : C → C),\n    HasPositiveLowerBound μ.total →\n    (∀ t, 0≤t → 0≤ρ t) → (∀ t, 0≤t → 0≤φ t) →\n    StrictAntiOn ρ (range (d.dist p)) → StrictMonoOn φ (Ici 0) →\n    ExtendedDensity μ (fun S => below (H.mass S)) (fun x => ρ (d.dist p x)) →\n    (∀ y, HasFiniteValue μ (fun x => φ (d.dist y x))) →\n    radialMinimizers μ d φ = {p} :=",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Lemma A.1",
+   "title": "Φ_ex equals {γ^{(t)}<∞} and {limsup φ(x+t)/φ(x)<∞}",
+   "label": "powergamma",
+   "article": [
+    "",
+    " For any $t>0$,\n$$\\Phi_{\\mathrm{ex}}=\\Bigl\\{\\phi\\in\\Phi:\\gamma_{\\phi}^{(t)}:=\\sup_{x\\in\\mathbb R_+}\\frac{\\phi(x+t)}{\\phi(x)+\\phi(t)}<\\infty\\Bigr\\}=\\Bigl\\{\\phi\\in\\Phi:\\limsup_{x\\to\\infty}\\frac{\\phi(x+t)}{\\phi(x)}<\\infty\\Bigr\\}.$$"
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.powergamma",
+     "module": "PHI1Paper.GrowthAppendix",
+     "file": "src/PHI1Paper/GrowthAppendix.lean",
+     "line": 24,
+     "start": 20,
+     "end": 28,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- PHI1 `powergamma`: the finite unit characteristic is equivalent to\nexistence of the actual finite supremum at any positive step, and to an\neventual finite bound on the unnormalised ratio. The last condition is the\nfinite-limsup formulation, expressed without an extended-limsup operator. -/\ntheorem powergamma (em : ∀ P : Prop, P ∨ ¬ P) {φ : C → C}\n    (hφ : AdmissibleLoss φ) (t : PositiveCut) :\n    (HasFiniteCutStepGrowth φ 1 ↔\n      ∃ γ : C, IsLUB (cutStepGrowthRatios φ t.1 hφ.nonnegative (hφ.positiveAt t)) γ) ∧\n    (HasFiniteCutStepGrowth φ 1 ↔ HasEventuallyBoundedCutStepRatio φ t.1) := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.powergamma",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 53,
+     "start": 53,
+     "end": 53,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.powergamma",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Lemma A.2",
+   "title": "φ ∈ Φ_ex is bounded by γ(γ^x−1)/(γ−1)·φ(1)",
+   "label": "dominion",
+   "article": [
+    "",
+    "Functions in $\\Phi_{\\mathrm{ex}}$ are dominated by exponentials. If $\\phi\\in\\Phi_{\\mathrm{ex}}$ with $\\gamma=\\gamma_\\phi>1$, then\n$$\\phi(x)\\leq \\gamma\\frac{\\gamma^x-1}{\\gamma-1}\\phi(1)\\qquad\\forall x\\geq 0.$$\nFor $\\gamma=1$, $\\phi(x)=x\\phi(1)$."
+   ],
+   "note": "The Lean statement is the bound of the article, γ(γ^x−1)/(γ−1)·φ(1), for every φ ∈ Φ_ex (one direction).",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.cutGrowthCharacteristic_exponential_dominion",
+     "module": "PHI1Paper.ExponentialDominion",
+     "file": "src/PHI1Paper/ExponentialDominion.lean",
+     "line": 283,
+     "start": 281,
+     "end": 293,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- PHI1's sharp `dominion` bound with the actual supremum characteristic,\nnot an independently supplied upper coefficient. -/\ntheorem cutGrowthCharacteristic_exponential_dominion\n    (em : ∀ P : Prop, P ∨ ¬ P) {φ : C → C}\n    (hConvex : HasNonnegativeCutChordConvexity φ) (hZero : φ 0 = 0)\n    (hNonnegative : ∀ t, 0 ≤ t → 0 ≤ φ t) (hLossOne : HasPositiveLowerBound (φ 1))\n    (hGrowth : HasFiniteCutStepGrowth φ 1)\n    (hGamma : HasPositiveLowerBound\n      (cutGrowthCharacteristic em φ 1 hNonnegative hLossOne hGrowth - 1)) :\n    let g : PositiveCut := ⟨cutGrowthCharacteristic em φ 1 hNonnegative hLossOne hGrowth,\n      cutScaleBalance_onePositive.mono\n        (cutGrowthCharacteristic_ge_one em hZero hNonnegative hLossOne hGrowth)⟩\n    ∀ x, 0 ≤ x → φ x ≤ cutExponentialLossMajorant g hGamma (φ 1) x := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Lemma A.3",
+   "title": "Increment bound φ(x+h)−φ(x) ≤ h(γφ(1)+(γ−1)φ(x)) and midpoint inequality 2φ(a/2) ≤ φ(b)+φ(c)",
+   "label": "lemDifferences",
+   "article": [
+    "",
+    "Let $\\phi\\in\\Phi_{\\mathrm{ex}}$ with $\\gamma=\\gamma_\\phi$. Then:\n\\begin{enumerate}\n\\item For any $h\\in(0,1]$ and $x\\geq0$,\n$$\\phi(x+h)-\\phi(x)\\leq h\\bigl(\\gamma\\phi(1)+(\\gamma-1)\\phi(x)\\bigr).$$\n\\item If $a,b,c\\geq 0$ satisfy $a\\leq b+c$, then $2\\phi(a/2)\\leq \\phi(b)+\\phi(c)$.\n\\end{enumerate}"
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.cutGrowthCharacteristic_increment_le",
+     "module": "PHI1Paper.GrowthCharacteristic",
+     "file": "src/PHI1Paper/GrowthCharacteristic.lean",
+     "line": 208,
+     "start": 206,
+     "end": 215,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The native exact version of `lemDifferences` (i) at the actual unit\ncharacteristic. -/\ntheorem cutGrowthCharacteristic_increment_le\n    (em : ∀ P : Prop, P ∨ ¬ P) {φ : C → C}\n    (hConvex : HasNonnegativeCutChordConvexity φ)\n    (hNonnegative : ∀ t, 0 ≤ t → 0 ≤ φ t) (hLossOne : HasPositiveLowerBound (φ 1))\n    (hGrowth : HasFiniteCutStepGrowth φ 1) {x h : C}\n    (hx : 0 ≤ x) (hh : 0 ≤ h) (hhOne : h ≤ 1) :\n    let γ := cutGrowthCharacteristic em φ 1 hNonnegative hLossOne hGrowth\n    φ (x + h) - φ x ≤ h * (γ * φ 1 + (γ - 1) * φ x) :=",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.cutLoss_midpoint_le_of_triangle",
+     "module": "PHI1Paper.LossGrowth",
+     "file": "src/PHI1Paper/LossGrowth.lean",
+     "line": 90,
+     "start": 88,
+     "end": 95,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- PHI1, Lemma `lemDifferences` (ii). The argument uses the single\nmidpoint of `b,c`; it does not select between order cases. -/\ntheorem cutLoss_midpoint_le_of_triangle {φ : C → C}\n    (hConvex : HasNonnegativeCutChordConvexity φ)\n    (hMon : ∀ u v, 0 ≤ u → u ≤ v → φ u ≤ φ v)\n    {a b c : C} (ha : 0 ≤ a) (hb : 0 ≤ b) (hc : 0 ≤ c)\n    (hTriangle : a ≤ b + c) :\n    φ (cutHalf * a) + φ (cutHalf * a) ≤ φ b + φ c := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Proposition E.1",
+   "title": "S_n is isomorphic to the cellular symmetry group of the projectivized and of the conical ultrametric space (n≥3)",
+   "label": "prop:Un-symmetry",
+   "article": [
+    "Cellular ambient symmetry group of the standard ultrametric embedding",
+    "For $n\\ge3$, the natural action of $S_n$ induces an isomorphism\n\\begin{align*}\nS_n\\cong\n\\operatorname{Aut}^{\\rm cell}_{\\rm Euc (\\Delta_N)}\\bigl(\\widetilde{\\mathcal T}_n\\bigr)=\\operatorname{Aut}^{\\rm cell}_{\\rm Euc (\\mathbb R^N)}\\bigl({\\mathcal T}_n\\bigr),\n\\end{align*}\nwhere the projective group consists of Euclidean affine isometries of $\\Delta_N$ preserving the topology cells, and the conical group consists of linear orthogonal maps of $\\mathbb R^N$ preserving the topology cones. Every such projective symmetry is induced by a unique relabeling of the leaves,\n\\begin{align*}\nT(d)_{ij}=d_{\\sigma^{-1}(i)\\sigma^{-1}(j)}\n\\end{align*}\nfor some $\\sigma\\in S_n$.\nFor the standard conical embedding ${\\mathcal T}_n\\subset\\mathbb R^N$, the cellular linear orthogonal symmetry group is again the natural copy of $S_n$."
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.TreeSymmetry.projective_symmetry_iff_unique_leaf_relabeling",
+     "module": "PHI1Paper.Native.ChoiceFreePHI1TreeSymmetry",
+     "file": "src/PHI1Paper/Native/ChoiceFreePHI1TreeSymmetry.lean",
+     "line": 131,
+     "start": 129,
+     "end": 135,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- PHI1 `prop:Un-symmetry`, projective clause: the actual cellular Euclidean\naffine maps are precisely the uniquely determined natural leaf relabelings. -/\ntheorem projective_symmetry_iff_unique_leaf_relabeling\n    (pairs : Fin N ≃ LeafPair n) (hn : 3 ≤ n)\n    (T : Slice C N →ᵃ[C] Slice C N) :\n    (Function.Injective T ∧ PreservesLCACells pairs T ∧ PreservesSquaredDistance T) ↔\n      ∃! σ : Equiv.Perm (Fin n), T=leafAffine pairs σ := by",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.TreeSymmetry.conical_symmetry_iff_unique_leaf_relabeling",
+     "module": "PHI1Paper.Native.ChoiceFreePHI1TreeSymmetry",
+     "file": "src/PHI1Paper/Native/ChoiceFreePHI1TreeSymmetry.lean",
+     "line": 141,
+     "start": 139,
+     "end": 145,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- PHI1 `prop:Un-symmetry`, conical clause: the actual orthogonal linear maps\npreserving the full LCA-height cones are exactly the same faithful leaf action. -/\ntheorem conical_symmetry_iff_unique_leaf_relabeling\n    (em : ∀ P : Prop, P ∨ ¬P) (pairs : Fin N ≃ LeafPair n) (hn : 3 ≤ n)\n    (L : (Fin N → C) →ₗ[C] (Fin N → C)) :\n    (Orthogonal L ∧ PreservesLCACones pairs L) ↔\n      ∃! σ : Equiv.Perm (Fin n), L=leafLinear pairs σ := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Appendix F",
+   "title": "Classification of the Z/3-symmetric cellwise isometric realizations of the projectivized four-leaf space (eight solutions)",
+   "label": null,
+   "article": [
+    "Classification",
+    "We now classify the $\\mathbb Z_3$-symmetric realizations of $\\widetilde{\\mathcal T}_4$ in $\\mathbb R^3$ that are affine isometries on each full topology cell.\n\nConsequently, there are exactly eight normalized $\\mathbb Z_3$-equivariant cellwise isometric realizations."
+   ],
+   "note": "",
+   "declarations": [
+    {
+     "name": "PHI1Paper.CyclicEight.classification",
+     "module": "PHI1Paper.EightClassification",
+     "file": "src/PHI1Paper/EightClassification.lean",
+     "line": 58,
+     "start": 58,
+     "end": 59,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "theorem classification {f : ProjectiveTree 4 → F} (p : PreservesFullCells f) (s : Ambient f) :\n    ∃! i, Congruent f (model i) := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Appendix G",
+   "title": "No R³ extension to the cone; one-dimension-higher lift, not injective",
+   "label": null,
+   "article": [
+    "No extension in R^3; a lift to R^4",
+    "Consequently, none of the eight normalized $\\mathbb Z_3$-symmetric isometric realizations of $\\widetilde{\\mathcal T}_4$ in $\\mathbb R^3$ admits a radial lift that is a Euclidean isometry on each cell of ${\\mathcal T}_4$ in the same ambient space $\\mathbb R^3$.\n\nThere is, however, a canonical lift in one additional Euclidean dimension.  For a point $v$ of the projective slice, define\n$$\\widehat I(v)=\\left(I(v),\\frac{1}{\\sqrt6}\\right)\\in\\mathbb R^4.$$\nEach cell contains $f=v_{1234}$ with $I(f)=0$. Hence for points $v,w$ in a common projective cell,\n$$\\langle \\widehat I(v),\\widehat I(w)\\rangle=\\langle I(v),I(w)\\rangle+\\frac{1}{6}=\\langle v,w\\rangle_{\\mathbb R^6}.$$\nExtending radially on each cone cell gives a $\\mathbb Z_3$-equivariant cellwise isometric realization of ${\\mathcal T}_4$ in $\\mathbb R^4$. This realization is not injective: for every $\\varepsilon>0$ there are two distinct points of the cone, both within distance $\\varepsilon$ of $v_{1234}$, with the same image."
+   ],
+   "note": "`impossible` is the nonexistence of a radial extension in ℝ³; `lifts` is the lift to ℝ⁴: it is a cellwise isometric realization that is not injective, since for every ε > 0 there are two distinct points of the cone within distance ε of v₁₂₃₄ with the same image.",
+   "declarations": [
+    {
+     "name": "PHI1Paper.CyclicEight.impossible",
+     "module": "PHI1Paper.EightLifts",
+     "file": "src/PHI1Paper/EightLifts.lean",
+     "line": 32,
+     "start": 30,
+     "end": 34,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The extension is impossible even if the whole slice has been moved\nby an arbitrary Euclidean isometry. The apex position is unrestricted. -/\ntheorem impossible {f : ProjectiveTree 4 → F} (p : PreservesFullCells f) (s : Ambient f) :\n    ¬∃ J : ConeTree 4 → F, PreservesFullConeCells J ∧\n        ∀ x, J (includeProjective x)=f x := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Paper.CyclicEight.lifts",
+     "module": "PHI1Paper.EightLifts",
+     "file": "src/PHI1Paper/EightLifts.lean",
+     "line": 55,
+     "start": 55,
+     "end": 62,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "theorem lifts (i : Case) :\n    (¬∃ J : ConeTree 4 → F, PreservesFullConeCells J ∧\n        ∀ x, J (includeProjective x)=model i x) ∧\n    ∃ J : ConeTree 4 → Fin 4 → C, PreservesFullConeCells J ∧ J (origin 4)=0 ∧\n      (∀ d, J (includeProjective d)=Fin.cases (radialScale four) (model i d)) ∧\n      (∀ d, J (coneRelabel cycle d)=up (J d)) ∧ ¬Function.Injective J ∧\n      ∀ ε : C, 0<ε → ∃ x y : ConeTree 4, x≠y ∧ J x=J y ∧\n        distance (star em four).val x.val<ε ∧ distance (star em four).val y.val<ε := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Increment bounds after Theorem 3.3: increments for t and t², bound R P(1+(r+R)^{P-1}) for powers, κR for Huber losses; compactness of the Huber family and its centred moment condition; squared loss needs a first moment; power envelope finite under a moment of order P−1; dominating envelope ⇒ centred moment condition",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.linearLoss_increment",
+     "module": "PHI1Paper.IncrementExamples",
+     "file": "src/PHI1Paper/IncrementExamples.lean",
+     "line": 65,
+     "start": 65,
+     "end": 65,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "theorem linearLoss_increment (r R : C) : linearLoss (r+R)-linearLoss r = R := by",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.squaredLoss_increment",
+     "module": "PHI1Paper.IncrementExamples",
+     "file": "src/PHI1Paper/IncrementExamples.lean",
+     "line": 69,
+     "start": 69,
+     "end": 70,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "theorem squaredLoss_increment (r R : C) :\n    squaredLoss (r+R)-squaredLoss r = (R+R)*r+R*R := by",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.powerFamily_increment_le",
+     "module": "PHI1Paper.IncrementExamples",
+     "file": "src/PHI1Paper/IncrementExamples.lean",
+     "line": 213,
+     "start": 212,
+     "end": 216,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The manuscript power-family estimate for all real p in [1,P]. -/\ntheorem powerFamily_increment_le {p P r R : C} (hp : 1 ≤ p) (hpP : p ≤ P)\n    (hr : 0 ≤ r) (hR : HasPositiveLowerBound R) :\n    cutNonnegativePower p hp (r+R)-cutNonnegativePower p hp r ≤\n      R*P*(1+(cutPower ⟨r+R,hR.mono (le_add_of_nonneg_left hr)⟩ (P-1)).1) := by",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.huberLoss_increment_le",
+     "module": "PHI1Paper.IncrementExamples",
+     "file": "src/PHI1Paper/IncrementExamples.lean",
+     "line": 90,
+     "start": 89,
+     "end": 91,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Every Huber increment is bounded by the parameter times the increment length. -/\ntheorem huberLoss_increment_le {κ r R : C} (hR : 0 ≤ R) :\n    huberLoss κ (r+R)-huberLoss κ r ≤ κ*R := by",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.huberFamily_compact",
+     "module": "PHI1Paper.HuberFamily",
+     "file": "src/PHI1Paper/HuberFamily.lean",
+     "line": 217,
+     "start": 216,
+     "end": 218,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The complete Huber parameter interval is compact in the exact loss-window topology. -/\ntheorem huberFamily_compact (em : ∀ P : Prop, P ∨ ¬ P) {lo hi : C}\n    (hlo : 0 ≤ lo) (hInterval : lo ≤ hi) : HasLossOpenSubcovers.{u} (huberFamily lo hi) := by",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.huberFamily_hasCenteredMoment",
+     "module": "PHI1Paper.HuberFamily",
+     "file": "src/PHI1Paper/HuberFamily.lean",
+     "line": 263,
+     "start": 261,
+     "end": 267,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The actual centred theorem applies to every positive compact Huber\nparameter interval without any population moment assumption. -/\ntheorem huberFamily_hasCenteredMoment (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure X) (d : DistanceData C X) (z : X)\n    (lo hi : C) (hlo : HasPositiveLowerBound lo) (hInterval : lo ≤ hi) :\n    HasCenteredMoment em μ d (huberFamily lo hi) (huberFamily_nonempty hInterval)\n      (huberFamily_admissible em hlo) (huberFamily_compact.{u} em hlo.nonneg hInterval) z := by",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.squared_hasCenteredMoment_of_firstMoment",
+     "module": "PHI1Paper.IncrementMoments",
+     "file": "src/PHI1Paper/IncrementMoments.lean",
+     "line": 94,
+     "start": 93,
+     "end": 99,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- A first moment suffices for the actual squared-loss centred envelope. -/\ntheorem squared_hasCenteredMoment_of_firstMoment (em : ∀ P : Prop, P ∨ ¬ P)\n    (μ : CutMeasure X) (d : DistanceData C X) (z : X)\n    (hMoment : HasFiniteValue μ (fun y => d.dist z y)) :\n    HasCenteredMoment em μ d {squaredLoss} ⟨squaredLoss,mem_singleton squaredLoss⟩\n      (lossSingleton_admissible squaredLoss squaredLoss_admissible)\n      (lossSingleton_compact.{u} squaredLoss) z := by",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.powerIncrementEnvelope_finite_of_moment",
+     "module": "PHI1Paper.IncrementMoments",
+     "file": "src/PHI1Paper/IncrementMoments.lean",
+     "line": 143,
+     "start": 141,
+     "end": 149,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- A finite moment of order P-1 suffices for the actual power-family\nincrement envelope, for every real P>1, including 1<P<2. -/\ntheorem powerIncrementEnvelope_finite_of_moment (em : ∀ A : Prop, A ∨ ¬ A)\n    (μ : CutMeasure X) (d : DistanceData C X) (z : X) (P : C)\n    (hP : HasPositiveLowerBound (P-1))\n    (hMoment : HasFiniteValue μ (fun y => momentPower em (P-1) hP (d.dist z y)))\n    (R : C) (hR : HasPositiveLowerBound R) :\n    HasFiniteValue μ (fun y => powerIncrementEnvelope em P (sub_nonneg.mp hP.nonneg)\n      R (d.dist z y) hR (d.nonnegative z y)) := by",
+     "role": null
+    },
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.dominated_envelope_hasCenteredMoment",
+     "module": "PHI1Paper.CenteredAnchor",
+     "file": "src/PHI1Paper/CenteredAnchor.lean",
+     "line": 349,
+     "start": 346,
+     "end": 355,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The ordinary finite-growth envelope hypothesis implies the actual\ncentered moment condition at every anchor. No common growth constant for\nthe members of the family is required. -/\ntheorem dominated_envelope_hasCenteredMoment\n    (em : ∀ P : Prop, P ∨ ¬ P) (μ : CutMeasure X) (d : DistanceData C X)\n    (Ψ : Set (C → C)) (hne : Ψ.Nonempty) (hΨ : ∀ φ ∈ Ψ, AdmissibleLoss φ)\n    (hCompact : HasLossOpenSubcovers.{u} Ψ) (ψ : C → C) (hψ : FiniteGrowthLoss ψ)\n    (hDom : ∀ φ ∈ Ψ, ∀ t, 0 ≤ t → φ t ≤ ψ t)\n    (hSome : FiniteSomewhere μ d ψ) (z : X) :\n    HasCenteredMoment em μ d Ψ hne hΨ hCompact z := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Compactness of envelope-dominated families (Arzelà–Ascoli, Section 3)",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.admissible_envelope_arzela_ascoli",
+     "module": "PHI1Paper.EnvelopeArzelaAscoli",
+     "file": "src/PHI1Paper/EnvelopeArzelaAscoli.lean",
+     "line": 258,
+     "start": 254,
+     "end": 265,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Complete article endpoint: arbitrary envelope-dominated admissible\nfamilies have compact closure in the actual compact-open window topology,\nand every closure member is an actual continuous convex nonnegative loss\nprofile. Strict increase need not survive taking the closure. -/\ntheorem admissible_envelope_arzela_ascoli (em : ∀ P : Prop, P ∨ ¬P)\n    (Ψ : Set F) (ψ : F) (hψ : AdmissibleLoss ψ)\n    (hΨ : ∀ φ ∈ Ψ, AdmissibleLoss φ)\n    (hDom : ∀ φ ∈ Ψ, ∀ t, 0 ≤ t → φ t ≤ ψ t) :\n    HasLossOpenSubcovers.{v} (LossWindowClosure Ψ) ∧\n      Ψ ⊆ LossWindowClosure Ψ ∧\n      ∀ f ∈ LossWindowClosure Ψ, f ∈ ClosedConvexEnvelopeClass ψ ∧\n        CutContinuousOn cutDistanceData (Set.Ici 0) f :=",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.admissible_envelope_arzela_ascoli",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 36,
+     "start": 36,
+     "end": 36,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.admissible_envelope_arzela_ascoli",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Example φ_j(t)=t+e^j(t−j)_+ (growth characteristics unbounded)",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.hingeFamily_growthCharacteristics_unbounded",
+     "module": "PHI1Paper.HingeLossCounterexample",
+     "file": "src/PHI1Paper/HingeLossCounterexample.lean",
+     "line": 249,
+     "start": 249,
+     "end": 251,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "theorem hingeFamily_growthCharacteristics_unbounded\n    (em : ∀ P : Prop, P ∨ ¬ P) (M : C) :\n    ∃ n : ℕ, M+1 ≤ growthCharacteristic em (hingeLoss n) (hingeLoss_finiteGrowthLoss n) := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Example φ_j(t)=t+t²/j (uniform error does not tend to zero)",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.perturbedLinear_odd_prefix_uniform_error",
+     "module": "PHI1Paper.PerturbedLinearEmpirical",
+     "file": "src/PHI1Paper/PerturbedLinearEmpirical.lean",
+     "line": 318,
+     "start": 316,
+     "end": 319,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- At each odd sample size, the actual uniform error equals one half.\nConsequently this family cannot satisfy uniform consistency. -/\ntheorem perturbedLinear_odd_prefix_uniform_error (em : ∀ P : Prop, P ∨ ¬ P)\n    (b : ℕ → Bool) (m : ℕ) : perturbedLinearUniformMeanError em b m = cutHalf := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Circle example after Theorem 4.3 (equality in the diameter bound for the linear loss)",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.CutEuclidean.cutEquatorial_sharpDiameter_example",
+     "module": "PHI1Paper.EquatorialCircle",
+     "file": "src/PHI1Paper/EquatorialCircle.lean",
+     "line": 160,
+     "start": 158,
+     "end": 166,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- There exists an actual Borel probability whose linear mean set is the\nentire circle, with value pi/2 and diameter pi. -/\ntheorem cutEquatorial_sharpDiameter_example (em : ∀ P : Prop, P ∨ ¬P) (p : S) :\n    let d := cutEquatorialDistance em p\n    letI : MeasurableSpace (CutEquatorialCircle p) := cutBorelSpace d\n    ∃ μ : CutMeasure (CutEquatorialCircle p), μ.total=1 ∧\n      radialMinimizers μ d (fun t => t)=univ ∧\n      (∀ z,radialObjective μ d (fun t => t) z={r : Q | (cutHalf*cutPi).lower r}) ∧\n      IsLUB {r : C | ∃ x y : CutEquatorialCircle p, d.dist x y=r} cutPi := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Remark 2 (uniform law on the equator of S², antipodal poles)",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.CutEuclidean.cutRoundAngular_equatorialBorelProbability_meanSet",
+     "module": "PHI1Paper.RoundInvariantProbability",
+     "file": "src/PHI1Paper/RoundInvariantProbability.lean",
+     "line": 214,
+     "start": 212,
+     "end": 223,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Canonical Borel form: the only measure hypotheses are probability,\nantipodal invariance, concentration, and full equatorial support. -/\ntheorem cutRoundAngular_equatorialBorelProbability_meanSet\n    (em : ∀ P : Prop, P ∨ ¬P) (p : S) :\n    letI : MeasurableSpace S := cutBorelSpace (cutRoundAngularDistance em)\n    ∀ μ : CutMeasure S, μ.total=1 →\n      μ.map cutCartesianAntipodeEquiv (cutCartesianAntipode_borel_measurable em)=μ →\n      μ.value (cutSphereEquator p)ᶜ\n        (cutSphereEquator_measurable em (cutBorelSpace_open_measurable (cutRoundAngularDistance em)) p).compl=0 →\n      (∀ y ∈ cutSphereEquator p, y ∈ cutMeasureSupport (cutRoundAngularDistance em) μ) →\n      radialMinimizers μ (cutRoundAngularDistance em) (fun t => t*t)=\n        {z : S | z=p ∨ z=cutCartesianAntipode p} := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Remark 4 (the exchange argument of Theorem 6.2 in a metric space)",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.symm_of_strictProfiles_cutBorelMetricSwaps",
+     "module": "PHI1Paper.MetricSymmetry",
+     "file": "src/PHI1Paper/MetricSymmetry.lean",
+     "line": 526,
+     "start": 523,
+     "end": 541,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The native Borel endpoint: only the geometric covariance of the supplied\nvolume restrictions is required of each explicit isometry. Its measurability\nand inverse measurability are derived, as are all profile gap hypotheses. -/\ntheorem symm_of_strictProfiles_cutBorelMetricSwaps\n    (em : ∀ P : Prop, P ∨ ¬ P) (d : DistanceData C X) (p : X) :\n    letI : MeasurableSpace X := cutBorelSpace d\n    ∀ (μ : CutMeasure X) (M : CutCoherentWindowMeasures X)\n      (hAdmitted : M.admitted = cutMetricWindowSets d p)\n      (ρ φ : C → C),\n    (∀ t, 0 ≤ t → 0 ≤ ρ t) → (∀ t, 0 ≤ t → 0 ≤ φ t) →\n    StrictAntiOn ρ (metricDistanceInterval d) → StrictMonoOn φ (Ici 0) →\n    HasCoherentWindowDensity μ M (fun x => ρ (d.dist p x)) →\n    (∀ y, y ≠ p → ∃ R : CutMetricSwap d p y,\n      M.Covariant R.equiv R.borel_measurable.1\n        (M.metric_preimage_admitted d p hAdmitted R.equiv R.borel_measurable.1 R.isometry)) →\n    (∀ r : Q, 0 < r → ∀ hE : {x | d.dist p x ≤ ofBase r} ∈ M.admitted,\n      HasPositiveLowerBound ((M.measure _ hE).value _ (M.measurable _ hE))) →\n    (∀ y, HasFiniteValue μ (fun x => φ (d.dist y x))) →\n    radialMinimizers μ d φ = {p} := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Classical.PhiMeans.ChoiceFree.PHI1.symm_of_strictProfiles_cutBorelMetricSwaps",
+     "module": "PHI1Paper.ClassicalWrappers",
+     "file": "src/PHI1Paper/ClassicalWrappers.lean",
+     "line": 52,
+     "start": 52,
+     "end": 52,
+     "cut": false,
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "classicalize PhiMeans.ChoiceFree.PHI1.symm_of_strictProfiles_cutBorelMetricSwaps",
+     "role": "wrapper"
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Real, complex and quaternionic projective spaces as instances of Theorem 6.2",
+   "declarations": [
+    {
+     "name": "PHI1Paper.ProjectiveExchange.projective_means",
+     "module": "PHI1Paper.ProjectiveMeans",
+     "file": "src/PHI1Paper/ProjectiveMeans.lean",
+     "line": 31,
+     "start": 28,
+     "end": 49,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- All three projective families with their intrinsic distances.\nThe dimensions and normalization factors refer to the Hausdorff laws.\nThere is no compactness, symmetry or geodesic premise. -/\ntheorem projective_means (n : ℕ) (u v w : C) :\n    letI := order em\n    letI := strict em\n    letI := supSet em\n    letI := complete em\n    letI := left_strict (R := C)\n    letI := right_strict (R := C)\n    letI := weak_order (R := C)\n    letI := inverse RealModel.split\n    letI := intervalSpace C\n    letI := interval_basis C\n    letI := finEnumeration (n+1)\n    letI : StarRing C := starRingOfComm\n    letI : TrivialStar C := ⟨fun _ => rfl⟩\n    letI := complexSpace (R := C)\n    letI := quaternionSpace (R := C)\n    (∀ x : Space C C (Fin (n+1)), CenterConclusion (metric (realParts (R := C))) x n u) ∧\n    (∀ x : Space C (CPlane C) (Fin (n+1)), CenterConclusion (metric (complexParts (R := C))) x (2*n) v) ∧\n    (∀ x : Space C (Quaternion C) (Fin (n+1)), CenterConclusion (metric (quaternionParts (R := C))) x (4*n) w) := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Section D.1: convexity of the cone M_n and of its slice",
+   "declarations": [
+    {
+     "name": "PHI1Paper.TreeConvexity.metricCone_convex",
+     "module": "PHI1Paper.TreeConvexity",
+     "file": "src/PHI1Paper/TreeConvexity.lean",
+     "line": 82,
+     "start": 82,
+     "end": 83,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "theorem metricCone_convex (hx : x ∈ metricCone n) (hy : y ∈ metricCone n)\n    (h0 : 0 ≤ t) (h1 : t ≤ 1) : mix x y t ∈ metricCone n :=",
+     "role": null
+    },
+    {
+     "name": "PHI1Paper.TreeConvexity.pseudo_of_box",
+     "module": "PHI1Paper.TreeConvexity",
+     "file": "src/PHI1Paper/TreeConvexity.lean",
+     "line": 90,
+     "start": 86,
+     "end": 91,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Every symmetric matrix with zero diagonal whose off-diagonal entries lie\nbetween `c` and `c+c` is a pseudometric. For positive `c` this is a box with\nnonempty interior in the space of symmetric zero-diagonal matrices, so the\nmetric cone has the full dimension `n(n-1)/2`. -/\ntheorem pseudo_of_box (hc : 0 ≤ c) (hd : ∀ i, z i i = 0) (hs : ∀ i j, z i j = z j i)\n    (hb : ∀ i j, i ≠ j → c ≤ z i j ∧ z i j ≤ c+c) : Pseudo z := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Paper.TreeMetricPolytope.metricSlice_convex",
+     "module": "PHI1Paper.TreeMetricPolytope",
+     "file": "src/PHI1Paper/TreeMetricPolytope.lean",
+     "line": 40,
+     "start": 39,
+     "end": 41,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The projectivized metric cone is closed under affine interpolation. -/\ntheorem metricSlice_convex (hx : x ∈ metricSlice n) (hy : y ∈ metricSlice n)\n    (h0 : 0 ≤ t) (h1 : t ≤ 1) : mix x y t ∈ metricSlice n := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Paper.TreeMetricPolytope.metricSlice_bounded",
+     "module": "PHI1Paper.TreeMetricPolytope",
+     "file": "src/PHI1Paper/TreeMetricPolytope.lean",
+     "line": 54,
+     "start": 53,
+     "end": 55,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The entries of a pseudometric of total mass one are bounded. -/\ntheorem metricSlice_bounded (hx : x ∈ metricSlice n) (i j : Fin n) :\n    0 ≤ x i j ∧ x i j ≤ 2 := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Paper.TreeMetricPolytope.metricSlice_interior",
+     "module": "PHI1Paper.TreeMetricPolytope",
+     "file": "src/PHI1Paper/TreeMetricPolytope.lean",
+     "line": 79,
+     "start": 77,
+     "end": 82,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- The projectivized metric cone contains a relative neighbourhood of the equilateral\npoint in the hyperplane of total mass one. -/\ntheorem metricSlice_interior (em : ∀ P : Prop, P ∨ ¬P) (hn : 2 ≤ n) :\n    ∃ e r : C, 0 < r ∧ equi e ∈ metricSlice n ∧\n      ∀ z : Matrix C n, (∀ i, z i i = 0) → (∀ i j, z i j = z j i) → mass z = 1 →\n        (∀ i j, i ≠ j → e - r ≤ z i j ∧ z i j ≤ e + r) → z ∈ metricSlice n := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Section D.1: for n≥3 the cone T_n and its slice are not convex, and contain tripods",
+   "declarations": [
+    {
+     "name": "PHI1Paper.TreeConvexity.cone_not_convex",
+     "module": "PHI1Paper.TreeConvexity",
+     "file": "src/PHI1Paper/TreeConvexity.lean",
+     "line": 198,
+     "start": 197,
+     "end": 199,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- For at least three leaves the ultrametric cone is not convex. -/\ntheorem cone_not_convex (em : ∀ P : Prop, P ∨ ¬P) (hn : 3 ≤ n) :\n    ¬ ∀ x ∈ cone n, ∀ y ∈ cone n, ∀ t : C, 0 ≤ t → t ≤ 1 → mix x y t ∈ cone n := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Paper.TreeConvexity.slice_not_convex",
+     "module": "PHI1Paper.TreeConvexity",
+     "file": "src/PHI1Paper/TreeConvexity.lean",
+     "line": 191,
+     "start": 190,
+     "end": 192,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- For at least three leaves the unit slice of the ultrametric cone is not convex. -/\ntheorem slice_not_convex (em : ∀ P : Prop, P ∨ ¬P) (hn : 3 ≤ n) :\n    ¬ ∀ x ∈ slice n, ∀ y ∈ slice n, ∀ t : C, 0 ≤ t → t ≤ 1 → mix x y t ∈ slice n := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Paper.Tripod.all_tripods",
+     "module": "PHI1Paper.TreeTripods",
+     "file": "src/PHI1Paper/TreeTripods.lean",
+     "line": 93,
+     "start": 93,
+     "end": 94,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "theorem all_tripods (hn : 3≤n) (inc : slice n ⊆ S) (sub : S ⊆ cone n) (r : Reachable S) :\n    HasTripod (intrinsic em sub r) := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Section D.1: support, maximal hierarchies and cells",
+   "declarations": [
+    {
+     "name": "PHI1Paper.TreeDimension.ultrametric_support",
+     "module": "PHI1Paper.TreeDimension",
+     "file": "src/PHI1Paper/TreeDimension.lean",
+     "line": 50,
+     "start": 47,
+     "end": 53,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Every ultrametric matrix on `n` points has at most `n-2` nonzero canonical cluster\ncoordinates. With the mean level, which is the remaining coordinate of the centred\nreconstruction, this bounds the dimension of the ultrametric cone by `n-1`. -/\ntheorem ultrametric_support (em : ∀ P : Prop, P ∨ ¬P) {n k : ℕ} (hn : 2 ≤ n)\n    (d : NativeClusterCoefficients.Matrix n) (hd : TreeClusterGeometry.IsUltrametric d)\n    (p : Fin k → Fin (ProperClusterIndex.size n)) (inj : Function.Injective p)\n    (nz : ∀ j, coordinates d (p j) ≠ 0) : k + 2 ≤ n :=",
+     "role": null
+    },
+    {
+     "name": "PHI1Paper.TreeMaximal.maximal_hierarchy_size",
+     "module": "PHI1Paper.TreeMaximal",
+     "file": "src/PHI1Paper/TreeMaximal.lean",
+     "line": 514,
+     "start": 512,
+     "end": 517,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- A maximal hierarchy on `n` leaves, in the sense of the collision criterion, has\nexactly `n-2` clusters. These are the hierarchies of rooted binary trees. -/\ntheorem maximal_hierarchy_size (em : ∀ P : Prop, P ∨ ¬P) {n : ℕ} (hn : 2 ≤ n)\n    (H : Fin (ProperClusterIndex.size n) → Prop) (hH : MaximalHierarchy H) :\n    ∃ p : Fin (n-2) → Fin (ProperClusterIndex.size n), Function.Injective p ∧\n      ∀ i, H i ↔ ∃ j, p j = i := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Paper.TreeMaximal.cell_in_full_cell",
+     "module": "PHI1Paper.TreeMaximal",
+     "file": "src/PHI1Paper/TreeMaximal.lean",
+     "line": 459,
+     "start": 456,
+     "end": 463,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Every cell of the unit slice is a face of a cell with exactly `n-2` clusters:\nthe nonzero coordinates of any point are nonzero coordinates of a point whose\nsupport has `n-2` members. -/\ntheorem cell_in_full_cell (em : ∀ P : Prop, P ∨ ¬P) {n : ℕ} (hn : 3 ≤ n)\n    (x : ProjectiveTree n) :\n    ∃ y : ProjectiveTree n, (∀ i, coordinates x.val i ≠ 0 → coordinates y.val i ≠ 0) ∧\n      ∃ p : Fin (n-2) → Fin (ProperClusterIndex.size n), Function.Injective p ∧\n        ∀ j, coordinates y.val (p j) ≠ 0 := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Section D.1: decomposition into cut vectors; convexity of topology cells",
+   "declarations": [
+    {
+     "name": "PHI1Paper.TreeCutDecomposition.cut_decomposition",
+     "module": "PHI1Paper.TreeCutDecomposition",
+     "file": "src/PHI1Paper/TreeCutDecomposition.lean",
+     "line": 252,
+     "start": 250,
+     "end": 254,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Every ultrametric is a finite sum of positive multiples of cut matrices of its own\nthreshold partitions. Each summand is an ultrametric with the clusters of `d`. -/\ntheorem cut_decomposition (em : ∀ P : Prop, P ∨ ¬P) (d : Matrix C n) (hd : Ultra d) :\n    ∃ L : List (Matrix C n), (∀ c ∈ L, CutMatrix c ∧ c ∈ cell d) ∧\n      (∀ i j, d i j = (L.map (fun c => c i j)).sum) ∧ mass d = (L.map mass).sum := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Paper.TreeCutDecomposition.slice_cut_decomposition",
+     "module": "PHI1Paper.TreeCutDecomposition",
+     "file": "src/PHI1Paper/TreeCutDecomposition.lean",
+     "line": 262,
+     "start": 259,
+     "end": 264,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- On the unit slice the summands have total masses adding up to one. Dividing each\nsummand by its total mass therefore writes the point as a convex combination of\nnormalized cut matrices of its own cell. -/\ntheorem slice_cut_decomposition (em : ∀ P : Prop, P ∨ ¬P) (d : Matrix C n) (hd : d ∈ slice n) :\n    ∃ L : List (Matrix C n), (∀ c ∈ L, CutMatrix c ∧ c ∈ cell d) ∧\n      (∀ i j, d i j = (L.map (fun c => c i j)).sum) ∧ (L.map mass).sum = 1 := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Paper.TreeCellConvexity.topologyCell_cut_decomposition",
+     "module": "PHI1Paper.TreeCellConvexity",
+     "file": "src/PHI1Paper/TreeCellConvexity.lean",
+     "line": 265,
+     "start": 263,
+     "end": 267,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- Every point of a topology cell is a finite sum of positive multiples of cut\nmatrices of the same cell. -/\ntheorem topologyCell_cut_decomposition (em : ∀ P : Prop, P ∨ ¬P) (hd : d ∈ topologyCell F) :\n    ∃ L : List (Matrix C n), (∀ c ∈ L, CutMatrix c ∧ c ∈ topologyCell F) ∧\n      (∀ i j, d i j = (L.map (fun c => c i j)).sum) ∧ mass d = (L.map mass).sum := by",
+     "role": null
+    },
+    {
+     "name": "PHI1Paper.TreeCellConvexity.topologyCell_convex",
+     "module": "PHI1Paper.TreeCellConvexity",
+     "file": "src/PHI1Paper/TreeCellConvexity.lean",
+     "line": 246,
+     "start": 244,
+     "end": 248,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- A topology cell of pairwise nested or disjoint clusters is closed under affine\ninterpolation. -/\ntheorem topologyCell_convex (em : ∀ P : Prop, P ∨ ¬P) (hF : ∀ a b, Compat (F a) (F b))\n    (hx : x ∈ topologyCell F) (hy : y ∈ topologyCell F) (h0 : 0 ≤ t) (h1 : t ≤ 1) :\n    mix x y t ∈ topologyCell F := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Section 6, conditional computation for the deformed sphere (not a formalization of the example)",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.Hausdorff.Polar.counterexample_of_area",
+     "module": "PHI1Paper.PolarProbability",
+     "file": "src/PHI1Paper/PolarProbability.lean",
+     "line": 111,
+     "start": 109,
+     "end": 121,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "/-- No probability law, normalization constant, marginal, or objective\nformula is supplied to the pole comparison. -/\ntheorem counterexample_of_area (p : 1<L) (q : L≤2)\n    (h : PolarMetric d B₀ L) (area : CapArea H B₀.north L) :\n    let u := h.poles em\n    ∃ c, 0<c ∧ 8*(20-L)*c=5*P ∧ ∃ μ : CutMeasure X, μ.total=1 ∧\n      ExtendedDensity μ (fun S => below (H.mass S)) (fun x => c*tilt (d.dist B₀.north x)) ∧\n      (∀ x, HasFiniteValue μ (fun y => (d.dist x y)^2)) ∧\n      8*(20-L)*(objective em μ u B₀.south-objective em μ u B₀.north)=15*(1-L) ∧\n      StrictAntiOn (fun t => c*tilt t) (Icc (0:C) 1) ∧\n      objective em μ u B₀.south<objective em μ u B₀.north ∧\n      B₀.north∉radialMinimizers μ d (fun t => t^2) ∧\n      (L=2 → 48*(objective em μ u B₀.south-objective em μ u B₀.north)= -5) := by",
+     "role": null
+    }
+   ]
+  },
+  {
+   "paper": "Other",
+   "title": "Hopf–Rinow step of the converse of Lemma 4.1 (countable base, no choice)",
+   "declarations": [
+    {
+     "name": "PhiMeans.ChoiceFree.PHI1.Hausdorff.Rinow.hopf_rinow_graphs",
+     "module": "PHI1Paper.CompleteGeometry",
+     "file": "src/PHI1Paper/CompleteGeometry.lean",
+     "line": 45,
+     "start": 45,
+     "end": 48,
+     "cut": false,
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ],
+     "text": "theorem hopf_rinow_graphs (l : Intrinsic d) (basis : Basis d U) (loc : ∀ x, CompactAt d x)\n    (comp : CompleteGraphs d) :\n    BallCompact d ∧ (∀ x y, ∃ G, SegmentGraph d x y G) ∧\n    ∀ x, (∀ R, ∃ y, R≤d.dist x y) → ∃ G, RayGraph d x G := by",
+     "role": null
+    }
+   ]
+  }
+ ],
+ "axiom_summary": {
+  "declarations": 26720,
+  "with_choice": 193,
+  "histogram": {
+   "Quot.sound+propext": 17837,
+   "none": 6699,
+   "propext": 1801,
+   "Classical.choice+Quot.sound+propext": 191,
+   "Quot.sound": 190,
+   "Classical.choice": 2
+  },
+  "choice_modules": [
+   "PHI1Paper.BridgeDiametro",
+   "PHI1Paper.BridgeMeasure",
+   "PHI1Paper.BridgeMetric",
+   "PHI1Paper.BridgeRat",
+   "PHI1Paper.BridgeReal",
+   "PHI1Paper.BridgeSampling",
+   "PHI1Paper.ClassicalChoice",
+   "PHI1Paper.ClassicalHopfRinow",
+   "PHI1Paper.ClassicalWrappers"
+  ],
+  "endpoints": 4621,
+  "audits": 53,
+  "modules": 819
+ }
+}

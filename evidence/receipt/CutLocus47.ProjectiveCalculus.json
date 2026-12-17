@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveCalculus",
+ "source": "559624bf040c1e945572a0c885ed744948813875dd0367766fe4c68a01dbbaa1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "216c655511705a492968184452ef6371c6274b9b19dc73307e7370319052abf9",
+ "seconds": 30.13,
+ "imports": [
+  "CutLocus47.ProjectiveAmbient"
+ ]
+}

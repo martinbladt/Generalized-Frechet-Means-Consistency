@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.AtlasManifold",
+ "source": "e4adb3130ba6822bd4702febec3bbf148bfd91158ad26113c5a500ca9cde4e4c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "16831264da7d8ad39e0f5e125331ba76e85fe475d9874a3dd6354b8635676669",
+ "seconds": 3.9,
+ "imports": [
+  "PHI1Paper.AtlasTensor",
+  "PHI1Paper.AtlasTransitions"
+ ]
+}

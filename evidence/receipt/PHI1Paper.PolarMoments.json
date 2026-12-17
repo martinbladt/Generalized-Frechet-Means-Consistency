@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PolarMoments",
+ "source": "cd1a901a3afde13f0a30e84801df1dd087b2bfa5f97af796484b11949fb36009",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "01c22332cdfe572f2128f19f2f33da37847e97248c1eb765d417dea6a6f1c45c",
+ "seconds": 291.61,
+ "imports": [
+  "PHI1Paper.PolarBrackets"
+ ]
+}

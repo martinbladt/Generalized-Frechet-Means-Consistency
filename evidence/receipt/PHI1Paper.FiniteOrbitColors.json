@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.FiniteOrbitColors",
+ "source": "3de0b3fddf334ea384e3671452eaadbfe7456a4a20143bafc3a36395a80374d1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0b5c95226cdfafc53828b1dac25d62889d7348a300b32577ba979618b20e9e12",
+ "seconds": 1.41,
+ "imports": [
+  "PHI1ACFree.LatticeUltrametricSource",
+  "PHI1ACFree.Native.ChoiceFreeSimpleIntegral",
+  "PHI1Paper.FreePairOrbitClosure"
+ ]
+}

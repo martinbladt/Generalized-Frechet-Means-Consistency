@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.AmbientExtensionFreedom",
+ "source": "eccdcebe8edf93eb643358765befe198fa5ad7d15b2f03b7aa55d01d56be5f97",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "35f1b590f3996079a657551e720cdc6516138b96e1a0b46d1f0428b8fea9687f",
+ "seconds": 1.86,
+ "imports": [
+  "PHI1Paper.ProjectiveAmbientClassification"
+ ]
+}

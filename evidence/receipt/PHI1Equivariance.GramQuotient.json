@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Equivariance.GramQuotient",
+ "source": "809589fa7490026b42349bf71ea6813b25bb84b9777719c5f2106d39bd9b4ff0",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6f3f378eb31fdf73ccc6948154d4002594582e6166e8b4f6e02392a5d615b796",
+ "seconds": 1.68,
+ "imports": [
+  "PHI1Choice.FiniteGram"
+ ]
+}

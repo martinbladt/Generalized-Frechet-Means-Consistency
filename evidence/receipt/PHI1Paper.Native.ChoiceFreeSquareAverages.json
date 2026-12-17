@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeSquareAverages",
+ "source": "69c7aecaff9e92ad5bee14319e8e9468a7492ea1b82c4242b5c4a5c89259bd3d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "35b09a4e4a682e2861fbca9d53c0c84ee1a827e9fbcd09334c09028303e167db",
+ "seconds": 5.74,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutNorm",
+  "PHI1ACFree.Native.ChoiceFreeFiniteMeasure"
+ ]
+}

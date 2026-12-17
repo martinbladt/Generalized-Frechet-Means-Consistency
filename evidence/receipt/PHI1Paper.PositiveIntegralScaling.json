@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.PositiveIntegralScaling",
+ "source": "e2c751595b18b9791cace58b843ec91ad4261f8501f11500bb0246bbb6b68b61",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f73773e391c076a2fa18f474578c87ef16b10992f47e2d4d50f6d0e069e8bdca",
+ "seconds": 2.15,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutPowerLoss",
+  "PHI1Paper.FiniteIntegralCore"
+ ]
+}

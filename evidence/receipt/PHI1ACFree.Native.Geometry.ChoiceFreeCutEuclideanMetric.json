@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.Geometry.ChoiceFreeCutEuclideanMetric",
+ "source": "6602ab67d4474695e641c66eab628e7fc7efc355a7bce948ffa4c5619a22f709",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "95671a295c07621ee55719171ee0839d6495aa66e39f36a89a4bdead1f2c6219",
+ "seconds": 3.2,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutSqrt",
+  "PHI1ACFree.Native.Geometry.ChoiceFreeCutEuclidean"
+ ]
+}

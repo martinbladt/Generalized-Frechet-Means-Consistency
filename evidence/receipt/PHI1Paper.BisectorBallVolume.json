@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.BisectorBallVolume",
+ "source": "1f2c05d3258b43aa0928a1b1b7a013b880e59189dd3b743519e3d6c35181ba54",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a43e17c435b6fb634d3758cce71d855bc1379e1128308473a9e036e53414ab0e",
+ "seconds": 1.91,
+ "imports": [
+  "PHI1Paper.LocalBallBounds"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.StructuredGramRigidity",
+ "source": "0d151f986cf5472018684c3bd55184ce8bf70b5ebf0641eb95d2f981fa846db9",
+ "code": 0,
+ "log": "9f8386ed8af14a6b55f92136d20e24b044c009711a7e29e680fc73fc757bb988",
+ "olean": "95eae6b67ec0d07c8e97273c6cb514f27fc4f7b40625c837d53219cc09817e0e",
+ "seconds": 2.01,
+ "imports": [
+  "PHI1Paper.StructuredGramBounds"
+ ]
+}

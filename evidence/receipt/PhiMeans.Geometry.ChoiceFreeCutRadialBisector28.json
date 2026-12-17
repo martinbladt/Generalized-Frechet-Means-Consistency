@@ -1,0 +1,13 @@
+{
+ "module": "PhiMeans.Geometry.ChoiceFreeCutRadialBisector28",
+ "source": "0a201008d4b53e88cdae211655800ea2306d41b192159d542953a0ac3dd4c33d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "315fc2bd95fc045c9a6587643c613f5d86cbdd01677308534725820d66da6ca3",
+ "seconds": 1.82,
+ "imports": [
+  "PHI1ACFree.CompactContinuity",
+  "PHI1Paper.FiniteCoordinateCompactness",
+  "PHI1Paper.Native.ChoiceFreeCutScaleBalance"
+ ]
+}

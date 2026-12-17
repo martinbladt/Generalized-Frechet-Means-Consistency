@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeRayCoordinateBridge",
+ "source": "43a5b3800ff7307d757c4349619f6e54dd822cc7946033ca7bc9af60f6e6633c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "16e14b8995640d2c1e5635e5530e035f4aaadde14637da5a148d63466b025d84",
+ "seconds": 1.84,
+ "imports": [
+  "PHI1Paper.TreeRayPoints"
+ ]
+}

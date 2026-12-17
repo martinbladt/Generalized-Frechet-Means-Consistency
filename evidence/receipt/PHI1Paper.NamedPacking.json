@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.NamedPacking",
+ "source": "0061e075f35f3ff4d2cd57369e589c633b4dff99b5c4a9de717c22c2bd526ea4",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d0904d339b9922bd6d203cd8e5902f7897535e199fd21b4e5387903a898fddf3",
+ "seconds": 2.46,
+ "imports": [
+  "PHI1Paper.CatalogPacking"
+ ]
+}

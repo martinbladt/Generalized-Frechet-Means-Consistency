@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RadicalAlgebraic",
+ "source": "778fac8254b40da9852ecc626af41220b03685265a30b276033861bce6f9aa4b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ff82c202b5e650dde43119261cf6974b28c503a8bd02b4bd1899043e7561c161",
+ "seconds": 2.48,
+ "imports": [
+  "PHI1Paper.FourTestData"
+ ]
+}

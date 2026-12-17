@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.WitnessQuarter",
+ "source": "6c1e38267d8b49a47fa0444195fda22f6d5b2c5aa66cef8ff417caaa7d8a1805",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "b470082ee4ab87135e40f3fd4b56d5a99e88f0bbaabc282f91edbbf75d796cb9",
+ "seconds": 8.22,
+ "imports": [
+  "PHI1Paper.FourFromData"
+ ]
+}

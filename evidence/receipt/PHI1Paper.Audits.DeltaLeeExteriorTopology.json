@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Audits.DeltaLeeExteriorTopology",
+ "source": "6488dcfce47135ff27a98eec0a334d2dcef616463d51127f137e93a5800b1a93",
+ "code": 0,
+ "log": "ef251f5f923fa135759cd1b24336d58b475f9729df90e652b2bca7a0cbc44a28",
+ "olean": "a17c44fd94ce7fb0e628d80b9732361b9dfcf55f02ba5b5ea2a515c0287efb88",
+ "seconds": 8.38,
+ "imports": [
+  "Lee.ExteriorTopology",
+  "PHI1ACFree.Audits.Engine"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "module": "PHI1Paper.Audits.DeltaFive10",
+ "source": "860a231ba2dedf4324a1fd9ad4a52887a09835e9ea81b0db03631d7399420f32",
+ "code": 0,
+ "log": "f29b36c960b3fab34d264b0334c4b5bc7a60c7bf10c9a6dc68ec754e401fe42b",
+ "olean": "3eb1f5fac807e6b5d72c7e063db4cc7cb889ca1d9e80cbb55aaaa6515adb0b70",
+ "seconds": 2.47,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.FiveCoordinates",
+  "PHI1Paper.FiveEmbedding",
+  "PHI1Paper.FiveEntries",
+  "PHI1Paper.FiveProduct",
+  "PHI1Paper.FiveRationalData",
+  "PHI1Paper.FiveStabilizer"
+ ]
+}

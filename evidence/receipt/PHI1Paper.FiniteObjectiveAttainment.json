@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.FiniteObjectiveAttainment",
+ "source": "25957021bd30c2366f3d23e2f5a99ba5b8f419887a1506dadd05cb4ab8b36d01",
+ "code": 0,
+ "log": "c3c98f8ffe08cab51ed31ab158d391f4bd62925f4648b53f4409e1c762f946b4",
+ "olean": "49ba83b16e499876f3ab06c0b1f551be7488b409ab40ce47137d0357234e3bad",
+ "seconds": 3.03,
+ "imports": [
+  "PHI1Paper.CompactLocalization",
+  "PHI1Paper.LossInverseScalar",
+  "PHI1Paper.RadialPairBound",
+  "PHI1Paper.RadialRegularity"
+ ]
+}

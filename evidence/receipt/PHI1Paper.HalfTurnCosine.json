@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.HalfTurnCosine",
+ "source": "3b750c09de339d694022a91a6ca50f1c2e4e12f97477fbc56ab787ab6160f4f9",
+ "code": 0,
+ "log": "5da445bfc4889b691500d196ed2fd2335da4ac0cbe51cfe90900bcf0907db20f",
+ "olean": "fb174dc058befab8bba551750cecb16b925b2479fe0dbeed9a1e32cc69f9335c",
+ "seconds": 2.55,
+ "imports": [
+  "PHI1Paper.CosineContinuity",
+  "PHI1Paper.LossElementary",
+  "PHI1Paper.Native.ChoiceFreeCutRelationalSimple"
+ ]
+}

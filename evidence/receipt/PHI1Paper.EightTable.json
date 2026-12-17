@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EightTable",
+ "source": "5c82cb7ac68fefb8d7e3c0deebe554029b4b114bbf02fea7b8bbb0d38612b634",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4f5734b2ed3dc67f1434722ae4cccc2802ed10ab79cb981d77c3a205261396ef",
+ "seconds": 3.93,
+ "imports": [
+  "PHI1Paper.EightSystem"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutExponential",
+ "source": "08a1d912723ec997440f5da678a5e3a7a4d220f0c2f35be5eab617bfc05814db",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "014f56df0ade857b1f74269ea8a910c16500e6caf39b374bf46d7d280bdec6b0",
+ "seconds": 1.98,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutPowerRigidity",
+  "PHI1ACFree.Native.ChoiceFreeInverseCutExtension"
+ ]
+}

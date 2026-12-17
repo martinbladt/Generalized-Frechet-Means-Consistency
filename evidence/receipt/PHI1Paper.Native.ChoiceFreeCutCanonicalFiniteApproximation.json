@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutCanonicalFiniteApproximation",
+ "source": "9b25e21c78b7a6968b2b1f39d38ea558e6d4aafa362d9d4cd5d2c76bdcdd194d",
+ "code": 0,
+ "log": "f3cf169fa499ed6d1ddc1b87a57875480ae8dd11d234a9ccf8b73e5786cb7d5c",
+ "olean": "0dd1cce61a946819433810d1ae5e105df3e92c2fbb20e94a141bcd8221b1d56c",
+ "seconds": 3.05,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutCanonicalBracketLaw",
+  "PHI1Paper.Native.ChoiceFreeCutRationalAveragePresentation"
+ ]
+}

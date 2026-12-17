@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PositiveMesh",
+ "source": "236fe571f76b26c892dac3d297342f92901f4acae5cc9dc592e6b13e7eb2e31c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0741f88ba0d3c773efe443fc6cae700cd2cd6e442fa25c937a9748306e62ef26",
+ "seconds": 3.38,
+ "imports": [
+  "PHI1Paper.MetricSegments"
+ ]
+}

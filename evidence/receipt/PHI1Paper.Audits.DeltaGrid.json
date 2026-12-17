@@ -1,0 +1,17 @@
+{
+ "module": "PHI1Paper.Audits.DeltaGrid",
+ "source": "fc85259589ac468272e5fab6c38a2570bf43091f3afba12a02ca1238093d2c5e",
+ "code": 0,
+ "log": "bf70b6b3d368212524474aef2a128124f87fae9f064d56b6d28a5f5af7a4c1b5",
+ "olean": "d4238e4da3d817ef08337db1a3e5ffe04331a26efe5d215ddb7e81f3798a1e73",
+ "seconds": 2.35,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.FiniteMesh",
+  "PHI1Paper.FinitePacking",
+  "PHI1Paper.FiniteSeparation",
+  "PHI1Paper.GridCost",
+  "PHI1Paper.GridTheorems",
+  "PHI1Paper.GridVolume"
+ ]
+}

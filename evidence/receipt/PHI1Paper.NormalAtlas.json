@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.NormalAtlas",
+ "source": "69089d565fc6dcc41bb7c02f484ff818e02aa110bf793a7919e3426880bc3a45",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2cc7f550861103693bc9de4ab807554a2bce8654a5fd5d93b46e0602bdbde2ca",
+ "seconds": 3.23,
+ "imports": [
+  "PHI1Paper.GlobalHausdorff"
+ ]
+}

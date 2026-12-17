@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutLattice",
+ "source": "ab85377c5b197ff8c7a55986a8a3ec1317df2c5aca7936798268b4f1fa2222af",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "be36f2dfac82b8e240680bbf50939d10b8648c8c38884413c8357cdf20ed7bde",
+ "seconds": 2.25,
+ "imports": [
+  "PhiMeans.ChoiceFreeCore"
+ ]
+}

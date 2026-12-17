@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.BallSequence",
+ "source": "f4950a704d1bad262b922a9ea910d715db9a235a3488de405a8cd770f48a7558",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1031626d04a597d709cb74dd3f3654f082cfab6c49264a3a6b54e9e297689a09",
+ "seconds": 5.25,
+ "imports": [
+  "PHI1Paper.BallDescent"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeIntegrableChebyshev",
+ "source": "470746140e6889c6ed0ce28cdc5771a9282423f17c59bf56a4135bfa6cefc420",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "195db2780ef179adca8f69001c50a2783301035026e7355cd942e7bec9a8ba92",
+ "seconds": 1.82,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeAlmostSureDyadicAverages",
+  "PHI1Paper.Native.ChoiceFreeDyadicVariance",
+  "PHI1Paper.Native.ChoiceFreeTruncatedIntegral"
+ ]
+}

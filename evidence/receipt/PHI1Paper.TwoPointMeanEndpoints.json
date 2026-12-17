@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TwoPointMeanEndpoints",
+ "source": "5f5d98121c2b503a7d77ee4a63c82baf53f0948d17f6303738baefb56969d427",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f073d151bcf4de406b09a3753968f9b315828285840d2206962069dca641ced3",
+ "seconds": 3.44,
+ "imports": [
+  "PHI1Paper.HausdorffDistance",
+  "PHI1Paper.TwoPointMeanInterval"
+ ]
+}

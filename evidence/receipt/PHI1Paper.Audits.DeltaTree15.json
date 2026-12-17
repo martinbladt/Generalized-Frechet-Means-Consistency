@@ -1,0 +1,18 @@
+{
+ "module": "PHI1Paper.Audits.DeltaTree15",
+ "source": "e0726c1058bc6102e8c3a40d6b14270174809dc2a0d1c6d610a94a1a54c86423",
+ "code": 0,
+ "log": "2840ae704892b4a4c1ce852ede8470645c8c3f6d52bc6c40968a6b879cd1ff50",
+ "olean": "159d1ad5fba80823b92dc232e8e72700ad73d0e5d579c8ec3a4b4b44525b0c4d",
+ "seconds": 1.27,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.TreeCellConvexity",
+  "PHI1Paper.TreeClusterCount",
+  "PHI1Paper.TreeConvexity",
+  "PHI1Paper.TreeCutDecomposition",
+  "PHI1Paper.TreeDimension",
+  "PHI1Paper.TreeMaximal",
+  "PHI1Paper.TreeMetricPolytope"
+ ]
+}

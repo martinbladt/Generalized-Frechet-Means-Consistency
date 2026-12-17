@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ProjectiveManifolds",
+ "source": "a470701dd1d2a7d2e3b448ce2f7b39d3a28261ada3d291a59e5fdf2651dbf977",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "986154e1f22c7fbde6ab786b9718a166ec27dd91da72f4806c778c0ee3bfbe4f",
+ "seconds": 4.53,
+ "imports": [
+  "CutLocus47.ProjectiveManifold",
+  "PHI1Paper.ProjectiveMeans"
+ ]
+}

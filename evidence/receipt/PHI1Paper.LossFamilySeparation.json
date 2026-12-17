@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LossFamilySeparation",
+ "source": "ab4b9ebe4470af53b29f43736d4804ee0b84e0f1c683808f322de03328e76ae1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "401c605eacda28edb42546362f1681a1f416007f2d5c11599d7bd5aa6d52ba73",
+ "seconds": 2.38,
+ "imports": [
+  "PHI1Paper.LossFamilyTopology"
+ ]
+}

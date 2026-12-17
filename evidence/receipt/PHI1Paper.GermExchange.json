@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.GermExchange",
+ "source": "54225d253caa0089468386e1dab13edf3817c5dcad3afbd9843c1001e58be5f5",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "aa677c3d9cf8a24eeca73f7cba61eef64abd3040fd74ef14de53dda644c226db",
+ "seconds": 4.23,
+ "imports": [
+  "PHI1Paper.GeodesicGerms"
+ ]
+}

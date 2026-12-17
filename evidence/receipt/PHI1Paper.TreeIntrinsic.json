@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeIntrinsic",
+ "source": "a5f70a76ca9ba7b1d1ac22633e9368d04eca12d1ccce7e91a7a6882699f7ef0f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "32e4b268f0709c2eac00b19041e7c97f3cafbd2cfd8c0706864f0802612d7890",
+ "seconds": 1.89,
+ "imports": [
+  "PHI1Paper.TreeWalks"
+ ]
+}

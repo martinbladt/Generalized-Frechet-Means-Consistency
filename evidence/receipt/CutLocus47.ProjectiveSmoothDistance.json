@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveSmoothDistance",
+ "source": "a9172a298d1593ce66522c3e6b3b381d68393a4883d0ae87248f5a45b31d4229",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7666676bcdd62eb529cede10898ed192238555ff9590a07d828670cf30955570",
+ "seconds": 80.26,
+ "imports": [
+  "CutLocus47.ProjectiveNormalMaps"
+ ]
+}

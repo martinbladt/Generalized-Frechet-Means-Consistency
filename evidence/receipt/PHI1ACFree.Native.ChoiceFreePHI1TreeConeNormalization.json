@@ -1,0 +1,13 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreePHI1TreeConeNormalization",
+ "source": "c351d97452ec71bc1a813499a50116e9a254973ba662dfb2667ea29ae7191596",
+ "code": 0,
+ "log": "a4dd00d13e1ea8323a4d33a06a17d6123ea2553c33955a4e6cf91c96b623691f",
+ "olean": "139a7892830a92b9688f6308addc30d0081a725befc3a12cf9aba7cc671275e1",
+ "seconds": 2.54,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutReciprocal",
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeCellRelabeling",
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeHeightCells"
+ ]
+}

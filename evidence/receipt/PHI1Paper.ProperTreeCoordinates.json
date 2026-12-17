@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ProperTreeCoordinates",
+ "source": "40c684bb740e962727540fce8cbcb4513b3f67e56bf3c819f24209dcc97ef61c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "21524eb59b5d9d3adaa10718ed2955075e8f06248f11448b79a7d7730fab4f58",
+ "seconds": 1.53,
+ "imports": [
+  "PHI1ACFree.QuotientTreeEquivariance",
+  "PHI1ACFree.SourceMetric"
+ ]
+}

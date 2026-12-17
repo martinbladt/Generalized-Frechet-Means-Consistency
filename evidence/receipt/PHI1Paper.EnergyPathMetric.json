@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EnergyPathMetric",
+ "source": "442b1336f5c9e00d3cf3f056083a556c4205938642d6d1aa7eda806ce8892f5c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a6dcb97979924cf574b43d1d8c7e19e2d1c76580c40746dfabd17f2c8d84315b",
+ "seconds": 238.36,
+ "imports": [
+  "PHI1Paper.EnergyIntegral"
+ ]
+}

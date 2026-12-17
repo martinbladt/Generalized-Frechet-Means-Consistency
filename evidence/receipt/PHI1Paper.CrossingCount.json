@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CrossingCount",
+ "source": "c73d3e75dbe214019625dcedbcc38f8f8dcd5ebf9ac262fbcf9dab6884872500",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9114341619a4797a1c41b0e595c1aec31ff73663351932753b311c406be25cbf",
+ "seconds": 2.49,
+ "imports": [
+  "PHI1ACFree.CompatibleGram",
+  "PHI1Paper.CrossingList"
+ ]
+}

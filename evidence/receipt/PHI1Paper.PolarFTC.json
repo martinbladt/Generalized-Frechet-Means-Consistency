@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PolarFTC",
+ "source": "66b693250f17691f9255a63e8f21643faa95e3ab49d65a873466856990914704",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "730b7e06f9c6db6ad0b81015cb809a31a4afc1dd6555218b59a0d5f18b5da41c",
+ "seconds": 11.22,
+ "imports": [
+  "PHI1Paper.PolarDerivative"
+ ]
+}

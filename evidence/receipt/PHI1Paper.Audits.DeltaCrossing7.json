@@ -1,0 +1,16 @@
+{
+ "module": "PHI1Paper.Audits.DeltaCrossing7",
+ "source": "00ee8d7825edc1c92cc7576247a748e3c2e274c7bcca2630288e8e5d15b94659",
+ "code": 0,
+ "log": "b3a2dce61d3b1a4d0640725ede50b38f59a05fac2deade2ee60a89eb3f83ce68",
+ "olean": "4070b9ac3faf9382bc73fa501b55503283d569e6af2aaf0e597adc6001517441",
+ "seconds": 2.59,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.CrossingCount",
+  "PHI1Paper.CrossingList",
+  "PHI1Paper.CrossingMatrices",
+  "PHI1Paper.CrossingProfiles",
+  "PHI1Paper.CrossingRegions"
+ ]
+}

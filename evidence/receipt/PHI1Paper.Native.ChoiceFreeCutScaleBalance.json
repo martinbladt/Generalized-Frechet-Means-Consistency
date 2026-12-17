@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutScaleBalance",
+ "source": "ba97c3f72c985bac6f39ff3f2b648edd43856c37d822554029b506aa9597afaf",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "97aeb41a085f72348ee2cb830b51602a58ba78767ea075ef051c3665f56e6109",
+ "seconds": 3.65,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutPowerRigidity",
+  "PHI1ACFree.Native.ChoiceFreeSummableBounds"
+ ]
+}

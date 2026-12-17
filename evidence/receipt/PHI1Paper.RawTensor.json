@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RawTensor",
+ "source": "c775038c5a845ddb9fc735f4960cabf1f6b5586c9d4301789975e0e6cbebaaf4",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "5a2dc5473b6b956b4e2ec9d686f5779c8fdd9116140a46b976a0e704f46e2b57",
+ "seconds": 29.83,
+ "imports": [
+  "PHI1Paper.OrthoChange"
+ ]
+}

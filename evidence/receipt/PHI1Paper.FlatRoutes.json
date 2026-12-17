@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.FlatRoutes",
+ "source": "4a20e45a1e926cacd30a6a0fa4956c3407d2951e0d35e129c545782895ded6be",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "b703c1a51816690dd47a4286d37ff50ea7a1f2cd07960be2e79275781361fc53",
+ "seconds": 2.91,
+ "imports": [
+  "PHI1Paper.CurveBisectors",
+  "PHI1Paper.CurveSymmetries"
+ ]
+}

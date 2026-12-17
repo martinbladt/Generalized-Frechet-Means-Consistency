@@ -1,0 +1,12 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/CanonicalClusterCoefficients.lean:165:0: warning: automatically included section variable(s) unused in theorem `PHI1ACFree.ClusterHeights.height_zero_or_attained`:
+  [IsOrderedRing K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsOrderedRing K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/CanonicalClusterCoefficients.lean:195:0: warning: automatically included section variable(s) unused in theorem `PHI1ACFree.ClusterHeights.attaining_pair_threshold_iff`:
+  [IsOrderedRing K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsOrderedRing K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

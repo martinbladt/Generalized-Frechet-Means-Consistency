@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Audits.DeltaJacobi49",
+ "source": "ee26220bac1970a62016564767a6df5f62e178f7e6b43eac125042c6f19a60a9",
+ "code": 0,
+ "log": "bf2f68505d975484e80093ff42ce80650bacb5b1c980da24a0033c74c4e59eec",
+ "olean": "c22ef869c5315e9b96a1db0767c3c4ebf024201f7ea980b3a963fb60959cd8a2",
+ "seconds": 18.23,
+ "imports": [
+  "CutLocus47.ProjectiveVariation",
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.ProjectiveLoci"
+ ]
+}

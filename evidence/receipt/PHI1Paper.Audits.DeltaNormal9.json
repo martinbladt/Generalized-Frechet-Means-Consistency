@@ -1,0 +1,24 @@
+{
+ "module": "PHI1Paper.Audits.DeltaNormal9",
+ "source": "0f1e1b06a60ccf5509cb104a7864177b5951438cf306240fcb5c517f97bb7230",
+ "code": 0,
+ "log": "f47b811bc9273a673292571e4e124d09d6dc3c505fb3682e8523c85258b5d241",
+ "olean": "ee09fbf71bcc89098bd5b47fbd6cdd9ecd9003143dcbcb82b3e229afbbd85a27",
+ "seconds": 3.92,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.ClosedContractions",
+  "PHI1Paper.ContractionSites",
+  "PHI1Paper.ExtrapolationBounds",
+  "PHI1Paper.JointCoordinates",
+  "PHI1Paper.LocalBisectors",
+  "PHI1Paper.LocalExtrapolation",
+  "PHI1Paper.NormalContinuation",
+  "PHI1Paper.NormalRoutes",
+  "PHI1Paper.PullbackLength",
+  "PHI1Paper.PullbackResults",
+  "PHI1Paper.RadialJacobi",
+  "PHI1Paper.RelationPacking",
+  "PHI1Paper.VariationResults"
+ ]
+}

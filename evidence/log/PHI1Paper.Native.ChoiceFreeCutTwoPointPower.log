@@ -1,0 +1,18 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutTwoPointPower.lean:69:23: warning: Private declaration `posRecip` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutTwoPointPower.lean:70:23: warning: Private declaration `posRecip` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutTwoPointPower.lean:71:20: warning: Private declaration `posRatio` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutTwoPointPower.lean:71:32: warning: Private declaration `posAdd` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutTwoPointPower.lean:100:74: warning: Private declaration `posRatio` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutTwoPointPower.lean:100:89: warning: Private declaration `posRecip` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.

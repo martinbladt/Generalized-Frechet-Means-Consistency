@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreePHI1TreeCellAction",
+ "source": "24794f7bf0e5e070ae4cd56bc866b6e08d4ce77938fc71d0e4ddbda31f4bb3c5",
+ "code": 0,
+ "log": "54378869eb460dae323807d9e899210402c297d82ab22163ef2ebcf868edea25",
+ "olean": "c6beaa9507a78245d35faf1afe12997426c34ef9e13270229959ffc87de8ff62",
+ "seconds": 4.77,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeHierarchyCells",
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeMatrixBridge"
+ ]
+}

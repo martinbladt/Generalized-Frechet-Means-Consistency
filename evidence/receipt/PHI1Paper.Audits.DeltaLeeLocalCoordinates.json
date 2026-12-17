@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Audits.DeltaLeeLocalCoordinates",
+ "source": "22c5658a323cc80ee1572676613767bc96431b91cf5dd45785521331fc9563c6",
+ "code": 0,
+ "log": "a0fed5b5579dfec95ab3163cbf4f4e7d23f0b7ffb6c47aacdc8c7cdec7be24ae",
+ "olean": "732ac285a15c9daaf7acb5827737972d848ea83e1251535944fc732c386f37fb",
+ "seconds": 7.54,
+ "imports": [
+  "Lee.LocalCoordinates",
+  "PHI1ACFree.Audits.Engine"
+ ]
+}

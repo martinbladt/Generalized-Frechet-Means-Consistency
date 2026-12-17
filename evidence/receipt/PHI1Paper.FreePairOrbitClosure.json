@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FreePairOrbitClosure",
+ "source": "cf1a3bb7a57db9ecda325b670b2b50876c498311b9d1cc0ede7aba3d9ae0cc5e",
+ "code": 0,
+ "log": "a5252ae0b03a388abe9f694379d24a1a8025b3aa377fd8a4525dbf1d945a2dfe",
+ "olean": "e0d71e99839e41c9475628632c35361a37ce4e72554460e6f95da5521e544667",
+ "seconds": 1.59,
+ "imports": [
+  "PHI1Paper.FiniteGramStabilizer"
+ ]
+}

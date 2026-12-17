@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.SwapPath",
+ "source": "afa88146b805456eac7361a163db808080a131f4f8d9bec9337a816524a50e31",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "df8237b8034fa1656ce34c0056b0a3e1bfa0e7dd7f2b7df2b09ec941ca8c293b",
+ "seconds": 1.88,
+ "imports": [
+  "PHI1Paper.Cherry",
+  "PHI1Paper.FixedChain"
+ ]
+}

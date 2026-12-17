@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeAlmostSureTruncation",
+ "source": "c542d3eb04edf44c221216afc8c14bb9cffce3a9a722b2f25d16a073761ed88b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0efa28ed690e6dac2c674c7bafd9f99348402a7fdb5c439b295a13e159b1924f",
+ "seconds": 1.41,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeAlmostSureDyadicAverages",
+  "PHI1Paper.Native.ChoiceFreeTruncatedIntegral"
+ ]
+}

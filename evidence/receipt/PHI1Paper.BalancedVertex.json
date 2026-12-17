@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.BalancedVertex",
+ "source": "d6a86a69a3d3463bbe4587e4f0fbc4301ffbda1667ae69285c52bd1516404fa5",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "aaa9afbfcc585544de1a58b7004d9c7e10de3787f35ce3e0deae27f9476da87d",
+ "seconds": 4.95,
+ "imports": [
+  "PHI1Paper.PetersenCone"
+ ]
+}

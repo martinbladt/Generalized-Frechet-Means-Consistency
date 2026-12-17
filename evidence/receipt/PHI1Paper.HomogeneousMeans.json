@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.HomogeneousMeans",
+ "source": "61cc37b064d554808ca5a5a6125972313bb20c68d30d6e13493f9396fa190371",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7a68eadecea62514e214317f61bce20be8ebf8e1210226863e2cd2491eae03cc",
+ "seconds": 3.32,
+ "imports": [
+  "PHI1Paper.GermExchange"
+ ]
+}

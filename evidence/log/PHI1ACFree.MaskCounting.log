@@ -1,0 +1,32 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/MaskCounting.lean:78:49: warning: This simp argument is unused:
+  false_implies
+
+Hint: Omit it from the simp argument list.
+  simp only [sum, Below, Bool.false_eq_true, f̵a̵l̵s̵e̵_̵i̵m̵p̵l̵i̵e̵s̵,̵ ̵true_and, imp_false, not_true_eq_false,
+  ̲  ̲ ̲ ̲ ̲ ̲not_false_eq_true, false_and, ↓reduceIte, sum_zero, add_zero, card, zero_add, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/MaskCounting.lean:81:49: warning: This simp argument is unused:
+  false_implies
+
+Hint: Omit it from the simp argument list.
+  simp only [sum, Below, Bool.false_eq_true, f̵a̵l̵s̵e̵_̵i̵m̵p̵l̵i̵e̵s̵,̵ ̵true_and, implies_true, ↓reduceIte, card, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/MaskCounting.lean:95:15: warning: This simp argument is unused:
+  false_implies
+
+Hint: Omit it from the simp argument list.
+  simp only [sum, card, Bool.false_eq_true, ↓reduceIte, zero_add,
+  ̵  ̵ ̵ ̵ ̵ ̵ ̵ ̵Below, f̵a̵l̵s̵e̵_̵i̵m̵p̵l̵i̵e̵s̵,̵ ̵true_and, imp_false,
+  ̲  ̲ ̲ ̲ ̲ ̲not_true_eq_false, not_false_eq_true, false_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/MaskCounting.lean:103:15: warning: This simp argument is unused:
+  false_implies
+
+Hint: Omit it from the simp argument list.
+  simp only [sum, card, Bool.false_eq_true, ↓reduceIte, zero_add, Below, f̵a̵l̵s̵e̵_̵i̵m̵p̵l̵i̵e̵s̵,̵ ̵true_and,
+  ̲  ̲ ̲ ̲ ̲ ̲implies_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

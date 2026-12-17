@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.BorelDistanceTools",
+ "source": "93f16d04cac941cf59f7b34c96c04a9f1ae32cc3232b240c0e0932b2d78f5c13",
+ "code": 0,
+ "log": "324ca6f6316813dcc024c8f244374e1d2789f123dc49c25bacad2abbb906f244",
+ "olean": "c9eadd653eeb17b8ce9c336a45271d336b332e2916aa2934ecd31914a02a4cfd",
+ "seconds": 1.63,
+ "imports": [
+  "PHI1ACFree.CompactMinimum",
+  "PHI1ACFree.Native.ChoiceFreeCutExtendedEquivariance",
+  "PHI1Paper.LossElementary",
+  "PHI1Paper.Native.ChoiceFreeCutMeasureLimitsOfEM"
+ ]
+}

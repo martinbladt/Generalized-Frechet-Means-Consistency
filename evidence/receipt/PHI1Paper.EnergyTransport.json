@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EnergyTransport",
+ "source": "4b62e12b1a2154ca8d8089423de150884fc4a90c046208b5c7761af2936925b8",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6d2c77bb5152027dfd2f8059e3537fcc43cefe0cbe4cd7bad16f38b033f5e613",
+ "seconds": 63.52,
+ "imports": [
+  "PHI1Paper.EnergyRiemannian"
+ ]
+}

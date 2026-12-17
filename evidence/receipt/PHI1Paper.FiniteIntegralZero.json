@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.FiniteIntegralZero",
+ "source": "c9b28d9a94de51d3a0626e65f35d045ec54212c995e35b556f9ffd6c5c5c29df",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "c483f82a8a1315cb166bf134b6ddc7fdf0ae38d15dcf3d04789660fd2f7e970f",
+ "seconds": 2.09,
+ "imports": [
+  "PHI1Paper.FiniteIntegralCore",
+  "PHI1Paper.Native.ChoiceFreeCutBorelRadialObservables",
+  "PHI1Paper.Native.ChoiceFreeCutFiniteAtomicIntegral",
+  "PHI1Paper.Native.ChoiceFreeCutMeasureLimitsOfEM"
+ ]
+}

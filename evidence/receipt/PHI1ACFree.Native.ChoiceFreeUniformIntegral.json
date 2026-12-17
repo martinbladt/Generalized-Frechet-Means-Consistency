@@ -1,0 +1,14 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeUniformIntegral",
+ "source": "e9285e27d5c2b56a6604fdb5e0dfa98b3a391101ad036aa154e48d5d04afdc0e",
+ "code": 0,
+ "log": "c2156c9872f2c5be66d71acbec3ea971d63f6cbcdb20352e2387e05a511341d1",
+ "olean": "7af2d76277e894f50d1fcd40a09ae8648429573dce27f67c26e5eb659a9aca0c",
+ "seconds": 3.88,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutAdditiveLinear",
+  "PHI1ACFree.Native.ChoiceFreeCutNorm",
+  "PHI1ACFree.Native.ChoiceFreeSimplePresentation",
+  "PHI1ACFree.Native.ChoiceFreeUniformConvergence"
+ ]
+}

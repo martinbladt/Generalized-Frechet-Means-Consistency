@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ConeRankShift",
+ "source": "692d3241ecddcf6a86ab6ace10e5969b66d621cb7eba2c01de4783236e57babc",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e8e19bb33816d28cd72e68f1d21ef7b1278bc8eed1bf17a6fc8a0d91f87052a5",
+ "seconds": 2.23,
+ "imports": [
+  "PHI1Paper.ConeFiniteGram"
+ ]
+}

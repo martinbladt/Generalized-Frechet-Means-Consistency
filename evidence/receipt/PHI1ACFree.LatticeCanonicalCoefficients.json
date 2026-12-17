@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.LatticeCanonicalCoefficients",
+ "source": "b2414866a3eb439bb7ad3bde4e1c3212d46b92f93e016c3cd809b57c45f8c70f",
+ "code": 0,
+ "log": "263a281ef7aa69d3e6b7eb41ec07e8a14edf5f1020c595b9bdd2976c6221499a",
+ "olean": "5287e13d328612ccd9ddff1ba451816ed78cee017469a52367b6926ba836a9c2",
+ "seconds": 1.75,
+ "imports": [
+  "PHI1ACFree.LatticeUltrametricSource"
+ ]
+}

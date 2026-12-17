@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.GlobalLipschitz",
+ "source": "dc0ec3edba4ebd5f14300c1bd5167f2b4e5f48116cc2cb5ffce5c2ba8547b673",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "bb4c597571750c4202ceda41cac8e5fe69acbd65fc6a4b52dccd037159d18471",
+ "seconds": 3.06,
+ "imports": [
+  "PHI1Paper.ArticleSamplingCore"
+ ]
+}

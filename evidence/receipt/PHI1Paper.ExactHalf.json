@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ExactHalf",
+ "source": "ff9fa8510096740a6144e9d0638dcc6630ae52aba4779554bdc2130aa202f781",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "63e8a0bf72651906dfa77c2aaf9f0a4c933b0fbfdb9fc52b7156a0cc81617a9e",
+ "seconds": 3.46,
+ "imports": [
+  "PHI1Paper.FourSymmetryTest",
+  "PHI1Paper.WitnessHalf"
+ ]
+}

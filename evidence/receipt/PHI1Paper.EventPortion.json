@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.EventPortion",
+ "source": "b11577265686050ee54d732e730ed949ed39e21893f3355ee825590924331873",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "34f1ffb5735bbbcf41e19b2af4124bad355921208b18cff9f4cc9e3ae6bbe72d",
+ "seconds": 3.64,
+ "imports": [
+  "PHI1Paper.CutUniqueValue",
+  "PHI1Paper.LengthConverse",
+  "PHI1Paper.ProperSupportCore"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "module": "PHI1ACFree.CompressedClusterFactor",
+ "source": "ffde31373877a2d39fc0da4a8d246757c4b4a13a31dadb64f372cffad7eff8d2",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "c1a0bd18f3bb9f5756e7359ec2f06b84578b5e474d909c4a244e626629e9d8cd",
+ "seconds": 1.75,
+ "imports": [
+  "PHI1ACFree.ClusterFactor",
+  "PHI1ACFree.CutEuclideanGram",
+  "PHI1ACFree.ProperClusterIndex"
+ ]
+}

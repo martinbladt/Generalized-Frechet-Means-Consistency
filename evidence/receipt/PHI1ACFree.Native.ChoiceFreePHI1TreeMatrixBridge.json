@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreePHI1TreeMatrixBridge",
+ "source": "3212155e38e99aa669343f867264a6cd820159579c33aba40904db84a9d6ae50",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fc41761fbd3619f3f14c04a4a7edabb028c5e751a02896e6161c7a55ab7ad298",
+ "seconds": 2.72,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeClusterGeometry"
+ ]
+}

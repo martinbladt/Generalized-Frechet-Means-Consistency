@@ -1,0 +1,22 @@
+{
+ "module": "PHI1Paper.Audits.DeltaAnnuli10",
+ "source": "00c532e605fbc0ff6b456e087631dbc80d320f1e07eef27e54fb872927698fa3",
+ "code": 0,
+ "log": "78327ae2884446135ca158ff5254b437bd76b6e2e2b24c7ae4d799061809bf86",
+ "olean": "d3d2034113c308063a1c7fd187ca6b3e7d310975561b3b78c76c094cd3bd6799",
+ "seconds": 1.72,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.AnnulusCriterion",
+  "PHI1Paper.AnnulusMass",
+  "PHI1Paper.BadAnnuli",
+  "PHI1Paper.EssentialDomination",
+  "PHI1Paper.LocalAnnuli",
+  "PHI1Paper.LocalCriterion",
+  "PHI1Paper.LocalTransfer",
+  "PHI1Paper.RampGrowth",
+  "PHI1Paper.RampLoss",
+  "PHI1Paper.RampTransfer",
+  "PHI1Paper.ShrinkingSteps"
+ ]
+}

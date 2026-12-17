@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.BranchCollision",
+ "source": "e54eb66a0016177d38616539b7c24d06705669420171b008203b7d79421c24b3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1cd5a3af79a3799d743293b9a090b7b2d41e7bda5dd84e2544a6f12b7cfedfa4",
+ "seconds": 2.52,
+ "imports": [
+  "PHI1Paper.SupportedClosure",
+  "PHI1Paper.TreeAlternatingClassification",
+  "PHI1Paper.TreeExactGroupRealization"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PairLandmarkFrames",
+ "source": "d8047cd7543f34e656475f53f8b739bb5799da84f2d95e9c20518f10cdd3c254",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fc2ed85b2eadac5c2cbc7b458e348a9501d52a39c45c7f05290d474fcb279689",
+ "seconds": 2.49,
+ "imports": [
+  "PHI1Paper.GlobalSourceClassification"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.LossInverseScalar",
+ "source": "d99b8a3437beb20d37e57fe7abeea7137de46f0083a13b394443d30a1951d142",
+ "code": 0,
+ "log": "2942b73d48edc454136947c2423caa25642dc89722a89b28e434f33cb04f04da",
+ "olean": "be4d33896d1d720f32c056bc2c734321ccf8eeecfc446e8dfbd394eae0ef36de",
+ "seconds": 2.11,
+ "imports": [
+  "PHI1ACFree.CompactArgminCompactness",
+  "PHI1Paper.CutSupremum",
+  "PHI1Paper.LossGrowth",
+  "PHI1Paper.Native.ChoiceFreeCutConvexBalance"
+ ]
+}

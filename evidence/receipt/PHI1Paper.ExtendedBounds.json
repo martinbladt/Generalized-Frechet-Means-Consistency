@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ExtendedBounds",
+ "source": "cc4a5383458897be50759a0da52a96cc08644aeb8b4f21f57638aeb09a5f0bca",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "bb619594b8abfd68b5627ae6ab4311a0b77d45faf848df90fc988194712ee732",
+ "seconds": 2.2,
+ "imports": [
+  "PHI1Paper.CutSupremum"
+ ]
+}

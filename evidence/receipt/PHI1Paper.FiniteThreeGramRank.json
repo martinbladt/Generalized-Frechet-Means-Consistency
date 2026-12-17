@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FiniteThreeGramRank",
+ "source": "bcc5fca552dae98725274cc14fcfb4e0bf3531cf22dd6052ac6db8d08e364498",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "652dfd5a4f2d989bc178e59d5b00dd43b326bdafbda62750929094f3f747be14",
+ "seconds": 4.59,
+ "imports": [
+  "PHI1Paper.FiniteThreeGram"
+ ]
+}

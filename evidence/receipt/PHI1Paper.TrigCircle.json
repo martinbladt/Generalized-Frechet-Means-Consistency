@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TrigCircle",
+ "source": "44989a6fc4f6e2d5d70275689dcfe46598744002cef7cbc4b3661ef063c02e15",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fdf8ffa15a219ddd34f9d2ad356d6a8f02807f515e9a602eee33a7381b80f34e",
+ "seconds": 4.17,
+ "imports": [
+  "PHI1Paper.TrigUniformTaylor"
+ ]
+}

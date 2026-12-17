@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeSimplePresentation",
+ "source": "10c5b20541cba711203d4b88eb2565f1210999ca5fb3ade44976fb83e0bb3b80",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6c7b5df0d9373b6474f86416bfb24a96a0be240339e17b3d28510c4bd5bc8bef",
+ "seconds": 2.14,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePartitionRefinement",
+  "PHI1ACFree.Native.ChoiceFreeSimpleIntegralBounds"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "module": "PHI1Paper.UniformRadial",
+ "source": "e9ac924febd273da4a41a5a1d0f3fa4c944eb4a18da967a82510699743b08da5",
+ "code": 0,
+ "log": "702504c8c804121d20090eca8787f53f46537c3d066b55a8bcc86d7f16dac77e",
+ "olean": "c3e24ef5564ef20932ab27ccd6820a7c0d9ed837ac3139194f2ff29d3e37b368",
+ "seconds": 4.31,
+ "imports": [
+  "PHI1Paper.ArticleSamplingCore",
+  "PHI1Paper.LossFamilyTopology",
+  "PHI1Paper.Native.ChoiceFreeCutFiniteLabelRepresentatives",
+  "PHI1Paper.Native.ChoiceFreePHI1UniformFiniteIntegral",
+  "PHI1Paper.Native.ChoiceFreeRadialLossCatalog"
+ ]
+}

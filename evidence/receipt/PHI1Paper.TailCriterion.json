@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TailCriterion",
+ "source": "4b492a7b68bd5dff2b9d676ff1debeea0ab345bc0f2eb026b03708864227fbbf",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3d6786df375812cd1cec8588ce1b960e6295e43078ca3393c45fd54f8775dc6f",
+ "seconds": 5.2,
+ "imports": [
+  "PHI1Paper.TailCounting"
+ ]
+}

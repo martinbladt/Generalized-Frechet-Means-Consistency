@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FourComplete",
+ "source": "eec619f4e52f71dd1bbf34020585f7ffaa6d92d4091badd0385da598fb070fb3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0db89055edec953d6926c27c8b74c67598d2ce51ee191358ab8b83b9166e8d0e",
+ "seconds": 1.8,
+ "imports": [
+  "PHI1Paper.FourAttained"
+ ]
+}

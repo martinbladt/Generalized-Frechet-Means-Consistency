@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.TreeClusterCount",
+ "source": "a65ec2f99ee2fe9ba4ac92a7d3b5a6cb9a0a00e23d8857456a93f96b6dca9dbe",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d854c46bd68d2ef6956404fdea6f190bc4614448cccd67d8a3b167432d4ee7d1",
+ "seconds": 2.19,
+ "imports": [
+  "PHI1ACFree.ClusterHeights",
+  "PHI1ACFree.MaskCounting",
+  "PHI1ACFree.Native.ChoiceFreeTreeClusterRelabeling"
+ ]
+}

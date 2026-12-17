@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ObjectiveTopology",
+ "source": "de33c5fd71bec71e9d597a605be70163bf2526aa03e9e8cc85d9ac6b02211a11",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4f863da07c769598a433c64b694064aa5c1a6317a9cd972bb3e83f38b84327a7",
+ "seconds": 1.96,
+ "imports": [
+  "PHI1Paper.LossFamilyTopology"
+ ]
+}

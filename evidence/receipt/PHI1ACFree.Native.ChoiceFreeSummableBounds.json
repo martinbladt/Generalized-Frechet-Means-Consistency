@@ -1,0 +1,13 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeSummableBounds",
+ "source": "83007f9135aa49c542d7985bec308d386dca1b5cb4b567c3cb91b4e10e31ddd8",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4b8665dd06bb059a795effd1d09cf42238be17faf21fab2fe56f7c2b5bd75e33",
+ "seconds": 1.98,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutRing",
+  "PHI1ACFree.Native.ChoiceFreeFiniteMeasure",
+  "PHI1ACFree.Native.ChoiceFreeScaleBalance"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.CompactContinuity",
+ "source": "69b0b507ab12054715c56d15dfaac88fed1a73bb0696b754f6b421976d885d20",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e1ecf5e099345e69d02fd3e11783ce65b8d3311e446af452e24822d767aaf6ab",
+ "seconds": 1.89,
+ "imports": [
+  "PHI1ACFree.CompactMinimum"
+ ]
+}

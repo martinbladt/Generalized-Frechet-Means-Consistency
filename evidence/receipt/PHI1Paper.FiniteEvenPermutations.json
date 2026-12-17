@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.FiniteEvenPermutations",
+ "source": "691db319af477f0c4bfaa6405f02ce69afb190436b1fecc5b956ffc8c22128cc",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8f3e680594796caaae4d56f75c1c025a0fde326594a1bef293a671abc2e537e4",
+ "seconds": 1.47,
+ "imports": [
+  "PHI1Paper.FinitePartialPermutation",
+  "PHI1Paper.TreeEquivariantExistence"
+ ]
+}

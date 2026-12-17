@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.RayGrowth",
+ "source": "6391cbc705297a9bac3af51b53c56e407c05f911fc2f26d59ca778950429ed16",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "c68e8d2f501326a1445a12d690fd10b28b4e4498e61d2c4e84ab4ae1943e4ac0",
+ "seconds": 2.23,
+ "imports": [
+  "PHI1Paper.LossGrowth",
+  "PHI1Paper.LossLocalLipschitz"
+ ]
+}

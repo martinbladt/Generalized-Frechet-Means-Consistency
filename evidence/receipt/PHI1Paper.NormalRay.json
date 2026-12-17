@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.NormalRay",
+ "source": "7daae638e6321abb27f63e0f460a98e82b96392371f90436a15ebd213e0051fc",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1effbb24c1fc6d46bc8e671c8d451a4725118cf1dae06515ea86661799e94f38",
+ "seconds": 2.21,
+ "imports": [
+  "PHI1Paper.MetricDifferential",
+  "PHI1Paper.RayConverse"
+ ]
+}

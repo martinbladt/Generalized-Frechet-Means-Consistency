@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveAtlas",
+ "source": "17252ab5f6b9f668b30a59b970aebe8e93433fd7894a60b4b052471e6daa770c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e6badf2d6dd82647dc4d86ca7484db87311321b00ad533a42424e2bfcad1d4a7",
+ "seconds": 107.35,
+ "imports": [
+  "CutLocus47.ProjectiveComponents"
+ ]
+}

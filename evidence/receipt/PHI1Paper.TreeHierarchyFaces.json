@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeHierarchyFaces",
+ "source": "626cf07919628aa10a834f5b1c2ac06788cfd1bfdcf0a1c8f3b6b2533ebe4972",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fdfa07ad5f2d8685be2fbad50eac7deea16d7e831114e2b5129b684c536bb96e",
+ "seconds": 2.18,
+ "imports": [
+  "PHI1Paper.MaximalHierarchyCriterion"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.LocalCriterion",
+ "source": "8861b0ae1fb45df357497a2e9610f7300a540f7ccb5e71fd789edfffee3fddb0",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "527684a78bb8c1761da1f63858579c2988dea1c4156916bc8238b819f051d508",
+ "seconds": 1.92,
+ "imports": [
+  "PHI1Paper.AnnulusCriterion",
+  "PHI1Paper.EssentialDomination",
+  "PHI1Paper.LocalTransfer",
+  "PHI1Paper.ShrinkingSteps"
+ ]
+}

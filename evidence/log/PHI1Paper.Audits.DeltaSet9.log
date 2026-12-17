@@ -1,0 +1,1725 @@
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.termC","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.termC
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.termC
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.value_eq","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.value_eq
+∀ {S : ZFSet.{u}} {P : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S → Prop},
+  (@ExistsUnique.{u + 2} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) fun x => P x) →
+    ∀ {x : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S},
+      P x →
+        @Eq.{u + 2} ZFSet.{u} (PhiMeans.ChoiceFree.PHI1.SetTarget.value.{u} S P)
+          (@Subtype.val.{u + 2} ZFSet.{u}
+            (fun x =>
+              @Membership.mem.{u + 1, u + 1} ZFSet.{u} ZFSet.{u}
+                (@SetLike.instMembership.{u + 1, u + 1} ZFSet.{u} ZFSet.{u} ZFSet.instSetLike.{u}) S x)
+            x)
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.value_eq
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_SetPopulation___macroRules__private_PHI1Paper_SetPopulation_0_PhiMeans_ChoiceFree_PHI1_termQ_1","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_SetPopulation___macroRules__private_PHI1Paper_SetPopulation_0_PhiMeans_ChoiceFree_PHI1_termQ_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_SetPopulation___macroRules__private_PHI1Paper_SetPopulation_0_PhiMeans_ChoiceFree_PHI1_termQ_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddRightReflectLECutReal_pHI1Paper","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddRightReflectLECutReal_pHI1Paper
+@AddRightReflectLE.{0} PhiMeans.ChoiceFree.CutReal
+  (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+  (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddRightReflectLECutReal_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.extract","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.extract
+(S : ZFSet.{u}) →
+  (P : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S → Prop) →
+    (@ExistsUnique.{u + 2} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) fun x => P x) →
+      PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.extract
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLECutReal_pHI1Paper._simp_1","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLECutReal_pHI1Paper._simp_1
+∀ {G : Type u_1} [inst : AddSemigroup.{u_1} G] (a b c : G),
+  @Eq.{u_1 + 1} G
+    (@HAdd.hAdd.{u_1, u_1, u_1} G G G (@instHAdd.{u_1} G (@AddSemigroup.toAdd.{u_1} G inst)) a
+      (@HAdd.hAdd.{u_1, u_1, u_1} G G G (@instHAdd.{u_1} G (@AddSemigroup.toAdd.{u_1} G inst)) b c))
+    (@HAdd.hAdd.{u_1, u_1, u_1} G G G (@instHAdd.{u_1} G (@AddSemigroup.toAdd.{u_1} G inst))
+      (@HAdd.hAdd.{u_1, u_1, u_1} G G G (@instHAdd.{u_1} G (@AddSemigroup.toAdd.{u_1} G inst)) a b) c)
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLECutReal_pHI1Paper._simp_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.in_set","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.in_set
+∀ {S : ZFSet.{u}} {P : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S → Prop},
+  (@ExistsUnique.{u + 2} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) fun x => P x) →
+    @Membership.mem.{u + 1, u + 1} ZFSet.{u} ZFSet.{u}
+      (@SetLike.instMembership.{u + 1, u + 1} ZFSet.{u} ZFSet.{u} ZFSet.instSetLike.{u}) S
+      (PhiMeans.ChoiceFree.PHI1.SetTarget.value.{u} S P)
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.in_set
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_SetPopulation___unexpand_PhiMeans_ChoiceFree_CutReal_1","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_SetPopulation___unexpand_PhiMeans_ChoiceFree_CutReal_1
+Lean.PrettyPrinter.Unexpander
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_SetPopulation___unexpand_PhiMeans_ChoiceFree_CutReal_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddRightReflectLEConstructiveRational_pHI1Paper","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddRightReflectLEConstructiveRational_pHI1Paper
+@AddRightReflectLE.{0} PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instAdd
+  PhiMeans.ChoiceFree.ConstructiveRational.instLE
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddRightReflectLEConstructiveRational_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLECutReal_pHI1Paper","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLECutReal_pHI1Paper
+@AddLeftReflectLE.{0} PhiMeans.ChoiceFree.CutReal
+  (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+  (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLECutReal_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.extract_spec","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.extract_spec
+∀ (S : ZFSet.{u}) (P : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S → Prop)
+  (h : @ExistsUnique.{u + 2} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) fun x => P x),
+  P (PhiMeans.ChoiceFree.PHI1.SetTarget.extract.{u} S P h)
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.extract_spec
+ORIGIN_DECLARATION_JSON {"axioms":["Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.presented","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.presented
+∀ {X : Type u} {Y : Type u_1} (e : Equiv.{u + 1, u_1 + 1} X Y),
+  PhiMeans.ChoiceFree.PHI1.HasDescriptions.{u_1} Y → PhiMeans.ChoiceFree.PHI1.HasDescriptions.{u} X
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.presented
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.termQ","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.termQ
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.termQ
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.value.eq_1","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.value.eq_1
+∀ (S : ZFSet.{u}) (P : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S → Prop),
+  @Eq.{u + 2} ZFSet.{u} (PhiMeans.ChoiceFree.PHI1.SetTarget.value.{u} S P)
+    (ZFSet.sep.{u}
+        (fun x =>
+          ∃ (h :
+            @Membership.mem.{u + 1, u + 1} ZFSet.{u} ZFSet.{u}
+              (@SetLike.instMembership.{u + 1, u + 1} ZFSet.{u} ZFSet.{u} ZFSet.instSetLike.{u}) S x),
+            P
+              (@Subtype.mk.{u + 2} ZFSet.{u}
+                (fun x =>
+                  @Membership.mem.{u + 1, u + 1} ZFSet.{u} ZFSet.{u}
+                    (@SetLike.instMembership.{u + 1, u + 1} ZFSet.{u} ZFSet.{u} ZFSet.instSetLike.{u}) S x)
+                x h))
+        S).sUnion
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.value.eq_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.El","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.El
+ZFSet.{u} → Type (max 0 (u + 1))
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.El
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.value","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.value
+(S : ZFSet.{u}) → (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S → Prop) → ZFSet.{u}
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.value
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.centered","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.centered
+∀ (S : ZFSet.{u}) [inst : MeasurableSpace.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)]
+  (em : ∀ (P : Prop), Or P (Not P))
+  (μ : @PhiMeans.ChoiceFree.CutMeasure.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst),
+  @Eq.{1} PhiMeans.ChoiceFree.CutReal
+      (@PhiMeans.ChoiceFree.FiniteOrderedMeasure.total.{u + 1, 0} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+        PhiMeans.ChoiceFree.CutReal inst
+        (@AddCommGroup.toAddCommMonoid.{0} PhiMeans.ChoiceFree.CutReal
+          (@PhiMeans.ChoiceFree.BracketedReal.instAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))
+        (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+        μ)
+      (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 1)
+        (@One.toOfNat1.{0} PhiMeans.ChoiceFree.CutReal
+          (@AddMonoidWithOne.toOne.{0} PhiMeans.ChoiceFree.CutReal
+            (@AddGroupWithOne.toAddMonoidWithOne.{0} PhiMeans.ChoiceFree.CutReal
+              (@Ring.toAddGroupWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                (@CommRing.toRing.{0} PhiMeans.ChoiceFree.CutReal
+                  (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0}
+                    PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instField
+                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                    PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))))) →
+    ∀
+      (d :
+        @PhiMeans.ChoiceFree.DistanceData.{0, u + 1} PhiMeans.ChoiceFree.CutReal
+          (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+          (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+          (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+          (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)),
+      @PhiMeans.ChoiceFree.PHI1.BorelCompatible.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst d →
+        @PhiMeans.ChoiceFree.PHI1.ProperMetric.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) d →
+          ∀ (Ψ : Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+            (hne : @Set.Nonempty.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+            (hΨ :
+              ∀ (φ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                @Membership.mem.{0, 0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                    (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                    (@Set.instMembership.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)) Ψ φ →
+                  PhiMeans.ChoiceFree.PHI1.AdmissibleLoss φ)
+            (hCompact : PhiMeans.ChoiceFree.PHI1.HasLossOpenSubcovers.{u + 1} Ψ)
+            (z : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+            (hMoment :
+              @PhiMeans.ChoiceFree.PHI1.HasCenteredMoment.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst em
+                μ d Ψ hne hΨ hCompact z),
+            (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+                (x : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S),
+                @Membership.mem.{u + 1, u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                    (Set.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                    (@Set.instMembership.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                    (@PHI1ACFree.CompactAnalysis.cutArgminSet.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                      (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                        inst em μ d Ψ hne hΨ hCompact z hMoment φ)
+                      (@Set.univ.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)))
+                    x →
+                  ∀ (y : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S),
+                    @Membership.mem.{u + 1, u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                        (Set.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                        (@Set.instMembership.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                        (@PHI1ACFree.CompactAnalysis.cutArgminSet.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                          (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u + 1}
+                            (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst em μ d Ψ hne hΨ hCompact z hMoment φ)
+                          (@Set.univ.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)))
+                        y →
+                      @Eq.{u + 2} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) x y) →
+              @ExistsUnique.{u + 2}
+                (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ →
+                  PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                fun m =>
+                And
+                  (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+                    @Membership.mem.{u + 1, u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                      (Set.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                      (@Set.instMembership.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                      ((fun φ =>
+                          @PHI1ACFree.CompactAnalysis.cutArgminSet.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                            (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u + 1}
+                              (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst em μ d Ψ hne hΨ hCompact z hMoment φ)
+                            (@Set.univ.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)))
+                        φ)
+                      (m φ))
+                  (@Continuous.{0, u + 1} (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+                    (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) (PhiMeans.ChoiceFree.PHI1.lossWindowTopology Ψ)
+                    (@PhiMeans.ChoiceFree.cutDistanceTopology.{0, u + 1} PhiMeans.ChoiceFree.ConstructiveRational
+                      (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                      PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedCancelAddMonoid
+                      PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered
+                      PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper d)
+                    m)
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.centered
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_SetPopulation___macroRules__private_PHI1Paper_SetPopulation_0_PhiMeans_ChoiceFree_PHI1_termC_1","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_SetPopulation___macroRules__private_PHI1Paper_SetPopulation_0_PhiMeans_ChoiceFree_PHI1_termC_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_SetPopulation___macroRules__private_PHI1Paper_SetPopulation_0_PhiMeans_ChoiceFree_PHI1_termC_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_SetPopulation___unexpand_PhiMeans_ChoiceFree_ConstructiveRational_1","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_SetPopulation___unexpand_PhiMeans_ChoiceFree_ConstructiveRational_1
+Lean.PrettyPrinter.Unexpander
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_SetPopulation___unexpand_PhiMeans_ChoiceFree_ConstructiveRational_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper
+@NoMaxOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instLT
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instIsOrderedRingConstructiveRational_pHI1Paper","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instIsOrderedRingConstructiveRational_pHI1Paper
+@IsOrderedRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+  (@DivisionSemiring.toSemiring.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Semifield.toDivisionSemiring.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@Field.toSemifield.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+  (@SemilatticeInf.toPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Lattice.toSemilatticeInf.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DistribLattice.toLattice.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@instDistribLatticeOfLinearOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder))))
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instIsOrderedRingConstructiveRational_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instIsOrderedRingCutReal_pHI1Paper","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instIsOrderedRingCutReal_pHI1Paper
+@IsOrderedRing.{0} PhiMeans.ChoiceFree.CutReal
+  (@CommSemiring.toSemiring.{0} PhiMeans.ChoiceFree.CutReal
+    (@CommRing.toCommSemiring.{0} PhiMeans.ChoiceFree.CutReal
+      (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        PhiMeans.ChoiceFree.ConstructiveRational.instField PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+        PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+  (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instIsOrderedRingCutReal_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.ordinary","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.ordinary
+∀ (S : ZFSet.{u}) [inst : MeasurableSpace.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)],
+  (∀ (P : Prop), Or P (Not P)) →
+    ∀ (μ : @PhiMeans.ChoiceFree.CutMeasure.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst),
+      @Eq.{1} PhiMeans.ChoiceFree.CutReal
+          (@PhiMeans.ChoiceFree.FiniteOrderedMeasure.total.{u + 1, 0} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+            PhiMeans.ChoiceFree.CutReal inst
+            (@AddCommGroup.toAddCommMonoid.{0} PhiMeans.ChoiceFree.CutReal
+              (@PhiMeans.ChoiceFree.BracketedReal.instAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))
+            (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+              PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+            μ)
+          (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 1)
+            (@One.toOfNat1.{0} PhiMeans.ChoiceFree.CutReal
+              (@AddMonoidWithOne.toOne.{0} PhiMeans.ChoiceFree.CutReal
+                (@AddGroupWithOne.toAddMonoidWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                  (@Ring.toAddGroupWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                    (@CommRing.toRing.{0} PhiMeans.ChoiceFree.CutReal
+                      (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0}
+                        PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instField
+                        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                        PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+                        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))))) →
+        ∀
+          (d :
+            @PhiMeans.ChoiceFree.DistanceData.{0, u + 1} PhiMeans.ChoiceFree.CutReal
+              (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+              (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+              (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+              (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)),
+          @PhiMeans.ChoiceFree.PHI1.BorelCompatible.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst d →
+            @PhiMeans.ChoiceFree.PHI1.ProperMetric.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) d →
+              ∀ (Ψ : Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)),
+                @Set.Nonempty.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ →
+                  ∀ (ψ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                    PhiMeans.ChoiceFree.PHI1.FiniteGrowthLoss ψ →
+                      (∀ (φ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                          @Membership.mem.{0, 0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                              (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                              (@Set.instMembership.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)) Ψ
+                              φ →
+                            PhiMeans.ChoiceFree.PHI1.FiniteGrowthLoss φ) →
+                        (∀ (φ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                            @Membership.mem.{0, 0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                (@Set.instMembership.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)) Ψ
+                                φ →
+                              ∀ (t : PhiMeans.ChoiceFree.CutReal),
+                                @LE.le.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0}
+                                      PhiMeans.ChoiceFree.ConstructiveRational
+                                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)
+                                    (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 0)
+                                      (@Zero.toOfNat0.{0} PhiMeans.ChoiceFree.CutReal
+                                        (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0}
+                                          PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                                    t →
+                                  @LE.le.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0}
+                                      PhiMeans.ChoiceFree.ConstructiveRational
+                                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)
+                                    (φ t) (ψ t)) →
+                          @PhiMeans.ChoiceFree.PHI1.FiniteSomewhere.{u + 1}
+                              (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst μ d ψ →
+                            PhiMeans.ChoiceFree.PHI1.HasLossOpenSubcovers.{u + 1} Ψ →
+                              (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+                                  (x : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S),
+                                  @Membership.mem.{u + 1, u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                                      (Set.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                                      (@Set.instMembership.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                                      (@PhiMeans.ChoiceFree.PHI1.meanSet.{u + 1}
+                                        (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst μ d
+                                        (@Subtype.val.{1} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                          (fun x =>
+                                            @Membership.mem.{0, 0}
+                                              (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                              (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                              (@Set.instMembership.{0}
+                                                (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                              Ψ x)
+                                          φ))
+                                      x →
+                                    ∀ (y : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S),
+                                      @Membership.mem.{u + 1, u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                                          (Set.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                                          (@Set.instMembership.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                                          (@PhiMeans.ChoiceFree.PHI1.meanSet.{u + 1}
+                                            (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst μ d
+                                            (@Subtype.val.{1}
+                                              (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                              (fun x =>
+                                                @Membership.mem.{0, 0}
+                                                  (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                  (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                  (@Set.instMembership.{0}
+                                                    (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                  Ψ x)
+                                              φ))
+                                          y →
+                                        @Eq.{u + 2} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) x y) →
+                                @ExistsUnique.{u + 2}
+                                  (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ →
+                                    PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                                  fun m =>
+                                  And
+                                    (∀
+                                      (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+                                      @Membership.mem.{u + 1, u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                                        (Set.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                                        (@Set.instMembership.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                                        ((fun φ =>
+                                            @PhiMeans.ChoiceFree.PHI1.meanSet.{u + 1}
+                                              (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst μ d
+                                              (@Subtype.val.{1}
+                                                (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                (fun x =>
+                                                  @Membership.mem.{0, 0}
+                                                    (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                    (Set.{0}
+                                                      (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                    (@Set.instMembership.{0}
+                                                      (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                    Ψ x)
+                                                φ))
+                                          φ)
+                                        (m φ))
+                                    (@Continuous.{0, u + 1}
+                                      (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+                                      (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                                      (PhiMeans.ChoiceFree.PHI1.lossWindowTopology Ψ)
+                                      (@PhiMeans.ChoiceFree.cutDistanceTopology.{0, u + 1}
+                                        PhiMeans.ChoiceFree.ConstructiveRational
+                                        (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                                        (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                              PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                                        PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedCancelAddMonoid
+                                        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered
+                                        PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper d)
+                                      m)
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.ordinary
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.descriptions","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.descriptions
+∀ (S : ZFSet.{u}), PhiMeans.ChoiceFree.PHI1.HasDescriptions.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.descriptions
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLEConstructiveRational_pHI1Paper","source_module":"PHI1Paper.SetPopulation"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLEConstructiveRational_pHI1Paper
+@AddLeftReflectLE.{0} PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instAdd
+  PhiMeans.ChoiceFree.ConstructiveRational.instLE
+ORIGIN_TYPE_END _private.PHI1Paper.SetPopulation.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLEConstructiveRational_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instIsOrderedRingCutReal_pHI1Paper","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instIsOrderedRingCutReal_pHI1Paper
+@IsOrderedRing.{0} PhiMeans.ChoiceFree.CutReal
+  (@CommSemiring.toSemiring.{0} PhiMeans.ChoiceFree.CutReal
+    (@CommRing.toCommSemiring.{0} PhiMeans.ChoiceFree.CutReal
+      (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        PhiMeans.ChoiceFree.ConstructiveRational.instField PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+        PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+  (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instIsOrderedRingCutReal_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.termQ_1","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.termQ_1
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.termQ_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLECutReal_pHI1Paper._simp_1","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLECutReal_pHI1Paper._simp_1
+∀ {G : Type u_1} [inst : AddSemigroup.{u_1} G] (a b c : G),
+  @Eq.{u_1 + 1} G
+    (@HAdd.hAdd.{u_1, u_1, u_1} G G G (@instHAdd.{u_1} G (@AddSemigroup.toAdd.{u_1} G inst)) a
+      (@HAdd.hAdd.{u_1, u_1, u_1} G G G (@instHAdd.{u_1} G (@AddSemigroup.toAdd.{u_1} G inst)) b c))
+    (@HAdd.hAdd.{u_1, u_1, u_1} G G G (@instHAdd.{u_1} G (@AddSemigroup.toAdd.{u_1} G inst))
+      (@HAdd.hAdd.{u_1, u_1, u_1} G G G (@instHAdd.{u_1} G (@AddSemigroup.toAdd.{u_1} G inst)) a b) c)
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLECutReal_pHI1Paper._simp_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___unexpand_PhiMeans_ChoiceFree_CutReal_1","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___unexpand_PhiMeans_ChoiceFree_CutReal_1
+Lean.PrettyPrinter.Unexpander
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___unexpand_PhiMeans_ChoiceFree_CutReal_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddRightReflectLEConstructiveRational_pHI1Paper","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddRightReflectLEConstructiveRational_pHI1Paper
+@AddRightReflectLE.{0} PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instAdd
+  PhiMeans.ChoiceFree.ConstructiveRational.instLE
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddRightReflectLEConstructiveRational_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.Minimizers.centered","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.Minimizers.centered
+∀ {X : Type u} [inst : MeasurableSpace.{u} X] (em : ∀ (P : Prop), Or P (Not P))
+  (μ : @PhiMeans.ChoiceFree.CutMeasure.{u} X inst),
+  @Eq.{1} PhiMeans.ChoiceFree.CutReal
+      (@PhiMeans.ChoiceFree.FiniteOrderedMeasure.total.{u, 0} X PhiMeans.ChoiceFree.CutReal inst
+        (@AddCommGroup.toAddCommMonoid.{0} PhiMeans.ChoiceFree.CutReal
+          (@PhiMeans.ChoiceFree.BracketedReal.instAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))
+        (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+        μ)
+      (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 1)
+        (@One.toOfNat1.{0} PhiMeans.ChoiceFree.CutReal
+          (@AddMonoidWithOne.toOne.{0} PhiMeans.ChoiceFree.CutReal
+            (@AddGroupWithOne.toAddMonoidWithOne.{0} PhiMeans.ChoiceFree.CutReal
+              (@Ring.toAddGroupWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                (@CommRing.toRing.{0} PhiMeans.ChoiceFree.CutReal
+                  (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0}
+                    PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instField
+                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                    PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))))) →
+    ∀
+      (d :
+        @PhiMeans.ChoiceFree.DistanceData.{0, u} PhiMeans.ChoiceFree.CutReal X
+          (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+          (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+          (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)),
+      @PhiMeans.ChoiceFree.PHI1.BorelCompatible.{u} X inst d →
+        @PhiMeans.ChoiceFree.PHI1.ProperMetric.{u} X d →
+          ∀ (Ψ : Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+            (hne : @Set.Nonempty.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+            (hΨ :
+              ∀ (φ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                @Membership.mem.{0, 0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                    (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                    (@Set.instMembership.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)) Ψ φ →
+                  PhiMeans.ChoiceFree.PHI1.AdmissibleLoss φ)
+            (hCompact : PhiMeans.ChoiceFree.PHI1.HasLossOpenSubcovers.{u} Ψ) (z : X)
+            (hMoment : @PhiMeans.ChoiceFree.PHI1.HasCenteredMoment.{u} X inst em μ d Ψ hne hΨ hCompact z),
+            (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ) (x : X),
+                @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                    (@PHI1ACFree.CompactAnalysis.cutArgminSet.{u} X
+                      (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u} X inst em μ d Ψ hne hΨ hCompact z hMoment φ)
+                      (@Set.univ.{u} X))
+                    x →
+                  ∀ (y : X),
+                    @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                        (@PHI1ACFree.CompactAnalysis.cutArgminSet.{u} X
+                          (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u} X inst em μ d Ψ hne hΨ hCompact z hMoment φ)
+                          (@Set.univ.{u} X))
+                        y →
+                      @Eq.{u + 1} X x y) →
+              ∀ (f : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X),
+                (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+                    @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                      (@PHI1ACFree.CompactAnalysis.cutArgminSet.{u} X
+                        (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u} X inst em μ d Ψ hne hΨ hCompact z hMoment φ)
+                        (@Set.univ.{u} X))
+                      (f φ)) →
+                  And
+                    (@Continuous.{0, u} (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ) X
+                      (PhiMeans.ChoiceFree.PHI1.lossWindowTopology Ψ)
+                      (@PhiMeans.ChoiceFree.cutDistanceTopology.{0, u} PhiMeans.ChoiceFree.ConstructiveRational X
+                        (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                              PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                        PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedCancelAddMonoid
+                        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered
+                        PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper✝ d)
+                      f)
+                    (∀ (g : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X),
+                      (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+                          @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                            (@PHI1ACFree.CompactAnalysis.cutArgminSet.{u} X
+                              (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u} X inst em μ d Ψ hne hΨ hCompact z hMoment
+                                φ)
+                              (@Set.univ.{u} X))
+                            (g φ)) →
+                        @Eq.{u + 1} (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X) g
+                          f)
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.Minimizers.centered
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLECutReal_pHI1Paper","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLECutReal_pHI1Paper
+@AddLeftReflectLE.{0} PhiMeans.ChoiceFree.CutReal
+  (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+  (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLECutReal_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.Minimizers.continuous","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.Minimizers.continuous
+∀ {X : Type u} {Ψ : Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)}
+  (d :
+    @PhiMeans.ChoiceFree.DistanceData.{0, u} PhiMeans.ChoiceFree.CutReal X
+      (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+        PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+      (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+        PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+      (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder))
+  (M : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → Set.{u} X),
+  (@ExistsUnique.{u + 1}
+      (Set.{u} (Prod.{0, u} (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ) X)) fun G =>
+      @PhiMeans.ChoiceFree.PHI1.ContinuousMeanGraph.{u} X Ψ d M G) →
+    ∀ (f : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X),
+      (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+          @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X) (M φ) (f φ)) →
+        And
+          (@Continuous.{0, u} (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ) X
+            (PhiMeans.ChoiceFree.PHI1.lossWindowTopology Ψ)
+            (@PhiMeans.ChoiceFree.cutDistanceTopology.{0, u} PhiMeans.ChoiceFree.ConstructiveRational X
+              (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+              PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedCancelAddMonoid
+              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered
+              PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper✝ d)
+            f)
+          (∀ (g : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X),
+            (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+                @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X) (M φ) (g φ)) →
+              @Eq.{u + 1} (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X) g f)
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.Minimizers.continuous
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___unexpand_PhiMeans_ChoiceFree_ConstructiveRational_1","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___unexpand_PhiMeans_ChoiceFree_ConstructiveRational_1
+Lean.PrettyPrinter.Unexpander
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___unexpand_PhiMeans_ChoiceFree_ConstructiveRational_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.termQ","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.termQ
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.termQ
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.termC","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.termC
+Lean.ParserDescr
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.termC
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instIsOrderedRingConstructiveRational_pHI1Paper","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instIsOrderedRingConstructiveRational_pHI1Paper
+@IsOrderedRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+  (@DivisionSemiring.toSemiring.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Semifield.toDivisionSemiring.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@Field.toSemifield.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+  (@SemilatticeInf.toPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Lattice.toSemilatticeInf.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DistribLattice.toLattice.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@instDistribLatticeOfLinearOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder))))
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instIsOrderedRingConstructiveRational_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddRightReflectLECutReal_pHI1Paper","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddRightReflectLECutReal_pHI1Paper
+@AddRightReflectLE.{0} PhiMeans.ChoiceFree.CutReal
+  (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+    PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+  (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+    (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+      (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddRightReflectLECutReal_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___macroRules__private_PHI1Paper_MinimizerContinuity_0_PhiMeans_ChoiceFree_PHI1_termQ_1","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___macroRules__private_PHI1Paper_MinimizerContinuity_0_PhiMeans_ChoiceFree_PHI1_termQ_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___macroRules__private_PHI1Paper_MinimizerContinuity_0_PhiMeans_ChoiceFree_PHI1_termQ_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLEConstructiveRational_pHI1Paper","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLEConstructiveRational_pHI1Paper
+@AddLeftReflectLE.{0} PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instAdd
+  PhiMeans.ChoiceFree.ConstructiveRational.instLE
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instAddLeftReflectLEConstructiveRational_pHI1Paper
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___macroRules__private_PHI1Paper_MinimizerContinuity_0_PhiMeans_ChoiceFree_PHI1_termC_1","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___macroRules__private_PHI1Paper_MinimizerContinuity_0_PhiMeans_ChoiceFree_PHI1_termC_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___macroRules__private_PHI1Paper_MinimizerContinuity_0_PhiMeans_ChoiceFree_PHI1_termC_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___macroRules__private_PHI1Paper_MinimizerContinuity_0_PhiMeans_ChoiceFree_PHI1_termQ_1_1","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___macroRules__private_PHI1Paper_MinimizerContinuity_0_PhiMeans_ChoiceFree_PHI1_termQ_1_1
+Lean.Macro
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1._aux_PHI1Paper_MinimizerContinuity___macroRules__private_PHI1Paper_MinimizerContinuity_0_PhiMeans_ChoiceFree_PHI1_termQ_1_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.Minimizers.ordinary","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.Minimizers.ordinary
+∀ {X : Type u} [inst : MeasurableSpace.{u} X],
+  (∀ (P : Prop), Or P (Not P)) →
+    ∀ (μ : @PhiMeans.ChoiceFree.CutMeasure.{u} X inst),
+      @Eq.{1} PhiMeans.ChoiceFree.CutReal
+          (@PhiMeans.ChoiceFree.FiniteOrderedMeasure.total.{u, 0} X PhiMeans.ChoiceFree.CutReal inst
+            (@AddCommGroup.toAddCommMonoid.{0} PhiMeans.ChoiceFree.CutReal
+              (@PhiMeans.ChoiceFree.BracketedReal.instAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))
+            (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+              PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+            μ)
+          (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 1)
+            (@One.toOfNat1.{0} PhiMeans.ChoiceFree.CutReal
+              (@AddMonoidWithOne.toOne.{0} PhiMeans.ChoiceFree.CutReal
+                (@AddGroupWithOne.toAddMonoidWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                  (@Ring.toAddGroupWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                    (@CommRing.toRing.{0} PhiMeans.ChoiceFree.CutReal
+                      (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0}
+                        PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instField
+                        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                        PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+                        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))))) →
+        ∀
+          (d :
+            @PhiMeans.ChoiceFree.DistanceData.{0, u} PhiMeans.ChoiceFree.CutReal X
+              (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+              (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+              (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)),
+          @PhiMeans.ChoiceFree.PHI1.BorelCompatible.{u} X inst d →
+            @PhiMeans.ChoiceFree.PHI1.ProperMetric.{u} X d →
+              ∀ (Ψ : Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)),
+                @Set.Nonempty.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ →
+                  ∀ (ψ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                    PhiMeans.ChoiceFree.PHI1.FiniteGrowthLoss ψ →
+                      (∀ (φ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                          @Membership.mem.{0, 0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                              (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                              (@Set.instMembership.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)) Ψ
+                              φ →
+                            PhiMeans.ChoiceFree.PHI1.FiniteGrowthLoss φ) →
+                        (∀ (φ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                            @Membership.mem.{0, 0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                (@Set.instMembership.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)) Ψ
+                                φ →
+                              ∀ (t : PhiMeans.ChoiceFree.CutReal),
+                                @LE.le.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0}
+                                      PhiMeans.ChoiceFree.ConstructiveRational
+                                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)
+                                    (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 0)
+                                      (@Zero.toOfNat0.{0} PhiMeans.ChoiceFree.CutReal
+                                        (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0}
+                                          PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                                    t →
+                                  @LE.le.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0}
+                                      PhiMeans.ChoiceFree.ConstructiveRational
+                                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)
+                                    (φ t) (ψ t)) →
+                          @PhiMeans.ChoiceFree.PHI1.FiniteSomewhere.{u} X inst μ d ψ →
+                            PhiMeans.ChoiceFree.PHI1.HasLossOpenSubcovers.{u} Ψ →
+                              (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+                                  (x : X),
+                                  @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                                      (@PhiMeans.ChoiceFree.PHI1.meanSet.{u} X inst μ d
+                                        (@Subtype.val.{1} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                          (fun x =>
+                                            @Membership.mem.{0, 0}
+                                              (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                              (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                              (@Set.instMembership.{0}
+                                                (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                              Ψ x)
+                                          φ))
+                                      x →
+                                    ∀ (y : X),
+                                      @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                                          (@PhiMeans.ChoiceFree.PHI1.meanSet.{u} X inst μ d
+                                            (@Subtype.val.{1}
+                                              (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                              (fun x =>
+                                                @Membership.mem.{0, 0}
+                                                  (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                  (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                  (@Set.instMembership.{0}
+                                                    (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                  Ψ x)
+                                              φ))
+                                          y →
+                                        @Eq.{u + 1} X x y) →
+                                ∀ (f : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X),
+                                  (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+                                      @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                                        (@PhiMeans.ChoiceFree.PHI1.meanSet.{u} X inst μ d
+                                          (@Subtype.val.{1} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                            (fun x =>
+                                              @Membership.mem.{0, 0}
+                                                (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                (@Set.instMembership.{0}
+                                                  (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                Ψ x)
+                                            φ))
+                                        (f φ)) →
+                                    And
+                                      (@Continuous.{0, u}
+                                        (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ) X
+                                        (PhiMeans.ChoiceFree.PHI1.lossWindowTopology Ψ)
+                                        (@PhiMeans.ChoiceFree.cutDistanceTopology.{0, u}
+                                          PhiMeans.ChoiceFree.ConstructiveRational X
+                                          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedCancelAddMonoid
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered
+                                          PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper✝ d)
+                                        f)
+                                      (∀
+                                        (g :
+                                          @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ →
+                                            X),
+                                        (∀
+                                            (φ :
+                                              @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                Ψ),
+                                            @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                                              (@PhiMeans.ChoiceFree.PHI1.meanSet.{u} X inst μ d
+                                                (@Subtype.val.{1}
+                                                  (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                  (fun x =>
+                                                    @Membership.mem.{0, 0}
+                                                      (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                      (Set.{0}
+                                                        (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                      (@Set.instMembership.{0}
+                                                        (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                      Ψ x)
+                                                  φ))
+                                              (g φ)) →
+                                          @Eq.{u + 1}
+                                            (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                Ψ →
+                                              X)
+                                            g f)
+ORIGIN_TYPE_END PhiMeans.ChoiceFree.PHI1.Minimizers.ordinary
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"_private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper","source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_TYPE_BEGIN _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper
+@NoMaxOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instLT
+ORIGIN_TYPE_END _private.PHI1Paper.MinimizerContinuity.0.PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper
+ORIGIN_MODULE_JSON {"declaration_count":19,"source_module":"PHI1Paper.MinimizerContinuity"}
+ORIGIN_MODULE_JSON {"declaration_count":25,"source_module":"PHI1Paper.SetPopulation"}
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.Minimizers.centered"}
+ENDPOINT_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.Minimizers.centered
+∀ {X : Type u} [inst : MeasurableSpace.{u} X] (em : ∀ (P : Prop), Or P (Not P))
+  (μ : @PhiMeans.ChoiceFree.CutMeasure.{u} X inst),
+  @Eq.{1} PhiMeans.ChoiceFree.CutReal
+      (@PhiMeans.ChoiceFree.FiniteOrderedMeasure.total.{u, 0} X PhiMeans.ChoiceFree.CutReal inst
+        (@AddCommGroup.toAddCommMonoid.{0} PhiMeans.ChoiceFree.CutReal
+          (@PhiMeans.ChoiceFree.BracketedReal.instAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))
+        (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+        μ)
+      (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 1)
+        (@One.toOfNat1.{0} PhiMeans.ChoiceFree.CutReal
+          (@AddMonoidWithOne.toOne.{0} PhiMeans.ChoiceFree.CutReal
+            (@AddGroupWithOne.toAddMonoidWithOne.{0} PhiMeans.ChoiceFree.CutReal
+              (@Ring.toAddGroupWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                (@CommRing.toRing.{0} PhiMeans.ChoiceFree.CutReal
+                  (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0}
+                    PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instField
+                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                    PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))))) →
+    ∀
+      (d :
+        @PhiMeans.ChoiceFree.DistanceData.{0, u} PhiMeans.ChoiceFree.CutReal X
+          (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+          (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+          (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)),
+      @PhiMeans.ChoiceFree.PHI1.BorelCompatible.{u} X inst d →
+        @PhiMeans.ChoiceFree.PHI1.ProperMetric.{u} X d →
+          ∀ (Ψ : Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+            (hne : @Set.Nonempty.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+            (hΨ :
+              ∀ (φ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                @Membership.mem.{0, 0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                    (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                    (@Set.instMembership.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)) Ψ φ →
+                  PhiMeans.ChoiceFree.PHI1.AdmissibleLoss φ)
+            (hCompact : PhiMeans.ChoiceFree.PHI1.HasLossOpenSubcovers.{u} Ψ) (z : X)
+            (hMoment : @PhiMeans.ChoiceFree.PHI1.HasCenteredMoment.{u} X inst em μ d Ψ hne hΨ hCompact z),
+            (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ) (x : X),
+                @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                    (@PHI1ACFree.CompactAnalysis.cutArgminSet.{u} X
+                      (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u} X inst em μ d Ψ hne hΨ hCompact z hMoment φ)
+                      (@Set.univ.{u} X))
+                    x →
+                  ∀ (y : X),
+                    @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                        (@PHI1ACFree.CompactAnalysis.cutArgminSet.{u} X
+                          (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u} X inst em μ d Ψ hne hΨ hCompact z hMoment φ)
+                          (@Set.univ.{u} X))
+                        y →
+                      @Eq.{u + 1} X x y) →
+              ∀ (f : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X),
+                (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+                    @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                      (@PHI1ACFree.CompactAnalysis.cutArgminSet.{u} X
+                        (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u} X inst em μ d Ψ hne hΨ hCompact z hMoment φ)
+                        (@Set.univ.{u} X))
+                      (f φ)) →
+                  And
+                    (@Continuous.{0, u} (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ) X
+                      (PhiMeans.ChoiceFree.PHI1.lossWindowTopology Ψ)
+                      (@PhiMeans.ChoiceFree.cutDistanceTopology.{0, u} PhiMeans.ChoiceFree.ConstructiveRational X
+                        (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                              PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                        PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedCancelAddMonoid
+                        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered
+                        PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper✝ d)
+                      f)
+                    (∀ (g : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X),
+                      (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+                          @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                            (@PHI1ACFree.CompactAnalysis.cutArgminSet.{u} X
+                              (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u} X inst em μ d Ψ hne hΨ hCompact z hMoment
+                                φ)
+                              (@Set.univ.{u} X))
+                            (g φ)) →
+                        @Eq.{u + 1} (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X) g
+                          f)
+ENDPOINT_TYPE_END PhiMeans.ChoiceFree.PHI1.Minimizers.centered
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.Minimizers.continuous"}
+ENDPOINT_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.Minimizers.continuous
+∀ {X : Type u} {Ψ : Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)}
+  (d :
+    @PhiMeans.ChoiceFree.DistanceData.{0, u} PhiMeans.ChoiceFree.CutReal X
+      (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+        PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+      (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+        PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+      (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+        (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder))
+  (M : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → Set.{u} X),
+  (@ExistsUnique.{u + 1}
+      (Set.{u} (Prod.{0, u} (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ) X)) fun G =>
+      @PhiMeans.ChoiceFree.PHI1.ContinuousMeanGraph.{u} X Ψ d M G) →
+    ∀ (f : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X),
+      (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+          @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X) (M φ) (f φ)) →
+        And
+          (@Continuous.{0, u} (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ) X
+            (PhiMeans.ChoiceFree.PHI1.lossWindowTopology Ψ)
+            (@PhiMeans.ChoiceFree.cutDistanceTopology.{0, u} PhiMeans.ChoiceFree.ConstructiveRational X
+              (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+              PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedCancelAddMonoid
+              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered
+              PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper✝ d)
+            f)
+          (∀ (g : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X),
+            (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+                @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X) (M φ) (g φ)) →
+              @Eq.{u + 1} (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X) g f)
+ENDPOINT_TYPE_END PhiMeans.ChoiceFree.PHI1.Minimizers.continuous
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.Minimizers.ordinary"}
+ENDPOINT_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.Minimizers.ordinary
+∀ {X : Type u} [inst : MeasurableSpace.{u} X],
+  (∀ (P : Prop), Or P (Not P)) →
+    ∀ (μ : @PhiMeans.ChoiceFree.CutMeasure.{u} X inst),
+      @Eq.{1} PhiMeans.ChoiceFree.CutReal
+          (@PhiMeans.ChoiceFree.FiniteOrderedMeasure.total.{u, 0} X PhiMeans.ChoiceFree.CutReal inst
+            (@AddCommGroup.toAddCommMonoid.{0} PhiMeans.ChoiceFree.CutReal
+              (@PhiMeans.ChoiceFree.BracketedReal.instAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))
+            (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+              PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+            μ)
+          (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 1)
+            (@One.toOfNat1.{0} PhiMeans.ChoiceFree.CutReal
+              (@AddMonoidWithOne.toOne.{0} PhiMeans.ChoiceFree.CutReal
+                (@AddGroupWithOne.toAddMonoidWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                  (@Ring.toAddGroupWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                    (@CommRing.toRing.{0} PhiMeans.ChoiceFree.CutReal
+                      (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0}
+                        PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instField
+                        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                        PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+                        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))))) →
+        ∀
+          (d :
+            @PhiMeans.ChoiceFree.DistanceData.{0, u} PhiMeans.ChoiceFree.CutReal X
+              (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+              (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+              (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)),
+          @PhiMeans.ChoiceFree.PHI1.BorelCompatible.{u} X inst d →
+            @PhiMeans.ChoiceFree.PHI1.ProperMetric.{u} X d →
+              ∀ (Ψ : Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)),
+                @Set.Nonempty.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ →
+                  ∀ (ψ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                    PhiMeans.ChoiceFree.PHI1.FiniteGrowthLoss ψ →
+                      (∀ (φ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                          @Membership.mem.{0, 0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                              (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                              (@Set.instMembership.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)) Ψ
+                              φ →
+                            PhiMeans.ChoiceFree.PHI1.FiniteGrowthLoss φ) →
+                        (∀ (φ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                            @Membership.mem.{0, 0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                (@Set.instMembership.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)) Ψ
+                                φ →
+                              ∀ (t : PhiMeans.ChoiceFree.CutReal),
+                                @LE.le.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0}
+                                      PhiMeans.ChoiceFree.ConstructiveRational
+                                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)
+                                    (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 0)
+                                      (@Zero.toOfNat0.{0} PhiMeans.ChoiceFree.CutReal
+                                        (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0}
+                                          PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                                    t →
+                                  @LE.le.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0}
+                                      PhiMeans.ChoiceFree.ConstructiveRational
+                                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)
+                                    (φ t) (ψ t)) →
+                          @PhiMeans.ChoiceFree.PHI1.FiniteSomewhere.{u} X inst μ d ψ →
+                            PhiMeans.ChoiceFree.PHI1.HasLossOpenSubcovers.{u} Ψ →
+                              (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+                                  (x : X),
+                                  @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                                      (@PhiMeans.ChoiceFree.PHI1.meanSet.{u} X inst μ d
+                                        (@Subtype.val.{1} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                          (fun x =>
+                                            @Membership.mem.{0, 0}
+                                              (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                              (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                              (@Set.instMembership.{0}
+                                                (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                              Ψ x)
+                                          φ))
+                                      x →
+                                    ∀ (y : X),
+                                      @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                                          (@PhiMeans.ChoiceFree.PHI1.meanSet.{u} X inst μ d
+                                            (@Subtype.val.{1}
+                                              (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                              (fun x =>
+                                                @Membership.mem.{0, 0}
+                                                  (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                  (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                  (@Set.instMembership.{0}
+                                                    (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                  Ψ x)
+                                              φ))
+                                          y →
+                                        @Eq.{u + 1} X x y) →
+                                ∀ (f : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ → X),
+                                  (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+                                      @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                                        (@PhiMeans.ChoiceFree.PHI1.meanSet.{u} X inst μ d
+                                          (@Subtype.val.{1} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                            (fun x =>
+                                              @Membership.mem.{0, 0}
+                                                (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                (@Set.instMembership.{0}
+                                                  (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                Ψ x)
+                                            φ))
+                                        (f φ)) →
+                                    And
+                                      (@Continuous.{0, u}
+                                        (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ) X
+                                        (PhiMeans.ChoiceFree.PHI1.lossWindowTopology Ψ)
+                                        (@PhiMeans.ChoiceFree.cutDistanceTopology.{0, u}
+                                          PhiMeans.ChoiceFree.ConstructiveRational X
+                                          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedCancelAddMonoid
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered
+                                          PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper✝ d)
+                                        f)
+                                      (∀
+                                        (g :
+                                          @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ →
+                                            X),
+                                        (∀
+                                            (φ :
+                                              @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                Ψ),
+                                            @Membership.mem.{u, u} X (Set.{u} X) (@Set.instMembership.{u} X)
+                                              (@PhiMeans.ChoiceFree.PHI1.meanSet.{u} X inst μ d
+                                                (@Subtype.val.{1}
+                                                  (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                  (fun x =>
+                                                    @Membership.mem.{0, 0}
+                                                      (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                      (Set.{0}
+                                                        (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                      (@Set.instMembership.{0}
+                                                        (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                      Ψ x)
+                                                  φ))
+                                              (g φ)) →
+                                          @Eq.{u + 1}
+                                            (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                Ψ →
+                                              X)
+                                            g f)
+ENDPOINT_TYPE_END PhiMeans.ChoiceFree.PHI1.Minimizers.ordinary
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.El"}
+ENDPOINT_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.El
+ZFSet.{u} → Type (max 0 (u + 1))
+ENDPOINT_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.El
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.centered"}
+ENDPOINT_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.centered
+∀ (S : ZFSet.{u}) [inst : MeasurableSpace.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)]
+  (em : ∀ (P : Prop), Or P (Not P))
+  (μ : @PhiMeans.ChoiceFree.CutMeasure.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst),
+  @Eq.{1} PhiMeans.ChoiceFree.CutReal
+      (@PhiMeans.ChoiceFree.FiniteOrderedMeasure.total.{u + 1, 0} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+        PhiMeans.ChoiceFree.CutReal inst
+        (@AddCommGroup.toAddCommMonoid.{0} PhiMeans.ChoiceFree.CutReal
+          (@PhiMeans.ChoiceFree.BracketedReal.instAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))
+        (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+        μ)
+      (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 1)
+        (@One.toOfNat1.{0} PhiMeans.ChoiceFree.CutReal
+          (@AddMonoidWithOne.toOne.{0} PhiMeans.ChoiceFree.CutReal
+            (@AddGroupWithOne.toAddMonoidWithOne.{0} PhiMeans.ChoiceFree.CutReal
+              (@Ring.toAddGroupWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                (@CommRing.toRing.{0} PhiMeans.ChoiceFree.CutReal
+                  (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0}
+                    PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instField
+                    PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                    PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+                    PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))))) →
+    ∀
+      (d :
+        @PhiMeans.ChoiceFree.DistanceData.{0, u + 1} PhiMeans.ChoiceFree.CutReal
+          (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+          (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+          (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+            PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+            PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+          (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+            (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+            PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)),
+      @PhiMeans.ChoiceFree.PHI1.BorelCompatible.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst d →
+        @PhiMeans.ChoiceFree.PHI1.ProperMetric.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) d →
+          ∀ (Ψ : Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+            (hne : @Set.Nonempty.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+            (hΨ :
+              ∀ (φ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                @Membership.mem.{0, 0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                    (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                    (@Set.instMembership.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)) Ψ φ →
+                  PhiMeans.ChoiceFree.PHI1.AdmissibleLoss φ)
+            (hCompact : PhiMeans.ChoiceFree.PHI1.HasLossOpenSubcovers.{u + 1} Ψ)
+            (z : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+            (hMoment :
+              @PhiMeans.ChoiceFree.PHI1.HasCenteredMoment.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst em
+                μ d Ψ hne hΨ hCompact z),
+            (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+                (x : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S),
+                @Membership.mem.{u + 1, u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                    (Set.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                    (@Set.instMembership.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                    (@PHI1ACFree.CompactAnalysis.cutArgminSet.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                      (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                        inst em μ d Ψ hne hΨ hCompact z hMoment φ)
+                      (@Set.univ.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)))
+                    x →
+                  ∀ (y : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S),
+                    @Membership.mem.{u + 1, u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                        (Set.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                        (@Set.instMembership.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                        (@PHI1ACFree.CompactAnalysis.cutArgminSet.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                          (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u + 1}
+                            (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst em μ d Ψ hne hΨ hCompact z hMoment φ)
+                          (@Set.univ.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)))
+                        y →
+                      @Eq.{u + 2} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) x y) →
+              @ExistsUnique.{u + 2}
+                (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ →
+                  PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                fun m =>
+                And
+                  (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+                    @Membership.mem.{u + 1, u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                      (Set.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                      (@Set.instMembership.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                      ((fun φ =>
+                          @PHI1ACFree.CompactAnalysis.cutArgminSet.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                            (@PhiMeans.ChoiceFree.PHI1.centeredObjective.{u + 1}
+                              (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst em μ d Ψ hne hΨ hCompact z hMoment φ)
+                            (@Set.univ.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)))
+                        φ)
+                      (m φ))
+                  (@Continuous.{0, u + 1} (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+                    (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) (PhiMeans.ChoiceFree.PHI1.lossWindowTopology Ψ)
+                    (@PhiMeans.ChoiceFree.cutDistanceTopology.{0, u + 1} PhiMeans.ChoiceFree.ConstructiveRational
+                      (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                      PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedCancelAddMonoid
+                      PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered
+                      PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper d)
+                    m)
+ENDPOINT_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.centered
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.descriptions"}
+ENDPOINT_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.descriptions
+∀ (S : ZFSet.{u}), PhiMeans.ChoiceFree.PHI1.HasDescriptions.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+ENDPOINT_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.descriptions
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.extract"}
+ENDPOINT_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.extract
+(S : ZFSet.{u}) →
+  (P : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S → Prop) →
+    (@ExistsUnique.{u + 2} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) fun x => P x) →
+      PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S
+ENDPOINT_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.extract
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.extract_spec"}
+ENDPOINT_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.extract_spec
+∀ (S : ZFSet.{u}) (P : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S → Prop)
+  (h : @ExistsUnique.{u + 2} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) fun x => P x),
+  P (PhiMeans.ChoiceFree.PHI1.SetTarget.extract.{u} S P h)
+ENDPOINT_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.extract_spec
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.in_set"}
+ENDPOINT_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.in_set
+∀ {S : ZFSet.{u}} {P : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S → Prop},
+  (@ExistsUnique.{u + 2} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) fun x => P x) →
+    @Membership.mem.{u + 1, u + 1} ZFSet.{u} ZFSet.{u}
+      (@SetLike.instMembership.{u + 1, u + 1} ZFSet.{u} ZFSet.{u} ZFSet.instSetLike.{u}) S
+      (PhiMeans.ChoiceFree.PHI1.SetTarget.value.{u} S P)
+ENDPOINT_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.in_set
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.ordinary"}
+ENDPOINT_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.ordinary
+∀ (S : ZFSet.{u}) [inst : MeasurableSpace.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)],
+  (∀ (P : Prop), Or P (Not P)) →
+    ∀ (μ : @PhiMeans.ChoiceFree.CutMeasure.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst),
+      @Eq.{1} PhiMeans.ChoiceFree.CutReal
+          (@PhiMeans.ChoiceFree.FiniteOrderedMeasure.total.{u + 1, 0} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+            PhiMeans.ChoiceFree.CutReal inst
+            (@AddCommGroup.toAddCommMonoid.{0} PhiMeans.ChoiceFree.CutReal
+              (@PhiMeans.ChoiceFree.BracketedReal.instAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))
+            (@PhiMeans.ChoiceFree.BracketedReal.instPartialOrder.{0} PhiMeans.ChoiceFree.ConstructiveRational
+              (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+              PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+              PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+              PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+            μ)
+          (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 1)
+            (@One.toOfNat1.{0} PhiMeans.ChoiceFree.CutReal
+              (@AddMonoidWithOne.toOne.{0} PhiMeans.ChoiceFree.CutReal
+                (@AddGroupWithOne.toAddMonoidWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                  (@Ring.toAddGroupWithOne.{0} PhiMeans.ChoiceFree.CutReal
+                    (@CommRing.toRing.{0} PhiMeans.ChoiceFree.CutReal
+                      (@PhiMeans.ChoiceFree.BracketedReal.instCommRing_pHI1ACFree.{0}
+                        PhiMeans.ChoiceFree.ConstructiveRational PhiMeans.ChoiceFree.ConstructiveRational.instField
+                        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                        PhiMeans.ChoiceFree.ConstructiveRational.instIsStrictOrderedRing
+                        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered))))))) →
+        ∀
+          (d :
+            @PhiMeans.ChoiceFree.DistanceData.{0, u + 1} PhiMeans.ChoiceFree.CutReal
+              (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+              (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+              (@PhiMeans.ChoiceFree.BracketedReal.instAdd.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)
+              (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                  (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                    (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                      PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)),
+          @PhiMeans.ChoiceFree.PHI1.BorelCompatible.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst d →
+            @PhiMeans.ChoiceFree.PHI1.ProperMetric.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) d →
+              ∀ (Ψ : Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)),
+                @Set.Nonempty.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ →
+                  ∀ (ψ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                    PhiMeans.ChoiceFree.PHI1.FiniteGrowthLoss ψ →
+                      (∀ (φ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                          @Membership.mem.{0, 0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                              (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                              (@Set.instMembership.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)) Ψ
+                              φ →
+                            PhiMeans.ChoiceFree.PHI1.FiniteGrowthLoss φ) →
+                        (∀ (φ : PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal),
+                            @Membership.mem.{0, 0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                (@Set.instMembership.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)) Ψ
+                                φ →
+                              ∀ (t : PhiMeans.ChoiceFree.CutReal),
+                                @LE.le.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0}
+                                      PhiMeans.ChoiceFree.ConstructiveRational
+                                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)
+                                    (@OfNat.ofNat.{0} PhiMeans.ChoiceFree.CutReal (nat_lit 0)
+                                      (@Zero.toOfNat0.{0} PhiMeans.ChoiceFree.CutReal
+                                        (@PhiMeans.ChoiceFree.BracketedReal.instZero.{0}
+                                          PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                              (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                                PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedAddMonoid
+                                          PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered)))
+                                    t →
+                                  @LE.le.{0} PhiMeans.ChoiceFree.CutReal
+                                    (@PhiMeans.ChoiceFree.BracketedReal.instLE.{0}
+                                      PhiMeans.ChoiceFree.ConstructiveRational
+                                      (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                        (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                      PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder)
+                                    (φ t) (ψ t)) →
+                          @PhiMeans.ChoiceFree.PHI1.FiniteSomewhere.{u + 1}
+                              (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst μ d ψ →
+                            PhiMeans.ChoiceFree.PHI1.HasLossOpenSubcovers.{u + 1} Ψ →
+                              (∀ (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+                                  (x : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S),
+                                  @Membership.mem.{u + 1, u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                                      (Set.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                                      (@Set.instMembership.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                                      (@PhiMeans.ChoiceFree.PHI1.meanSet.{u + 1}
+                                        (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst μ d
+                                        (@Subtype.val.{1} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                          (fun x =>
+                                            @Membership.mem.{0, 0}
+                                              (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                              (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                              (@Set.instMembership.{0}
+                                                (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                              Ψ x)
+                                          φ))
+                                      x →
+                                    ∀ (y : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S),
+                                      @Membership.mem.{u + 1, u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                                          (Set.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                                          (@Set.instMembership.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                                          (@PhiMeans.ChoiceFree.PHI1.meanSet.{u + 1}
+                                            (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst μ d
+                                            (@Subtype.val.{1}
+                                              (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                              (fun x =>
+                                                @Membership.mem.{0, 0}
+                                                  (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                  (Set.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                  (@Set.instMembership.{0}
+                                                    (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                  Ψ x)
+                                              φ))
+                                          y →
+                                        @Eq.{u + 2} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) x y) →
+                                @ExistsUnique.{u + 2}
+                                  (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ →
+                                    PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                                  fun m =>
+                                  And
+                                    (∀
+                                      (φ : @Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ),
+                                      @Membership.mem.{u + 1, u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                                        (Set.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                                        (@Set.instMembership.{u + 1} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S))
+                                        ((fun φ =>
+                                            @PhiMeans.ChoiceFree.PHI1.meanSet.{u + 1}
+                                              (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) inst μ d
+                                              (@Subtype.val.{1}
+                                                (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                (fun x =>
+                                                  @Membership.mem.{0, 0}
+                                                    (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal)
+                                                    (Set.{0}
+                                                      (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                    (@Set.instMembership.{0}
+                                                      (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal))
+                                                    Ψ x)
+                                                φ))
+                                          φ)
+                                        (m φ))
+                                    (@Continuous.{0, u + 1}
+                                      (@Set.Elem.{0} (PhiMeans.ChoiceFree.CutReal → PhiMeans.ChoiceFree.CutReal) Ψ)
+                                      (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                                      (PhiMeans.ChoiceFree.PHI1.lossWindowTopology Ψ)
+                                      (@PhiMeans.ChoiceFree.cutDistanceTopology.{0, u + 1}
+                                        PhiMeans.ChoiceFree.ConstructiveRational
+                                        (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S)
+                                        (@Ring.toAddCommGroup.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                          (@DivisionRing.toRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                            (@Field.toDivisionRing.{0} PhiMeans.ChoiceFree.ConstructiveRational
+                                              PhiMeans.ChoiceFree.ConstructiveRational.instField)))
+                                        PhiMeans.ChoiceFree.ConstructiveRational.instLinearOrder
+                                        PhiMeans.ChoiceFree.ConstructiveRational.instIsOrderedCancelAddMonoid
+                                        PhiMeans.ChoiceFree.ConstructiveRational.instDenselyOrdered
+                                        PhiMeans.ChoiceFree.PHI1.instNoMaxOrderConstructiveRational_pHI1Paper d)
+                                      m)
+ENDPOINT_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.ordinary
+ENDPOINT_JSON {"axioms":["Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.presented"}
+ENDPOINT_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.presented
+∀ {X : Type u} {Y : Type u_1} (e : Equiv.{u + 1, u_1 + 1} X Y),
+  PhiMeans.ChoiceFree.PHI1.HasDescriptions.{u_1} Y → PhiMeans.ChoiceFree.PHI1.HasDescriptions.{u} X
+ENDPOINT_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.presented
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.value"}
+ENDPOINT_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.value
+(S : ZFSet.{u}) → (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S → Prop) → ZFSet.{u}
+ENDPOINT_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.value
+ENDPOINT_JSON {"axioms":["propext","Quot.sound"],"declaration":"PhiMeans.ChoiceFree.PHI1.SetTarget.value_eq"}
+ENDPOINT_TYPE_BEGIN PhiMeans.ChoiceFree.PHI1.SetTarget.value_eq
+∀ {S : ZFSet.{u}} {P : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S → Prop},
+  (@ExistsUnique.{u + 2} (PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S) fun x => P x) →
+    ∀ {x : PhiMeans.ChoiceFree.PHI1.SetTarget.El.{u} S},
+      P x →
+        @Eq.{u + 2} ZFSet.{u} (PhiMeans.ChoiceFree.PHI1.SetTarget.value.{u} S P)
+          (@Subtype.val.{u + 2} ZFSet.{u}
+            (fun x =>
+              @Membership.mem.{u + 1, u + 1} ZFSet.{u} ZFSet.{u}
+                (@SetLike.instMembership.{u + 1, u + 1} ZFSet.{u} ZFSet.{u} ZFSet.instSetLike.{u}) S x)
+            x)
+ENDPOINT_TYPE_END PhiMeans.ChoiceFree.PHI1.SetTarget.value_eq
+PHI1_CONTINUATION_AUDIT_PASSED PHI1Paper.Audits.DeltaSet9
+PHI1_AUDIT_ENGINE_STARTED PHI1Paper.Audits.DeltaSet9

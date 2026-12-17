@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.LinkObstruction",
+ "source": "aa06fc0bd58dad7131c9392b6dafa517bf30659904ef24ac5d0648955aedda7a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1fdda857cf32a54225db05b980568efd4c771f34eac2abd709ed6535057f6dcf",
+ "seconds": 1.66,
+ "imports": [
+  "PHI1Paper.LinkCancel",
+  "PHI1Paper.LinkNodes"
+ ]
+}

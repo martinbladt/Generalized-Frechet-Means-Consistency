@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutSqrt",
+ "source": "0b36ef15ca4e7abd3b11518be8f225f752fcc0b3c515f66ed7e1ecc1143d4d14",
+ "code": 0,
+ "log": "2a8b437f0ea2a59661f5e33ac4d08c364a6b4ecde704356a014ab549e64e29d8",
+ "olean": "7abe0c7563c40bcda6842cf3987f6ab254f9326dacc1673057a6628c26b371dc",
+ "seconds": 4.02,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutAdditiveLinear",
+  "PHI1ACFree.Native.ChoiceFreeCutNorm"
+ ]
+}

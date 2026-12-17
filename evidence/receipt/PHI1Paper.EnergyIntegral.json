@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EnergyIntegral",
+ "source": "fd3086e16d3b78d2acd199c7210da47cccea38f46d2b4ee55cc21512e8542aa6",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8cab33d570230c33db735005966eb8f8d7e873cec8dd05eab8eedd3bb68b4877",
+ "seconds": 221.5,
+ "imports": [
+  "PHI1Paper.EnergyTopology"
+ ]
+}

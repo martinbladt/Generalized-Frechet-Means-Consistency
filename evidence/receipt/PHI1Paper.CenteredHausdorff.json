@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.CenteredHausdorff",
+ "source": "327221d7c9adc8b04cd0107c1e2ca89e88cb1622f91b506cb127be0947bb0142",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2e56b7ab9ee5b9ec7e81f6511d3133672825b37458360b394532d1eb387555a8",
+ "seconds": 2.2,
+ "imports": [
+  "PHI1Paper.CenteredConsistency",
+  "PHI1Paper.CompactEmpirical",
+  "PHI1Paper.HausdorffDistance"
+ ]
+}

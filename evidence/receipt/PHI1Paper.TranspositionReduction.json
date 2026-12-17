@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TranspositionReduction",
+ "source": "acf517b9634d03d0e8433b33f1e97f2103ea3af5d86b34d4f3664188a77216f0",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e8effd934ec5edc02475b902a530e1a9a84c001891dfe78d553607ab93cc0748",
+ "seconds": 1.98,
+ "imports": [
+  "PHI1Paper.LocalReduction",
+  "PHI1Paper.SmallLeafExact"
+ ]
+}

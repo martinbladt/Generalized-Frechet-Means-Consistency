@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ProperSupportCore",
+ "source": "c1cde7fcbe5f8513146af27629453f5d48928ea0225199e0033b86d900b72e2c",
+ "code": 0,
+ "log": "3a048fafbaa359c688a4540af63094f9d449be6436bf75f0765918fcc606159d",
+ "olean": "df3c9ba8df286f8b2be0c37eb4687a9d201131bfceacb74c3de8d63906b66a91",
+ "seconds": 2.53,
+ "imports": [
+  "PHI1Paper.BorelDistanceTools",
+  "PHI1Paper.CompactNullSupport"
+ ]
+}

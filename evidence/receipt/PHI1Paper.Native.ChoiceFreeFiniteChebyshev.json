@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeFiniteChebyshev",
+ "source": "7c772cbf969802407bd7fffa69ca8166e84f96b529c8f07f7558b321b29a2a14",
+ "code": 0,
+ "log": "37e86439d905a2dae7a11a7d9b9551712fcdc5a7a185fb6de837cf9cefc8d896",
+ "olean": "c7335694900b4a1b66632197651b5257003b126838e5d33f3a5af40867c0bfa8",
+ "seconds": 3.07,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeRational"
+ ]
+}

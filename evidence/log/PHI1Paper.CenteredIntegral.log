@@ -1,0 +1,11 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/CenteredIntegral.lean:143:0: warning: automatically included section variable(s) unused in theorem `PhiMeans.ChoiceFree.PHI1.shiftedSigned_nonnegative`:
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/CenteredIntegral.lean:186:50: warning: Variable name `t` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

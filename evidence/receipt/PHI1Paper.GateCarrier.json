@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.GateCarrier",
+ "source": "65809e0b88cea79ea3ca17975fd0bb8b219949bc14eba5e1435216c6a41b0cf1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d88ae6a9985baaa2c8e4f37826e6601f79b00a573b6d4b6bb1a0fcf7da3e9fef",
+ "seconds": 93.97,
+ "imports": [
+  "PHI1Paper.AtlasArticle",
+  "PHI1Paper.SetPopulation"
+ ]
+}

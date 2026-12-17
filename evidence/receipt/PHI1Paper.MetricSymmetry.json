@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.MetricSymmetry",
+ "source": "a38ae79d252a691a979edb69c1b12bcd9cc9fa875eb5bc690a0efd45863fd931",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "733d92cab9d76dd2ee8a0be7e4eca26e3739b4336a03cc6322c4f2f082993e2e",
+ "seconds": 4.92,
+ "imports": [
+  "PHI1Paper.BorelDistanceTools",
+  "PHI1Paper.WindowDensity"
+ ]
+}

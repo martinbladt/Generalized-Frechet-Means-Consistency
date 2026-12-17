@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreePHI1TreeSymmetry",
+ "source": "cfd8e85c8b2915f7404348261cf521ac022b7e9e3f516651884a7556fcae7e25",
+ "code": 0,
+ "log": "b5a68af2e5d617289c935dd4a6b68ef29b8ae9bec98136697cbae1afcf17c4ac",
+ "olean": "8d7ec73fb13250be4a2fc576cd11d6a3bce23f66b295e86613cf9cbc55f0f0ec",
+ "seconds": 2.12,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeConeNormalization",
+  "PHI1Paper.Native.ChoiceFreePHI1TreeCellClassification",
+  "PHI1Paper.Native.ChoiceFreePHI1TreeHeightConverse"
+ ]
+}

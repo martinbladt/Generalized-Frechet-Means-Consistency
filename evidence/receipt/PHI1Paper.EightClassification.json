@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.EightClassification",
+ "source": "f12c0ecf88a49b2c3ff87b18525c29c3ee9eacdafb0a0c0b57c04e0abe0cbd7a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "26df09b0f57e9e255dc26e43c71d5820aa58de016d45c6df69efb8aacaafb688",
+ "seconds": 5.29,
+ "imports": [
+  "PHI1Paper.EightCollisions",
+  "PHI1Paper.EightNormalization"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.HausdorffPacking",
+ "source": "37d0d536d83b390bcdfd76ccca9cc27e9b2160a7e06896ca4e9240f31cb8ff4f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7735d5bab1b459602bc74bcf5b1bccce0818a784f1e8492445d57a0f879ddbfe",
+ "seconds": 2.3,
+ "imports": [
+  "PHI1ACFree.CutAtomCompletion",
+  "PHI1Paper.HausdorffVolume",
+  "PHI1Paper.SharpGramFactor"
+ ]
+}

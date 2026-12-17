@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Equivariance.PermutationRepresentation",
+ "source": "e1e60171882f5a6d13bd23455a00ae2592bbc5cf727aaba6a80eb82ca397151f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "29f93ab71c1b3a753acde13c145cba13eeebae9235e260a39918cdaece60344c",
+ "seconds": 2.3,
+ "imports": [
+  "PHI1Equivariance.PermutationAction"
+ ]
+}

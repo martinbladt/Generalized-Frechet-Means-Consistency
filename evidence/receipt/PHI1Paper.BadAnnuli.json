@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.BadAnnuli",
+ "source": "1cc7f1d3a6ca200c6a07d8c304d54e466635194a93114b3c112dc4467b43b68a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e4910434614a4066df34f7c7251f8955d8136049520c2121695af7ee7ad49990",
+ "seconds": 3.93,
+ "imports": [
+  "PHI1Paper.RampLoss"
+ ]
+}

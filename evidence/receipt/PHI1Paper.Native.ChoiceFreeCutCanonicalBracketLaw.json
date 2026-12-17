@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutCanonicalBracketLaw",
+ "source": "af173a9b0ba4ad3c27aff0b9a6f169140080451432cfef5e4b0eb6f8521dc894",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "5ddfdf4ab38a11b1f50b0ca13453f320297f00f0f413c710478bad2b17d2e4c1",
+ "seconds": 1.97,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeSummableBounds",
+  "PHI1Paper.Native.ChoiceFreeCutMeasureLimitsOfEM",
+  "PHI1Paper.Native.ChoiceFreeUniformStrongLaw"
+ ]
+}

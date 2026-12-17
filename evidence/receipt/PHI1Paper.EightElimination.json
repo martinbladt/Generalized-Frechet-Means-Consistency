@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.EightElimination",
+ "source": "7ac46e04118efd84e1de2c84df91ea2f2d14bbdc44b0287c4085838ad346b511",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "c7ae554dea1c8c5260f1a583f04188284129c9252027aa868f538997b305ce0d",
+ "seconds": 4.59,
+ "imports": [
+  "PHI1Paper.CyclicLift",
+  "PHI1Paper.FiveStabilizer"
+ ]
+}

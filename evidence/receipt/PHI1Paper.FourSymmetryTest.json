@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FourSymmetryTest",
+ "source": "ed3122f2176589025f4835b4d2147fa716eceb24a7166b4acf38587e1bbfdd4f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "57aee236e4a57181de2a5ddf2ef47e06d376975ee48d04280c2e40338e6467cd",
+ "seconds": 1.47,
+ "imports": [
+  "PHI1Paper.FourFromData"
+ ]
+}

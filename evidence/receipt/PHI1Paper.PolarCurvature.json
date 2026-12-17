@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PolarCurvature",
+ "source": "23029ceaefdaa8f5e9c88ed8ea46fd221cf5f97929189c12a1584a4d3c45e1d4",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a6c71df211b8553f25cbfe4805dc1981055a8e3fa78cbe60f6c00f62fd0ed24f",
+ "seconds": 317.88,
+ "imports": [
+  "PHI1Paper.PolarShape"
+ ]
+}

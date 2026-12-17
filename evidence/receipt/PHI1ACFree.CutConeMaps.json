@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.CutConeMaps",
+ "source": "b4901fc77725e4f573679ec3baef70fe9e39a293feee6809604be045e3a7f338",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d78a3cec3bb6d102c6d355eb604f53c8b36d0232d5228d43db53bf8925ac6a60",
+ "seconds": 2.08,
+ "imports": [
+  "PHI1ACFree.CutEuclideanGram"
+ ]
+}

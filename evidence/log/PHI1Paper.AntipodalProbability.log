@@ -1,0 +1,10 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/AntipodalProbability.lean:109:45: warning: Variable name `x` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/AntipodalProbability.lean:112:13: warning: Variable name `x` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

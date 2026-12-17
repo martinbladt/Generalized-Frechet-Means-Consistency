@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.SymmetricVolume",
+ "source": "56379b0068292f3fb95a321bce4512ffd7c9181d2308a2dad13ab0bb5e735eaa",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "43e1627472a6041a3568d4da3f7b6b5b71282b2570ec1e6a79262800c015e3f8",
+ "seconds": 1.91,
+ "imports": [
+  "PHI1Paper.BallVolume",
+  "PHI1Paper.LossElementary"
+ ]
+}

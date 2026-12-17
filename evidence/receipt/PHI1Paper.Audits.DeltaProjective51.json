@@ -1,0 +1,15 @@
+{
+ "module": "PHI1Paper.Audits.DeltaProjective51",
+ "source": "4d87ae62f3515c6067145d848db0a09f5c7da905852db4c979cb370583a86914",
+ "code": 0,
+ "log": "c830c21fcd420e371581ade06bdc6c6fa56984d1bccac431a2416a8e80037db6",
+ "olean": "02ab83b7ec34a04bbf663b918f7ceff234449e5dd171206c9926294e05896aaf",
+ "seconds": 18.27,
+ "imports": [
+  "CutLocus47.ProjectiveNormalMaps",
+  "CutLocus47.ProjectivePowerSeries",
+  "CutLocus47.ProjectiveSmoothDistance",
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.ProjectiveDifferential"
+ ]
+}

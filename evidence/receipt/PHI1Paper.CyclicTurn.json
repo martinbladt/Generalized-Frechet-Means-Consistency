@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CyclicTurn",
+ "source": "ac5f43debea381c4a06feaccdb23f5ad897a5096c32b0952c25540274674ce2e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "22ebc8fe4b4c91a86eed99448f785b8b2c93bb979d58a7e7f22f5b3ab3b4d8b6",
+ "seconds": 5.84,
+ "imports": [
+  "PHI1Paper.CyclicApex"
+ ]
+}

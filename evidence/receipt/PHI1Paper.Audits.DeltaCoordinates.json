@@ -1,0 +1,17 @@
+{
+ "module": "PHI1Paper.Audits.DeltaCoordinates",
+ "source": "f0a9fc6f951496b7075f3f158fb2beb2bf343660181c23f7daff9e459125a354",
+ "code": 0,
+ "log": "3012ff9a6ca58b927e619eb83d5c9026d02c87b4a6aa367381966a5fc2e6a1f0",
+ "olean": "b02175288ff4d5e1312aa93cf778e90ef8434123a975b8eeea2af95aeee41bd6",
+ "seconds": 2.14,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.ChartDensity",
+  "PHI1Paper.MetricDifferential",
+  "PHI1Paper.NormalProperness",
+  "PHI1Paper.SegmentBisector",
+  "PHI1Paper.ShortSplitting",
+  "PhiMeans.Geometry.ChoiceFreeCutRadialBisector28"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.SignedGeodesics",
+ "source": "5f22007f34efa93023ba9a62863e40296d04e21cb02c027f5750916821f3f9b9",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4329d7e846ce33945fd01dfbe41853940f522b2068e3b9834c567a63635bd1e0",
+ "seconds": 4.04,
+ "imports": [
+  "PHI1Paper.GermExchange"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RationalIntervalGrid",
+ "source": "127bc78a3fd4c309aff6a1fabefed1239f715397a8061c3cb6141d90c1232e39",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9bc3b32fb498f70c4b95bca53a50f5a80b95ed203659fb113013c92f049d095f",
+ "seconds": 2.38,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeRadialLossNets"
+ ]
+}

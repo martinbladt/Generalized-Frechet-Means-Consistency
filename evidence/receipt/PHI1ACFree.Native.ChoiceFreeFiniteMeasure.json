@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeFiniteMeasure",
+ "source": "031869d3253c1289bd4a0102d4971a7e8e861f48bc1c7b14a94d95a00a12dfed",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "28493900b1436939d03fc11b8ce14b9b33e134cce48cb3709c61c0080bba27e7",
+ "seconds": 2.42,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeRational"
+ ]
+}

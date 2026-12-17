@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.TangentScale",
+ "source": "e88d9746f2e57adf475f4390ad9a2abc52e09dd4d3dbf909daea4bb70f5e0e00",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4ae799764e93335bc9cb996e5116ff2cba5c1774af1b426b6083a6b6016231c2",
+ "seconds": 1.89,
+ "imports": [
+  "PHI1ACFree.Native.Geometry.ChoiceFreeCutEuclideanMetric",
+  "PHI1Paper.HausdorffPacking",
+  "PHI1Paper.LossSequenceCompact"
+ ]
+}

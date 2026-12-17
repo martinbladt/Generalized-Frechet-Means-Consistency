@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Audits.DeltaLeeTopology",
+ "source": "1995b56be2c21be40eb1f823971489d82ce156d2d1e8bc161af4b566faa36c52",
+ "code": 0,
+ "log": "b435fe1e6420d5df565792c97478e5538a6ccec9ba44ef44e08cc1f1094bba5e",
+ "olean": "ed451f75e7a24c63c16b9340ed42533c43a906c239554c7ae0520a49fd9e0312",
+ "seconds": 4.01,
+ "imports": [
+  "Lee.Topology",
+  "PHI1ACFree.Audits.Engine"
+ ]
+}

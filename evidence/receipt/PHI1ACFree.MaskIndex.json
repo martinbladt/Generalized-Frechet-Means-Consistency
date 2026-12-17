@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.MaskIndex",
+ "source": "0cd3071653891903e5500a588b5c6d09e386b36fdd2ecd7289aac738904ca562",
+ "code": 0,
+ "log": "f9038cf398da8d35d1209cb28609b566d3e348d518afc477dfc24e31002a57b6",
+ "olean": "fb94b4ac5fa8a1a7a1d4bc5420266809f4c70589da81098a28506ac268b33c0a",
+ "seconds": 0.99,
+ "imports": [
+  "PHI1ACFree.MaskStructure"
+ ]
+}

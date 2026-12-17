@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.RightSecantExtremum",
+ "source": "10ca14dd6c8bdd9a1de148977ace7b08ed97ac77a216d094e60e6ba9a9cda36e",
+ "code": 0,
+ "log": "ce1248c3a2684f5a88accacae0d8262e63ef5426a36cf208666595d6ab2e5dc2",
+ "olean": "1cfc6f02f63805c478b677dae8dd8aa9424f95d940f9f78710f67e5f69e69613",
+ "seconds": 2.69,
+ "imports": [
+  "PHI1Paper.CutSupremum",
+  "PHI1Paper.Native.ChoiceFreeCutConvexBalance"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "Lee.ExteriorAlgebra",
+ "source": "cd397d0f07749fb799cc02f558f554316356faa2e31a836d2129dce155bf873c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1282eda40ee6bf76ae054f470099b860703359ab830ac62eaa58201f80d16064",
+ "seconds": 31.35,
+ "imports": [
+  "Lee.Topology"
+ ]
+}

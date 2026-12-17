@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.BridgeReal",
+ "source": "511496accb8ffc56124ad41891b8eb1eeb33ddbe4bd3c9dab22835414f52e3a3",
+ "code": 0,
+ "log": "d65890d1527ef56f27564764dd7a6b2be985c9884c6acb7d01c5f0eedd1f94df",
+ "olean": "17a013d6905f8618bc435852f3c6da9078e37d643ad4e81a886f7b9dc6546892",
+ "seconds": 4.03,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutRing",
+  "PHI1ACFree.Native.ChoiceFreeSimpleIntegralBounds",
+  "PHI1Paper.BridgeRat"
+ ]
+}

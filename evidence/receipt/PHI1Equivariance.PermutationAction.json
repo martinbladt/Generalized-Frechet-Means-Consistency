@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Equivariance.PermutationAction",
+ "source": "00b9107f9f1d7d52cbbc3c7f06e8d53fd3eac20ee70d3faaf9c23da1e4bc884b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "31a1b29e1ce84cf2e2c0588ed240b5f7da5b5190da85e698a64f14ec772645d5",
+ "seconds": 1.27,
+ "imports": [
+  "PHI1Equivariance.GramQuotient"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "module": "PHI1Paper.Audits.DeltaPaths13",
+ "source": "bda6d7bda2f8b581ad94413de04433ef21dda377a1bffa440b7cec7d02e2d4f1",
+ "code": 0,
+ "log": "b52c7f6b28b050b0da6e1ac1201b91c05f38dc1952aaa55f6f9af55f52b425e0",
+ "olean": "6183cb8e4a3ee6660e9a8007d6778b85d233d429f1bda1e6db80815c421aecaa",
+ "seconds": 36.62,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.OpenCalculus",
+  "PHI1Paper.OpenLength",
+  "PHI1Paper.OpenSpeed",
+  "PHI1Paper.RawPath"
+ ]
+}

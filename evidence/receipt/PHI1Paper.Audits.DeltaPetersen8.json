@@ -1,0 +1,23 @@
+{
+ "module": "PHI1Paper.Audits.DeltaPetersen8",
+ "source": "717f59cc202971728abf25eaf9e33c83074f8aad7b2dfc20add3fe530f0b9915",
+ "code": 0,
+ "log": "7aa0a28ae24f9c10ed35c1002f3d1e176645c07a2d9dd8ff128a0c31d498bd90",
+ "olean": "7c6f47b2da34a0971bfb1d870919e187cb0d54756eec54169c793ada8b5579c1",
+ "seconds": 3.79,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.BalancedVertex",
+  "PHI1Paper.FourAffine",
+  "PHI1Paper.FourCells",
+  "PHI1Paper.FourFlatten",
+  "PHI1Paper.FourGauge",
+  "PHI1Paper.LandmarkGroup",
+  "PHI1Paper.LandmarkTable",
+  "PHI1Paper.PermutationCount",
+  "PHI1Paper.PetersenCone",
+  "PHI1Paper.PetersenGroup",
+  "PHI1Paper.PetersenLabels",
+  "PHI1Paper.Subdivision"
+ ]
+}

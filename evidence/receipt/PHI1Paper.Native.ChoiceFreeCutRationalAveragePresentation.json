@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutRationalAveragePresentation",
+ "source": "87092243f9375ee3b5eadcddc09a47a89f62941a0c5cb82e1f6ac9be6a161d2b",
+ "code": 0,
+ "log": "3f17785b5d152d1bb2a8601f49116bdb50e140842fef36eabe8de68cc0e6c3b6",
+ "olean": "18d81f9787f9cc2ce839b57ac82668ab788a1aae2c8520742c3c5624d095c857",
+ "seconds": 3.92,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutRationalObservation",
+  "PHI1Paper.Native.ChoiceFreeRationalEnumeration",
+  "PHI1Paper.Native.ChoiceFreeSquareAverages"
+ ]
+}

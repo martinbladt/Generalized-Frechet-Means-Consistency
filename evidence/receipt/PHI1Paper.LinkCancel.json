@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LinkCancel",
+ "source": "ebb9368a27797689e2e8b0c6157973149b7d6aa7fe31731543bb3fbe24b65f28",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6fbd8b945a885a025d8f18e6adefcf40e14a360b5537ce8820d08a84adb2e138",
+ "seconds": 5.21,
+ "imports": [
+  "PHI1Paper.LinkCrossing"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCompactChebyshev",
+ "source": "f90232ff751d79a1c6de1490f5df8497345b7a0574c6742cb86cc7eecb1028c9",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "263666ac3fd8ff733a4e97ed3e2194e5f9b7058d2b862c22a6540d40648d6c90",
+ "seconds": 4.19,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeRational",
+  "PHI1Paper.Native.ChoiceFreeApproximateMinimizer"
+ ]
+}

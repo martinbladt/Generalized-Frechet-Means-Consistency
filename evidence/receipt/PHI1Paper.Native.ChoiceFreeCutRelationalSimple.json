@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutRelationalSimple",
+ "source": "44ec8255c7cc225c792d2079a318b2074fdca390b549716e4f29cb2165aea58a",
+ "code": 0,
+ "log": "ffa37b36d506ad97c3bdae4a09bb9737ebd95bbda7490c6aa3cacddf7faf08e7",
+ "olean": "5461d1257b8e5a3a81a2a408214bc377058b3166d5738e94da055617cc8a20b8",
+ "seconds": 1.76,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeIndependentIntegrableProducts"
+ ]
+}

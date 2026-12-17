@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ConvexBijection",
+ "source": "c655e271035ab28ec19fbac38c48e1f8217799f398f3aedac6bf6f134a896e93",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a14ffb3b2d0a249fe513fc022d6e38561f81869ef575adfe7877fc2df27e7ea6",
+ "seconds": 2.22,
+ "imports": [
+  "PHI1Paper.BorelDistanceTools",
+  "PHI1Paper.Population"
+ ]
+}

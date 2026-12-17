@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Audits.DeltaCutGeometry",
+ "source": "89e889a8a7ff780f8b9e765ed4f74275b92dca500cc907002df464a7c4f6cb0a",
+ "code": 0,
+ "log": "7d36bb2c35d2bfa2d7916f50faaa92faf04cf12a55475ece6679505ce73db3a7",
+ "olean": "bcce6f85c1ed444da37720f0d5d30ad36db214934ef3999b4003f5981fd93574",
+ "seconds": 8.85,
+ "imports": [
+  "CutLocus.ProjectiveNoChoice",
+  "PHI1ACFree.Audits.Engine"
+ ]
+}

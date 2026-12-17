@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.TreeCoefficientContinuity",
+ "source": "5fe890937b62d11e33cda30b554e08ea51591a17e41d6eae9b974199d33150fc",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "cca8ab7f59f22003ef2edf2fd7cca34e935cdbe207b8580ae18804101eba7c83",
+ "seconds": 2.43,
+ "imports": [
+  "PHI1Paper.SourceEntryContinuity",
+  "PHI1Paper.TreeAmbientNormalization",
+  "PHI1Paper.TreeSourceCompactness"
+ ]
+}

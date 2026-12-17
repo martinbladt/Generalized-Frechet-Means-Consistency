@@ -1,0 +1,12 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutDominatedRelationalApproximation.lean:59:9: warning: Private declaration `domQuantization` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutDominatedRelationalApproximation.lean:59:48: warning: Private declaration `domQuantization` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutDominatedRelationalApproximation.lean:97:66: warning: Private declaration `domQuantization` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutDominatedRelationalApproximation.lean:112:36: warning: Private declaration `domQuantization` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.

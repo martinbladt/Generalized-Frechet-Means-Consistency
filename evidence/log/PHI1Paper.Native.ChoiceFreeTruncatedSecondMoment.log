@@ -1,0 +1,39 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeTruncatedSecondMoment.lean:32:43: warning: Private declaration `cutMeet` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeTruncatedSecondMoment.lean:36:69: warning: Private declaration `cutMeet` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeTruncatedSecondMoment.lean:43:54: warning: Private declaration `cutMeet` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeTruncatedSecondMoment.lean:52:26: warning: Private declaration `cutMeet` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeTruncatedSecondMoment.lean:52:40: warning: Private declaration `cutMeet` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeTruncatedSecondMoment.lean:279:25: warning: Private declaration `cutMeet` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeTruncatedSecondMoment.lean:282:42: warning: Private declaration `cutMeet` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeTruncatedSecondMoment.lean:282:65: warning: Private declaration `cutMeet` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeTruncatedSecondMoment.lean:290:11: warning: Private declaration `cutMeet` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeTruncatedSecondMoment.lean:505:8: warning: Private declaration `residualAccuracy` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeTruncatedSecondMoment.lean:512:14: warning: Private declaration `tailSquareCap` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeTruncatedSecondMoment.lean:512:32: warning: Private declaration `tailSquareCap` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeTruncatedSecondMoment.lean:520:11: warning: Private declaration `residualAccuracy` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.

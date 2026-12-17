@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreePHI1TreeLeafAction",
+ "source": "83d7875fd1d7f84567006558e291270885989d15a8127be868bbe80184175208",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a6944bc3955ef968b687feae0710a7df47c7d586bede5ec4364eb8de53f5bcfd",
+ "seconds": 2.27,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeAffineRigidity"
+ ]
+}

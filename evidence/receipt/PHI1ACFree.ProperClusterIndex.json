@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.ProperClusterIndex",
+ "source": "87292567044e4df1a8e6460c1c3387cd2e5c8869e47a82903331cd180c7a2db7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4cbb7e94ad6044645fffd58e38f044a10027c70419b24d0c21af1dc3962d091f",
+ "seconds": 2.25,
+ "imports": [
+  "PHI1ACFree.MaskIndex"
+ ]
+}

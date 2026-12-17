@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.FourFrontier",
+ "source": "bfc8f47debf263ef399286a86c9b88640141c0b8101e3da83357d502ee98749a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "83fec130a4d98d5a9ff9f2320ce03685d095d1a45aa6e9079bc1d1b0d68ae8ba",
+ "seconds": 2.01,
+ "imports": [
+  "PHI1Paper.FourAlternatives",
+  "PHI1Paper.SwapObstruction"
+ ]
+}

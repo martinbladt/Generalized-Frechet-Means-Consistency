@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.CartesianSphere",
+ "source": "db941134e889a8a19345f8c263308574b722e075eca160cc2ed0708703619c81",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "85e184b91f670762f28d4021e38b5f42e947d41304316f25cf4090b12fd068e4",
+ "seconds": 2.65,
+ "imports": [
+  "PHI1ACFree.Native.Geometry.ChoiceFreeCutEuclideanMetric",
+  "PHI1Paper.Native.ChoiceFreeCutRelationalSimple",
+  "PHI1Paper.ScalarIntermediateValue"
+ ]
+}

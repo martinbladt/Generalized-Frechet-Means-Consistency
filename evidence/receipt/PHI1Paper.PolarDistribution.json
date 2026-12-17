@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.PolarDistribution",
+ "source": "b9cde5a98ec0d6f2d8d131a2829cd705002de014d7794a2af611f2820f429537",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2df189f2ee18d7bd0057062d76bad7b3a253baf278d051f1af833632a7d02ee6",
+ "seconds": 13.09,
+ "imports": [
+  "PHI1Paper.FiniteAgreement",
+  "PHI1Paper.PolarCurvature",
+  "PHI1Paper.PolarMoments",
+  "PHI1Paper.RadialFiniteBridge"
+ ]
+}

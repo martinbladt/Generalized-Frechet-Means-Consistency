@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeImageSpan",
+ "source": "683c3d283a5587b6fb7d7142cfc9d954adff03a01a3bdef52e1564e2b70ac218",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "162251f97188860f2cad8313f70f2032f63a71d3a71989f1ed50cdbd7f4ee0ff",
+ "seconds": 2.21,
+ "imports": [
+  "PHI1Paper.ProperCompletionRank"
+ ]
+}

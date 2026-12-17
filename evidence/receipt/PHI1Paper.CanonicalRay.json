@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CanonicalRay",
+ "source": "d5df7120889603e00448f9d90db3b2ae4468d44a067658a8a5e122888b288298",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "b4de88441a9a35a270287a933a5bc937db53c136f64e6be462459f63e0be6b9f",
+ "seconds": 3.8,
+ "imports": [
+  "PHI1Paper.RayConverse",
+  "PHI1Paper.UnlimitedIntervals"
+ ]
+}

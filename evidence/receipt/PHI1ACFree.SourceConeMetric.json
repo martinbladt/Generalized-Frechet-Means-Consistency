@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.SourceConeMetric",
+ "source": "e91619d0bf1101c835a99c71793989610493318a76cf0663599920d586ecf116",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2235a64284a62753485a25286590db436d24bdb83a1f192bc0f94c46ebc063e3",
+ "seconds": 2.92,
+ "imports": [
+  "PHI1ACFree.SourceMetric"
+ ]
+}

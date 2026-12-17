@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CompactLocalization",
+ "source": "6e501c01426e61f6892a4f5cff83371a1807aaae9fa1c97546fd60a4bf846eb8",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "16eac504b630843f2bcbd5e9639f457e5f56ca2775604162baa0528154f7682d",
+ "seconds": 1.31,
+ "imports": [
+  "PHI1ACFree.CompactArgminCompactness"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.PullbackLength",
+ "source": "20b21e9ed98deaf65d25725641e2e4c730edcbec89db29a6c7afa2e891c9c068",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "c31d34f189b0e0f2d945b3d389e1bf7c37f20938405ca36d7494ea2271082b2d",
+ "seconds": 36.57,
+ "imports": [
+  "PHI1Paper.IntervalScalarCalculus",
+  "PHI1Paper.NormalRoutes"
+ ]
+}

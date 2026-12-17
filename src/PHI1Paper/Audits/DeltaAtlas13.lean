@@ -1,0 +1,19 @@
+module
+
+import all PHI1Paper.OrthoChange
+import all PHI1Paper.OrthoFrame
+import all PHI1Paper.RawChange
+import all PHI1Paper.RawReflection
+import all PHI1Paper.RawTensor
+meta import PHI1ACFree.Audits.Engine
+
+set_option maxHeartbeats 3000000 in
+set_option pp.explicit true in
+set_option pp.universes true in
+set_option pp.fullNames true in
+run_cmd do
+  PHI1ACFree.Audits.runAudit
+    #[`propext, `Quot.sound]
+    #[`PHI1Paper.OrthoChange, `PHI1Paper.OrthoFrame, `PHI1Paper.RawChange, `PHI1Paper.RawReflection, `PHI1Paper.RawTensor]
+    #[`PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Adaptation, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Adaptation.field, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Adaptation.patch, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Atlas, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Atlas.normal, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.ContinuousIn, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.LocalChart, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.LocalChart.speed, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.OpenChart, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Positive, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Positive.pull, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Positive.pythagoras, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Positive.sub, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Positive.zero, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Preserves, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Preserves.transition, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Reflections, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Reflections.transport, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.RegularFamily, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.RegularFamily.transform, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.Reversing, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.SmoothTensor, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.adapt, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.adapted, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.axis, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.bound, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.decompose, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.equ_neg, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.equ_sub, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.head_bd, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.insertZero, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.linear_bound, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.little, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.near, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.orthogonalCharts, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.orthogonal_tail, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.orthogonalize, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.orthonormal, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.pivot, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.sandwich, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.shift, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.shift_line, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.shift_sub, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.shift_unshift, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.shift_zero, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.split_sq, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.tail_bd, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.unshift, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.unshift_shift, `PhiMeans.ChoiceFree.PHI1.Hausdorff.AtlasConstruction.unshift_sub]
+    true "PHI1Paper.Audits.DeltaAtlas13"

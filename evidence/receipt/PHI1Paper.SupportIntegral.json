@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.SupportIntegral",
+ "source": "275583cba59b3dc0a58e7478703b1b9a70a9e0d05773f95049ba1590d51512c6",
+ "code": 0,
+ "log": "6c2d12e70216b871e7d5561024bd5568fcbeb863433558b377325aaa16a6b2bb",
+ "olean": "d289b05dba01f2a1883fa703cc7ca717cacccb4a5866f8f250b2af22262edede",
+ "seconds": 2.36,
+ "imports": [
+  "PHI1Paper.FiniteIntegralCore",
+  "PHI1Paper.Native.ChoiceFreeCutRelationalSimple"
+ ]
+}

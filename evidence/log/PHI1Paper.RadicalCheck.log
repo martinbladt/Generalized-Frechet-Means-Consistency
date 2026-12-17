@@ -1,0 +1,2 @@
+'PHI1Paper.Quartic.positive_ok' depends on axioms: [propext, Quot.sound]
+'PHI1Paper.Quartic.roots' depends on axioms: [propext, Quot.sound]

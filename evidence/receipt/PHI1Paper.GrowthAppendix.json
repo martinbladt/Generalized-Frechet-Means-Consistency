@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.GrowthAppendix",
+ "source": "9562a21867d13ef3a78758fd14822e151479238b65b51a7484870270b059f1b2",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7c4b216f018fcb53a954fb0e9a3d1e48932f5873b202c57ac193703d039bcc8f",
+ "seconds": 1.4,
+ "imports": [
+  "PHI1Paper.AdmissibleLoss",
+  "PHI1Paper.ExponentialDominion",
+  "PHI1Paper.GrowthCharacteristic"
+ ]
+}

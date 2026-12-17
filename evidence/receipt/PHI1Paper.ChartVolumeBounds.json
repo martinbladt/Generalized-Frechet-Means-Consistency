@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ChartVolumeBounds",
+ "source": "8c3104e67d2f27c2e44a0e16630b2c32ad78cd9c0c5d5892fbd4f20ddd242641",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fd967ee5d4bae9a867d1e8ccbe9f7ca6da96cc30c8af2f49cbc076ecf3da3b80",
+ "seconds": 2.5,
+ "imports": [
+  "PHI1Paper.BisectorBallVolume"
+ ]
+}

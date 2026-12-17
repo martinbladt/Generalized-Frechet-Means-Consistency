@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.WindowAgreement",
+ "source": "d5b7c3a1b73266977712899b5c62a17d1d8915b67298fbc70121589300a1ffaf",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "353be2ae34ada90ebc4250b567792edc5b41ce5ce634cb6e8ea22d51643ee98e",
+ "seconds": 1.83,
+ "imports": [
+  "PHI1Paper.DirectMean",
+  "PHI1Paper.FiniteAgreement"
+ ]
+}

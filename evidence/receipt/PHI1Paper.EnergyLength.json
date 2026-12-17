@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EnergyLength",
+ "source": "e8662a82f2e2ef76f4eb056f2cfcbb513e5ac8b5a46930c66ddd18d4c0c32c5a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2ade8816a544f0cf9d81764a7f696d348c35adef7cacff29cf53fc0ff5935c40",
+ "seconds": 37.16,
+ "imports": [
+  "PHI1Paper.EnergyGeometry"
+ ]
+}

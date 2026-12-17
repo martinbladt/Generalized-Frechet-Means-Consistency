@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.OverlapFrontier",
+ "source": "71b6d712405ce4a0769024ff3f7ef957530e51cc587392020503422ae593b387",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9f453e1cc4f5e6e86b994d7b68d880689b6ca5b62135fe0f38e680437caf4e02",
+ "seconds": 1.66,
+ "imports": [
+  "PHI1Paper.SupportedDimension",
+  "PHI1Paper.TreeOverlapTransitive"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CanonicalSourceEmbedding",
+ "source": "a4130ad3323c73c2af933ce9c0544072a7c82cb56ba83436fd420ec951c10dd0",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7779ea4e7451e26aeb855768812776be4daf70072e1c04ed3ee9ee3a106f89a3",
+ "seconds": 1.93,
+ "imports": [
+  "PHI1Paper.TreeEquivariantExistence"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.HierarchyParents",
+ "source": "c8d2d1634bd9ba0893fdaf4e3739ace6d339f7315a04bf67adcc859055749561",
+ "code": 0,
+ "log": "61e37426c633bbe190963b95f0047f415c62fbe1dbe3abb184329b571b17e9e9",
+ "olean": "91f8151b32208de4ca3b93a69cf617f0c35e69ae876ecb38470e00c0d6a98e86",
+ "seconds": 1.45,
+ "imports": [
+  "PHI1ACFree.ClusterHeights"
+ ]
+}

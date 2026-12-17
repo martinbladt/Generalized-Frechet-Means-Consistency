@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.DirectMean",
+ "source": "9e03927e2da534328374933f26b6df3b1e2a936115c4994454e9bc53130d123e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ea463e41f6f78e963511003a21f2e090660a7ced365adda05ba630fd803b1dc9",
+ "seconds": 2.12,
+ "imports": [
+  "PHI1Paper.EuclideanResults",
+  "PHI1Paper.OuterMean"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.UniformLocalization",
+ "source": "f33f4274bc51edde3c0130efb89e3e03af12defde3b7d199b1567f0abe85e5e7",
+ "code": 0,
+ "log": "766d90e693ca57aaa71184456119f892870b0860fc34a6a7f9c55b20772c6e48",
+ "olean": "5e5dda5d7f2daf593e32d980c901c66f5ab2e9b10a17d41734da884077d7283d",
+ "seconds": 2.45,
+ "imports": [
+  "PHI1Paper.UniformRadial"
+ ]
+}

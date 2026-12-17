@@ -1,0 +1,6 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/Native/ChoiceFreeCutSignedProduct.lean:106:2: warning: Private declaration `extendPositive` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/Native/ChoiceFreeCutSignedProduct.lean:106:18: warning: Private declaration `productAgainst` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.

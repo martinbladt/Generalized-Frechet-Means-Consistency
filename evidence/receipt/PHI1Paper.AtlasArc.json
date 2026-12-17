@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.AtlasArc",
+ "source": "485394765be64bd44b029160177f87a560d1d06e8db956260491d49d0a29a276",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d09c221c91d023f17f8474cdf184fa2c65b208a773706d4228452b41f86c670f",
+ "seconds": 10.7,
+ "imports": [
+  "PHI1Paper.AtlasDarboux",
+  "PHI1Paper.AtlasManifold"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EquatorialCircle",
+ "source": "43ece8da0022e11a9c2c3af9ce2ac92b329c8e9900f7beee4b5df7a5ea35db48",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a2f3a1e34955f9399832c03c80f0c9d64af6e57f9c188257bfb1b6e731bac297",
+ "seconds": 2.11,
+ "imports": [
+  "PHI1Paper.RoundInvariantProbability"
+ ]
+}

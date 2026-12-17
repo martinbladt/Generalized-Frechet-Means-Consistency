@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.ArgminTheorem",
+ "source": "81747f97b85b85cdab0a2ef360d879900f6256ecad2c88e2545689ccd3ae1eb7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3d5a4702053520cf0cff03a26c92ba1acfdb4c91f6498582424f11b996ad2aaf",
+ "seconds": 2.78,
+ "imports": [
+  "PHI1ACFree.CompactContinuity",
+  "PHI1Paper.ExtendedBounds",
+  "PHI1Paper.GeneralArgmin"
+ ]
+}

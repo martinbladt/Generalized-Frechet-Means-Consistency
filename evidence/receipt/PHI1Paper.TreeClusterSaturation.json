@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeClusterSaturation",
+ "source": "4baf0540f2800c8881d95e1cb9e444371710d726ac394d5fd371e08b6ebc9b81",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7222280edff4cf148573f975a74ef29a93e96336804534890a852d4eb84c837b",
+ "seconds": 3.08,
+ "imports": [
+  "PHI1Paper.TreePairGramSource"
+ ]
+}

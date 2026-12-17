@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.WeightedAtoms",
+ "source": "348b899dac25323cb65587cbf19c0520c7e80d6eaa5ccb2c887588bd804f567d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "28222ba9f75325f8c6dde354469a16709e926762e0f5639af79ad553ee718933",
+ "seconds": 2.58,
+ "imports": [
+  "PHI1ACFree.FiniteOrder",
+  "PHI1ACFree.MaskStructure"
+ ]
+}

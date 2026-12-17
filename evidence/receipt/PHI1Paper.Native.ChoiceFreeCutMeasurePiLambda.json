@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutMeasurePiLambda",
+ "source": "2e6218a818a7312c551cb6c9e86fed5adf525059666cb4e03e261323cfd85dea",
+ "code": 0,
+ "log": "308a7483e99188ba3119ef324c4eb1dc23bada7e9fdb19decef0279de021ed30",
+ "olean": "e5ac6a8f12aa95316d37d9220dcfd59856ef0456dc065b8a784fb2d8327531bd",
+ "seconds": 1.72,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeFiniteMeasure"
+ ]
+}

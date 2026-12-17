@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutRelationalQuantization",
+ "source": "829752c7b7fc6193679dc9f5e4f7b7d74716496043f81e3b81f5f2774d7e4b01",
+ "code": 0,
+ "log": "21a695504f4eda20057dbea7ad95c2df50318dc9a3c2d2d3e4ec5b72296980bd",
+ "olean": "097d4d31e60cd90662f4472f6c7fe7ecae30915f7679534a0201a675219793e2",
+ "seconds": 2.19,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutRelationalSimple",
+  "PHI1Paper.Native.ChoiceFreeCutThresholdApproximation"
+ ]
+}

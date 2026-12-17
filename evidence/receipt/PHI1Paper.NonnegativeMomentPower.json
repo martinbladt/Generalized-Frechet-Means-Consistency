@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.NonnegativeMomentPower",
+ "source": "8e67f998b2a566a7f1e1271f5b7e68b65653237ced3c59e32edbe24b88680783",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "62e44dbcb6b97c85a31b19650255a00e518ca7a1128c1b2f568804d1aa7c8a0f",
+ "seconds": 2.01,
+ "imports": [
+  "PHI1Paper.CutSupremum",
+  "PHI1Paper.PowerTangent"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.BallVolume",
+ "source": "429a6eae7eb0a296d4c9adfcbef3215f3d4a1c1dab346141606352919a524627",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4a77f3691240ada494078c8ea1e478922efebfdbcc13ea2777642322a28e1d3f",
+ "seconds": 1.67,
+ "imports": [
+  "PHI1Paper.HausdorffVolume"
+ ]
+}

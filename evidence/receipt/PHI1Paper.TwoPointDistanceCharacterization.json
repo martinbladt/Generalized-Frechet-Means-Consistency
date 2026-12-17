@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TwoPointDistanceCharacterization",
+ "source": "670bf0fff23a14b3392792953b54c3a15eb8bca3806d331f1c81d98d8968eef0",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9e9c5df4d6a7e387fb5e5e0e2e9424b8e1f532d9b0d13f018c7c763ce9f8474a",
+ "seconds": 1.8,
+ "imports": [
+  "PHI1Paper.TwoPointMeanEndpoints"
+ ]
+}

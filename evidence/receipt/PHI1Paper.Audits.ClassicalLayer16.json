@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.Audits.ClassicalLayer16",
+ "source": "9c1a29ef4bbd7f42e211f85f70b457d3d29ccb1ffe89f1aa1e463ffcca4829c9",
+ "code": 0,
+ "log": "59574990fea9cdcdb300d311c62621c55aa69f1bd47e55ef0b8be571ad7bf145",
+ "olean": "241ae82a56ea14f4134ccf53579bf5ab3e1db16a7c4baa13672bc6e805c78cf8",
+ "seconds": 1.47,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.ClassicalChoice",
+  "PHI1Paper.ClassicalHopfRinow",
+  "PHI1Paper.ClassicalWrappers"
+ ]
+}

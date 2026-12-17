@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CompactPoint",
+ "source": "003143279a81ae1deab7ee4c35cc6b674f675933c06a185214cdb8c71d7ba71c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ad02490a8bf860a7e70dab8805cbac63912b770d128493643eb8d1624770ff99",
+ "seconds": 1.69,
+ "imports": [
+  "PHI1Paper.LengthConverse"
+ ]
+}

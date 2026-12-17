@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ReversalExchange",
+ "source": "acfc2edddc60144429aefce42af05d41f3503b769d1f9eff65a523176c0bd9bb",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f673e75978a0eb4ac0caa9cfcd64fe9c55a0e81451c763527e650eb5ea5e4d4b",
+ "seconds": 2.96,
+ "imports": [
+  "PHI1Paper.InfinitesimalSymmetry"
+ ]
+}

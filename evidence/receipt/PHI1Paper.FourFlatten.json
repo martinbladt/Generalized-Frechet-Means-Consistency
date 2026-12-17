@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FourFlatten",
+ "source": "49b7f781b571dc5c316a0dc65717344b50081d08368dd35391d8d48ad3c362b9",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e627ba046eecb7cba45c2adc5b22df9c9bb1c2c7e7e11f7a954fda6cda428a7f",
+ "seconds": 3.82,
+ "imports": [
+  "PHI1Paper.FourGauge"
+ ]
+}

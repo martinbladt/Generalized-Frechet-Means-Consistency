@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PositiveExchange",
+ "source": "d1b6069214848fa655ad670b8d2586b9f85652b55236da1722b82b2835ddd259",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "99e884f3e3462931d9af0636aff8300a33c327ecd32dd871a22a0022dfffe929",
+ "seconds": 1.8,
+ "imports": [
+  "PHI1Paper.PositiveMesh"
+ ]
+}

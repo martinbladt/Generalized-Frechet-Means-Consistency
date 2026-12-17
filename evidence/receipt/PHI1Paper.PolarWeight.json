@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PolarWeight",
+ "source": "e345a02f9d38e8bc04a6e64238da8207d7fec6e358a77ecac683ddbef72cd91c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "637c8644574320eb7746c78e676e6227b861e3d00ca5b307e22275042a174b56",
+ "seconds": 63.1,
+ "imports": [
+  "PHI1Paper.PolarBounded"
+ ]
+}

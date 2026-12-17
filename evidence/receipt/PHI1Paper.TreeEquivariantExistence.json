@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeEquivariantExistence",
+ "source": "065b5eca5a45e585767e6deb49b178b69c7678fffd611f56f7828869b09b1e97",
+ "code": 0,
+ "log": "aba4004bb77a8f2f80190d9d0ab17d7d34d22ae7ceed13a43bd4dde2ee183850",
+ "olean": "691e717431bc90c49f413c23b060e664a1ce1f5634959d7d49daab5add58d3e5",
+ "seconds": 2.44,
+ "imports": [
+  "PHI1Paper.ConeAmbientClassification",
+  "PHI1Paper.ConeRankShift"
+ ]
+}

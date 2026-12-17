@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreePHI1TreeHeightConverse",
+ "source": "a7356580f4ed7f9b7a9913b58f99f7fd7c0294962f1af345210449ec2e9a21c1",
+ "code": 0,
+ "log": "1b119d099eefd19fc080ab004da277c89aad113d049b22c0dc1a34acd82de528",
+ "olean": "7ddff1cd87db8f695da77ed1dbca0f344c10f93b67f4888d30a591eac6bbafc0",
+ "seconds": 2.87,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreePHI1TreeHierarchyParent"
+ ]
+}

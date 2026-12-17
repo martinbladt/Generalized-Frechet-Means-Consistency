@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.SourceCellBridge",
+ "source": "38c09c14fe8b29c4c50a3e1f9df190b72d437e23fca1a7e4bda7d935a037623f",
+ "code": 0,
+ "log": "b6cfdaf72cd04edf4109ad5586117ece78f457abd9b5a1f5f16e8c9d589e4333",
+ "olean": "9015ec2596becc99af7ed7599eab1884da1fdaf9b6c49c05084c60b593bd7ba3",
+ "seconds": 1.67,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeHeightCells",
+  "PHI1ACFree.SourceEuclidean"
+ ]
+}

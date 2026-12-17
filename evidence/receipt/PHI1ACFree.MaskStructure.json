@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.MaskStructure",
+ "source": "fc69ddb9554baefefd68de5d17bd29d504f3d32c8f79d5c5201e2dee6cc84977",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "40c4aa79a177b04be9f46021f3302a86d90040ec9e4fba09a76d62e0d44df410",
+ "seconds": 1.59,
+ "imports": [
+  "PHI1ACFree.MaskAlgebra"
+ ]
+}

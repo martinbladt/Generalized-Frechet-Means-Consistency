@@ -1,0 +1,14 @@
+{
+ "module": "PHI1ACFree.NativeClusterCoefficients",
+ "source": "190fabb72a6a812a31ae0937a63524f50605cbf6c88c139fd0f40536862794a1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "41176541577a2ecf2d3e0b3be36b1d8688e59ccf1fab602ff3991b86fb2f78bf",
+ "seconds": 1.72,
+ "imports": [
+  "PHI1ACFree.CutScalars",
+  "PHI1ACFree.LatticeCanonicalCoefficients",
+  "PHI1ACFree.Native.ChoiceFreeCutLattice",
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeClusterGeometry"
+ ]
+}

@@ -1,0 +1,12 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/UniformRadial.lean:133:8: warning: automatically included section variable(s) unused in theorem `_private.PHI1Paper.UniformRadial.0.PhiMeans.ChoiceFree.PHI1.distance_toPoint_contracts`:
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/UniformRadial.lean:141:8: warning: automatically included section variable(s) unused in theorem `_private.PHI1Paper.UniformRadial.0.PhiMeans.ChoiceFree.PHI1.radial_le_shift`:
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

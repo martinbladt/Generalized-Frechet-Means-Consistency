@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutThresholdApproximation",
+ "source": "297576b05b56caef375e49d4f2e2355e2cac22ef50525ef7e7a65ff4a637e01d",
+ "code": 0,
+ "log": "1863d1c32509ad1cba356f30e1d1c55c069ed63f626cb178aa26b0407771a69a",
+ "olean": "4c34ee2027227e386b51f8efd6a377541a2e90e41b36021860a132d4c8e0ae93",
+ "seconds": 3.83,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeLocalizedBrackets"
+ ]
+}

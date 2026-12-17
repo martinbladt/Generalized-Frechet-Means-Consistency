@@ -1,0 +1,16 @@
+{
+ "module": "PHI1Paper.Audits.DeltaSegments9",
+ "source": "0d31621d29a8c6a99b89e0fd899a5d098fe26ea44524230231b0c7a515594228",
+ "code": 0,
+ "log": "dafe3d727a155facc14a50926d0e301db4d17f45dc6b87351b04a38f346bcf8f",
+ "olean": "45726bc1cf0f43757414c84e8eac8e1061e2595ba81dde2380c468c45634ec19",
+ "seconds": 2.58,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.CanonicalRay",
+  "PHI1Paper.CanonicalTracks",
+  "PHI1Paper.MetricSegments",
+  "PHI1Paper.RadialIntervals",
+  "PHI1Paper.UnlimitedIntervals"
+ ]
+}

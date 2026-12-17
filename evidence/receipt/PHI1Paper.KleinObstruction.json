@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.KleinObstruction",
+ "source": "fe79c5b224dfdbd8c8d9fb7af9f0f3ddbba2739b3790422e7c0511fe05727a1a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "dd8fe890756b2220faaf372616c390e505ee42563f14c44c6ab0af630cee6f4e",
+ "seconds": 2.0,
+ "imports": [
+  "PHI1Paper.KleinPairs"
+ ]
+}

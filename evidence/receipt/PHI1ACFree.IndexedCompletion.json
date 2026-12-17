@@ -1,0 +1,13 @@
+{
+ "module": "PHI1ACFree.IndexedCompletion",
+ "source": "7f9031e1acc6afa8d30849b34635217fba77178280ff8d5e2f7b42b7d36cdb06",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7d7b7d3ffac059dcbdacb2290abedc32fb04dcdeced74d94d797cd7c05420d0c",
+ "seconds": 1.52,
+ "imports": [
+  "PHI1ACFree.MaskIndex",
+  "PHI1ACFree.NormalizedCompletion",
+  "PHI1ACFree.PSDGram"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FiniteCoordinateSpan",
+ "source": "fed554484fd02ddf736c7e8b226fb3d0129380a11f623150ea60d0fd1c630fb5",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "665897f18fca459fe8f3dc7cf99f0e0c5fc82976e0089dc0d03e9cb9cd88736a",
+ "seconds": 1.44,
+ "imports": [
+  "PHI1ACFree.PSDGram"
+ ]
+}

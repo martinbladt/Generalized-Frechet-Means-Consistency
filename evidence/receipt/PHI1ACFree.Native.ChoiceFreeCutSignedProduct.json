@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutSignedProduct",
+ "source": "ef76aab512d6b6befe74046b91e22fc5adc41b3c78672dedb5e2fdac06d5f340",
+ "code": 0,
+ "log": "38d599d2dcc1a2f58d9713c2215f55321b3313886a1747aa9f192ae06d735b08",
+ "olean": "01a2ecf784aaa64295cf8d64f7aacb80a20b07ae31fb122ce5017a940ff23a2c",
+ "seconds": 4.78,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutLattice",
+  "PHI1ACFree.Native.ChoiceFreeCutMultiplication"
+ ]
+}

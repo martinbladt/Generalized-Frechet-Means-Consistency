@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.EmpiricalCoercivity",
+ "source": "77df59504f27001ba31c0700cfb6d6d1b5d8626cd5f315a1cecd5325b0cac66c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "85e44ac099e35b57f35d1bf1e9b053ed083b726e86c3339d23a96be802e7206d",
+ "seconds": 2.5,
+ "imports": [
+  "PHI1Paper.CenteredScalar",
+  "PHI1Paper.CompactLocalization",
+  "PHI1Paper.EmpiricalCost",
+  "PHI1Paper.Native.ChoiceFreeCutLocatedPositiveSeries"
+ ]
+}

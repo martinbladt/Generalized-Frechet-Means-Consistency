@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.RampLoss",
+ "source": "6413a84840837d5118facc21494bbf430bda94cae52ea9f7e8a9c441eb14c956",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0ac032594eb6de4937dd8cd007128fca969e2d0b6a0b65c180ad33a4f17dac44",
+ "seconds": 4.4,
+ "imports": [
+  "PHI1Paper.RadialSupportGrowth",
+  "PHI1Paper.SupportIntegral"
+ ]
+}

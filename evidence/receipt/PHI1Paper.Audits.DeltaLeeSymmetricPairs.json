@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Audits.DeltaLeeSymmetricPairs",
+ "source": "5728c9f2582a19242a8f76960789d15257cf139f5ab159bf0fc7391d186cafb8",
+ "code": 0,
+ "log": "4cc12da9153468261ea23c418b0774b7c3f7ab99c74986a55d2d7f70a2e335ad",
+ "olean": "09276269ccc06a1cf8d1db7ce9f70e30e9696e82eb7ade9bcf43efe8bd8a6bcf",
+ "seconds": 12.79,
+ "imports": [
+  "Lee.SymmetricPairs",
+  "PHI1ACFree.Audits.Engine"
+ ]
+}

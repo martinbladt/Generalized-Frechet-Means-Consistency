@@ -1,0 +1,24 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeFiniteChebyshev.lean:71:0: warning: automatically included section variable(s) unused in theorem `PhiMeans.ChoiceFree.finiteSupportRadius_nonneg`:
+  [IsStrictOrderedRing Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsStrictOrderedRing Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeFiniteChebyshev.lean:78:0: warning: automatically included section variable(s) unused in theorem `PhiMeans.ChoiceFree.dist_le_finiteSupportRadius`:
+  [IsStrictOrderedRing Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsStrictOrderedRing Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeFiniteChebyshev.lean:88:0: warning: automatically included section variable(s) unused in theorem `PhiMeans.ChoiceFree.exists_dist_eq_finiteSupportRadius`:
+  [IsStrictOrderedRing Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsStrictOrderedRing Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeFiniteChebyshev.lean:113:0: warning: automatically included section variable(s) unused in theorem `PhiMeans.ChoiceFree.finiteWeightLowerBound_le_weight`:
+  [IsStrictOrderedRing Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsStrictOrderedRing Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

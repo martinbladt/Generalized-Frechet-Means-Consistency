@@ -1,0 +1,20 @@
+{
+ "module": "PHI1Paper.Audits.DeltaPolar12",
+ "source": "dfa1f079c65120fab96d922b81adf0d50366887edaadc9efdd09b32061b0271c",
+ "code": 0,
+ "log": "77ddc635a2697a65380382ab1542f09f41e664506b4ed1a2064e07d2433de407",
+ "olean": "f5ad7e25f69212c5a146718bfb8d5507b9e8249c54c97046a170d3981698ab1b",
+ "seconds": 5.1,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.PolarBrackets",
+  "PHI1Paper.PolarCurvature",
+  "PHI1Paper.PolarDerivative",
+  "PHI1Paper.PolarDistribution",
+  "PHI1Paper.PolarFTC",
+  "PHI1Paper.PolarMoments",
+  "PHI1Paper.PolarPrimitive",
+  "PHI1Paper.PolarShape",
+  "PHI1Paper.PolarTrig"
+ ]
+}

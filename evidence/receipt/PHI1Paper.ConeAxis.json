@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ConeAxis",
+ "source": "643f2ee7711eac9c9caa88cb5952975f94b94393f9a61aec6ce243846ae09251",
+ "code": 0,
+ "log": "e20bfc8576813fcfd7af5555b0ee1af6c99cea0ecc231136f36b824d0b1a1434",
+ "olean": "c31c85313860ea6bef54a2202ac62522ef3202b64bdab82ff8f64fcbe39fa6db",
+ "seconds": 2.46,
+ "imports": [
+  "PHI1Paper.GeneralConeGram"
+ ]
+}

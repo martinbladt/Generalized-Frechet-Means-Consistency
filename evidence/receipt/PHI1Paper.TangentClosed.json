@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TangentClosed",
+ "source": "d0200acbf3f7b58c7ab9c902973999ca7aeca6cb38586fde08e89f788959e4bc",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fae04fc61bbb7eedf9fb4227d045e4b7e4bb9f1e3f29bbf049bcd862c36f00f1",
+ "seconds": 2.19,
+ "imports": [
+  "PHI1Paper.TangentScale"
+ ]
+}

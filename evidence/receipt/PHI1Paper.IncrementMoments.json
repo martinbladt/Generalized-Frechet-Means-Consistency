@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.IncrementMoments",
+ "source": "d0c8120dc69c94bbe91fa0cc69f26ee332646af857b609feb9e24d2b6a76f7c3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "5f76c6f7c0a3b29b6e48863fb7f850b557de1381fb25ebcc5ad350c5cadddc90",
+ "seconds": 2.16,
+ "imports": [
+  "PHI1Paper.IncrementExamples",
+  "PHI1Paper.NonnegativeMomentPower"
+ ]
+}

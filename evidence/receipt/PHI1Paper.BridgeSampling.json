@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.BridgeSampling",
+ "source": "59a31d37fcef8e3b619beb0db8fab33658f5b9b5e41887826c303d9f33efb4b5",
+ "code": 0,
+ "log": "d7f2aeb7c3a77ead16f4e6b70d714a1b78bc45cb2b82f330759de5963ac2cf42",
+ "olean": "04b99ee3ad5eb894fef8f2764eb71b81a2b1097325c69ff5c88d74cf49bbe9b4",
+ "seconds": 2.49,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutDistance",
+  "PHI1Paper.BridgeDiametro",
+  "PHI1Paper.FixedHausdorff",
+  "PHI1Paper.UniformConsistency"
+ ]
+}

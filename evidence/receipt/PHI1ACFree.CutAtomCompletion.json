@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.CutAtomCompletion",
+ "source": "b5f31abebc6c4d2c606945554b753d95e1f193f664405a362b41b01d52bf387f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "b3b4e84a365b175732c8bc0f0d6073f8c40a5cd1e057f83c90625ac79fe13394",
+ "seconds": 1.12,
+ "imports": [
+  "PHI1ACFree.CutScalars",
+  "PHI1ACFree.PartialAtomForm"
+ ]
+}

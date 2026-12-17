@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EightRoots",
+ "source": "125fa82706e1dbad256d25ffa23f31d778bffc13d572c43ae3f8474259667e47",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d8fa5912ca143a039c8514ca14c3ddb25690ded6e3392c1de908414b83127485",
+ "seconds": 6.36,
+ "imports": [
+  "PHI1Paper.EightElimination"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.PerturbedLinearEmpirical",
+ "source": "142c1289f5367eb7fd1859e3ba4c4d8138d15bcd4ade6fc0eeb994bd59cf349f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a44c63ed24e50c54eb7bdfb741e0fc30c6a6622a1f8bf0a44bd29611459c9ade",
+ "seconds": 5.95,
+ "imports": [
+  "PHI1Paper.EmpiricalMeasure",
+  "PHI1Paper.PerturbedLinearCounterexample"
+ ]
+}

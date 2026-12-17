@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.CompactMinimum",
+ "source": "f458c67134565988c8ebbefcd99ebfd92f49ec3c8acb0f23e67cf85e50909c48",
+ "code": 0,
+ "log": "1f661c51ddc425b0d6890d023b8b080c99c44364fe31a27768f88641978e43db",
+ "olean": "6b554f56b9248583fa2528bc05c0fc69f70f035f9e7b9a99d381d54c3433cefa",
+ "seconds": 2.15,
+ "imports": [
+  "PHI1ACFree.CompactCore"
+ ]
+}

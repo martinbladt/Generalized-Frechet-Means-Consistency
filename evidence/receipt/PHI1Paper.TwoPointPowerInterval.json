@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TwoPointPowerInterval",
+ "source": "76f9669cc6ec2b439ecd56a569302741e5f85a8416065483ed8160631406bd70",
+ "code": 0,
+ "log": "e9f7767b100901d68618a27c497c60afc2a6659aa584e5c618c8314ee2364546",
+ "olean": "7f03026fef29be7bd6cc78b9a8704282f41a1cd23ea3c919adef2143ce57a10b",
+ "seconds": 2.16,
+ "imports": [
+  "PHI1Paper.TwoPointInterval",
+  "PHI1Paper.TwoPointPowerMinimizer"
+ ]
+}

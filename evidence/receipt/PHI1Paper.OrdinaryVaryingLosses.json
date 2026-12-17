@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.OrdinaryVaryingLosses",
+ "source": "f54bb35f648348aee6486c702291e372d2c74db313aedb295495c432b6370cdc",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2199416a0ed4d962d37ba82a5f2780130e233bbe9d05f381e7727fce2f3e8c67",
+ "seconds": 1.99,
+ "imports": [
+  "PHI1Paper.CenteredVaryingLosses",
+  "PHI1Paper.UniformConsistency"
+ ]
+}

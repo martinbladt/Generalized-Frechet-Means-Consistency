@@ -1,0 +1,19 @@
+{
+ "module": "PHI1Paper.Audits.DeltaTripod8",
+ "source": "20ff08d0d6acd21facf6761eb97b36927eaf03d9c1d47965b3a64db1b2f88a4e",
+ "code": 0,
+ "log": "a67d2086f87af0b76a3833d0887be147e684cfe247b3b95fe3f73736d00110d0",
+ "olean": "ab3a531d3d1c94390451544220ef5b5d85066ba9808643ec4f15df777fac75f1",
+ "seconds": 2.73,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.TreeArms",
+  "PHI1Paper.TreeBottleneck",
+  "PHI1Paper.TreeIntrinsic",
+  "PHI1Paper.TreeObstruction",
+  "PHI1Paper.TreePadding",
+  "PHI1Paper.TreeTripodSteps",
+  "PHI1Paper.TreeTripods",
+  "PHI1Paper.TreeWalks"
+ ]
+}

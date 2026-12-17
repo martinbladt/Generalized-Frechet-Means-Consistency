@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LocalBisectors",
+ "source": "82a2491a7aafd97d98a93703664fff0ec9101b0c23becf4b65498920a09aab82",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "677b1ea3e8d2f1e60bb224c227329f0124a755b7dc430320f848555dbeca228b",
+ "seconds": 1.75,
+ "imports": [
+  "PHI1Paper.RelationPacking"
+ ]
+}

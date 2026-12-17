@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TwoPointPowerMinimizer",
+ "source": "98afecff7e9d507dafff771a2c8879296e4f51bec334cd7b0f283436968483ec",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "16475c16b18ce54ba476e89f9b946557dc97357658f1628c87ebb0fd7e417de3",
+ "seconds": 1.42,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutTwoPointPower",
+  "PHI1Paper.PowerTangent"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeThreeLeafSymmetry",
+ "source": "586d2b482cacda1a01bb113fcc08fa85bbc3be4929b8800e1671aa90797255e1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "98dc0a9e3759c03ae9eb816f488dedfcf421dd6437a51ff4ab8e2da546c580d9",
+ "seconds": 2.72,
+ "imports": [
+  "PHI1Paper.TreeSymmetricPairBounds"
+ ]
+}

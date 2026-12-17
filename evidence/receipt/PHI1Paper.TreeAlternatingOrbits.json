@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeAlternatingOrbits",
+ "source": "596e2c952e692d9b1dd1104c5ced290ece58f719337253d5fe649d64efb84276",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "5e18627ba24746e41de2d1c009dfe2705c29dec84a4b658aa3e7c082a3fd9107",
+ "seconds": 3.69,
+ "imports": [
+  "PHI1Paper.FiniteEvenPermutations",
+  "PHI1Paper.TreeGramStabilizers"
+ ]
+}

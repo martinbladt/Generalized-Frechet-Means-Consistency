@@ -1,0 +1,15 @@
+{
+ "module": "PHI1Paper.Audits.DeltaTails13",
+ "source": "967bb8e873dc0e2c4975de9ccbc0dfd31f03be3709b099cfd5ad012a2cde0b86",
+ "code": 0,
+ "log": "9ba7d55aa40987d3f4d8ba2028005f74ccc836a493bdcfe1214b6123e0dbbef9",
+ "olean": "ae36168cd9e0b1851ab4db8f665ca6cd1f2f77c476690b6c98df3f5763a88146",
+ "seconds": 1.95,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.TailAtoms",
+  "PHI1Paper.TailCounting",
+  "PHI1Paper.TailCriterion",
+  "PHI1Paper.TailObstruction"
+ ]
+}

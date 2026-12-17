@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutFiniteMeasureRadialAdapter",
+ "source": "ca55fa75c38c908c9d1599a575cfbf1c455ccfb7a182a78d25388ae60ac17f8d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3d2436621bc2b705cfc50d29f946b474b0f59b6a9fa889e2118945930eddd65e",
+ "seconds": 1.9,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutRepresentedPositiveIntegral"
+ ]
+}

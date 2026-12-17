@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CyclicApex",
+ "source": "ad92fe6818ee089bea30c17e1c3eb62d8ccd143f1707ea1ce5047b15397c5fbd",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4a0cec6fc6b73ef8de318fd3d85e4cb5ca542495b6ba5170d68e920a0ad447ba",
+ "seconds": 3.89,
+ "imports": [
+  "PHI1Paper.ConeAmbientClassification",
+  "PHI1Paper.Subdivision"
+ ]
+}

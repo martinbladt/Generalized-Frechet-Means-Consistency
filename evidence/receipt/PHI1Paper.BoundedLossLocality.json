@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.BoundedLossLocality",
+ "source": "7dbe316c91f3cc985ce7cadd5f1346bd89930981dce51e72232e7843ccb93ac1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a2564daa16f36538532e6d3ac3b5e59ae16e6236712599613ee78364cbef1d68",
+ "seconds": 1.31,
+ "imports": [
+  "PHI1Paper.TwoPointDistanceCharacterization"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.FiveStabilizer",
+ "source": "0d78bee5580212e1888ee2261abae1f6e536b6c4f94cafa257d119be94401371",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9914c4b2c0cf98a41e9aa66a8c1722049631a60c30879b344ca18f73c0c3b703",
+ "seconds": 7.06,
+ "imports": [
+  "PHI1Paper.FiveEntries",
+  "PHI1Paper.SmallLeafExact"
+ ]
+}

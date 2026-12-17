@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ProjectiveCoefficientRealization",
+ "source": "526c04a56477598e3b941ce150048fee04237a4f8cdfefc11d1e22fc54e7a664",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "eb8c8e021bbe64d51570b88b37a7be95fb5b40098608b615d734180e18f6942a",
+ "seconds": 2.85,
+ "imports": [
+  "PHI1Paper.ProperTreeCoordinates"
+ ]
+}

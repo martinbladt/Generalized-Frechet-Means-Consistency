@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.MetricDifferential",
+ "source": "da472bac13b8ab7e0c05930aa75c480267f8aa0d34ceaba3a5eb3961a7761f74",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a59aabab4bca0b7ccfddbf2eaf0566e9a30ca748387967bde53806a82db3f951",
+ "seconds": 3.09,
+ "imports": [
+  "PHI1Paper.ChartDensity",
+  "PHI1Paper.NormalProperness",
+  "PHI1Paper.ReversalExchange"
+ ]
+}

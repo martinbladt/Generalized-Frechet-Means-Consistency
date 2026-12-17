@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.GlobalPairFormulas",
+ "source": "2b6bcbfa225f1fae287345e0a416a96650f26a61f606cda934b50e1d5cf9532c",
+ "code": 0,
+ "log": "d10520f1ae631cd409b54b46a61f6cb08f4a161a83fa85bf489de06fa76b825e",
+ "olean": "0f02b3d0067013f28bd887f410281278d791d94785bbb94e4ed4d6bbab539b47",
+ "seconds": 1.67,
+ "imports": [
+  "PHI1Paper.PairLandmarkFrames"
+ ]
+}

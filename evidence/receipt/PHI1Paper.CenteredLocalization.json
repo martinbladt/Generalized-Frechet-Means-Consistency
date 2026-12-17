@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CenteredLocalization",
+ "source": "55e9397761135b080d741804e23c6935d509ff39b30511ecffb7b62f25a3a098",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e7e8d84e0ae39b931f087ffe34755d66f3390f9fcc1ae40e17bb387ea9777724",
+ "seconds": 3.39,
+ "imports": [
+  "PHI1Paper.CenteredRadial"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.AtomMarginals",
+ "source": "73b48737fb849054e95c79de283e80e2318299eb23790e5d046d5a558fcae52e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d1c6110622eeb4a42408e0ffa8f1c46f70299390346ca5a68ba485f8fef6a11f",
+ "seconds": 2.05,
+ "imports": [
+  "PHI1ACFree.MaskCounting",
+  "PHI1ACFree.WeightedAtoms"
+ ]
+}

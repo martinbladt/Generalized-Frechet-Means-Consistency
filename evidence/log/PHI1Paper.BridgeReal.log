@@ -1,0 +1,5 @@
+/home/claude/phi1/work/src/PHI1Paper/BridgeReal.lean:193:69: warning: Variable name `ht` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

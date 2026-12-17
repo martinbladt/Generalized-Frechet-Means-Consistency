@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TrigPi",
+ "source": "bfb3419a47d151e782d2c06b536dd69a3f6785dbd5c2f115f56927d55cfc03a3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "555ef3832dca8ee209e85dacfba9ff27fd3795492dfebbcb41da42faccd181f5",
+ "seconds": 7.24,
+ "imports": [
+  "PHI1Paper.TrigCircle",
+  "PHI1Paper.TrigSigns"
+ ]
+}

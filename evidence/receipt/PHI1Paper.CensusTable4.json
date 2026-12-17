@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CensusTable4",
+ "source": "c0cccc34660ce2afa2f45f25552faef1c33923357aef53a2696a1d4f36233c1c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "058750bf072a4d6865d5da82187877e35df070b210c4c676c9139705addc1ba8",
+ "seconds": 3.28,
+ "imports": [
+  "PHI1Paper.CensusCodes"
+ ]
+}

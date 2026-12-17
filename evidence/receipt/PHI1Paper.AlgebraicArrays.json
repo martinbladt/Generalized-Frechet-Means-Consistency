@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.AlgebraicArrays",
+ "source": "34f1c4ba9fb3420c4898310f083309aad5d992b9886ea94173eb15bfc779c621",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e37ecd1c17112630bea72499930ea99f9b317431d7a8015a1a3c0b28e35405ac",
+ "seconds": 1.41,
+ "imports": [
+  "PHI1Paper.AlgebraicSelection"
+ ]
+}

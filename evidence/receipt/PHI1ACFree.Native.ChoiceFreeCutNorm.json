@@ -1,0 +1,13 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutNorm",
+ "source": "ed902f49177127453f5f4c1e24bd02e07cce88a30541727714304fb68fc81b9b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fe876919c7af98f9220c143285a57344ed8594ae23e2420cce726ef40498e219",
+ "seconds": 2.72,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutDistance",
+  "PHI1ACFree.Native.ChoiceFreeCutRing",
+  "PHI1ACFree.Native.ChoiceFreeScaleBalance"
+ ]
+}

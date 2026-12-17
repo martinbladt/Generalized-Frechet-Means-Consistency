@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CanonicalAmbientAction",
+ "source": "00a847d97cac40be44b0752cdfc646fb293a79aa7eab2cc47e599310da2d016d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "430a9f6419d37bb8b378d92ee7dda2e66d858f90e9fb9ac325d8cede575c3aae",
+ "seconds": 2.13,
+ "imports": [
+  "PHI1Paper.CutUniqueValue",
+  "PHI1Paper.ProperTreeSymmetry"
+ ]
+}

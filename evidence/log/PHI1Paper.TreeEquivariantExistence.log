@@ -1,0 +1,25 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/TreeEquivariantExistence.lean:36:12: warning: Variable name `σ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/TreeEquivariantExistence.lean:36:14: warning: Variable name `τ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/TreeEquivariantExistence.lean:36:16: warning: Variable name `υ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/TreeEquivariantExistence.lean:37:10: warning: Variable name `σ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/TreeEquivariantExistence.lean:38:10: warning: Variable name `σ` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

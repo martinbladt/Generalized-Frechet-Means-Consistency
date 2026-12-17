@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.CrossingMatrices",
+ "source": "b94677855ce43329fd02735a249c0973df1835d45f229bd1a700fcb1bd061fcf",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7041f842af50e1bb590ed3c378b7a45e008889b580fd47603b67966479fe160d",
+ "seconds": 2.08,
+ "imports": [
+  "PHI1ACFree.AtomSymmetry",
+  "PHI1Paper.CrossingCount",
+  "PHI1Paper.CutUniqueValue",
+  "PHI1Paper.ProperTreeSymmetry"
+ ]
+}

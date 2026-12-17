@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutMultiplication",
+ "source": "6bd9d6b29773ea427ee5e8e1f1df232b8bd8629ea2525f90edfa9a5615665d1b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "179c21fbc1a1b126272b887286f99a024d022a7c87bd6881e205f118534d8d54",
+ "seconds": 5.22,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeRational"
+ ]
+}

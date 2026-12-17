@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.GaussCharts",
+ "source": "3de50e39796246b33e4809c35d0a40329c908a368cf5e533f0d0854d69a2574a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4a24cf5698387fc3360eefd13bb8a29659e8b9d8f3001ca027bf089cda09b01f",
+ "seconds": 3.04,
+ "imports": [
+  "PHI1Paper.PathMetric"
+ ]
+}

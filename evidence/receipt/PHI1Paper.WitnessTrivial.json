@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.WitnessTrivial",
+ "source": "7890a0b7595da4edba3637286a93ee2f8bcc808a86a8008e42c8d5c6901d9465",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "45a53153ac9ce5ef09c48b16576dade0a6b7c75125b8e583d2dac303f8ec8f3a",
+ "seconds": 7.77,
+ "imports": [
+  "PHI1Paper.FourFromData"
+ ]
+}

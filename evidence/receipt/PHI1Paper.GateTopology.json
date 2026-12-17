@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.GateTopology",
+ "source": "b693917fb4faf9c5f546e556c753c6ea097c7187ee989a212adf11a3d6d17c61",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9bfc81d52ef34c0fc7161e8807605527c97c4f2b09365f8bb0e5dac1c3c967ab",
+ "seconds": 45.76,
+ "imports": [
+  "PHI1Paper.OpenCalculus",
+  "PHI1Paper.OpenLength",
+  "PHI1Paper.RawReflection"
+ ]
+}

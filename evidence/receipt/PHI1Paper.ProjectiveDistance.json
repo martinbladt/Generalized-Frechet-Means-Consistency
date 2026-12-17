@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ProjectiveDistance",
+ "source": "2956dd532306b218f1857dae5fdf6c63d73b0a6dd39127e445ec103dd4c7c1c9",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8ca0bac3b0bf69854ba0677dd9784541e82dbe63f22047158839dbdf8936e91a",
+ "seconds": 2.27,
+ "imports": [
+  "PHI1Paper.ProjectiveMirror"
+ ]
+}

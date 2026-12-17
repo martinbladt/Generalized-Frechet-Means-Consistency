@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeExactGroupRealization",
+ "source": "bf6785e40ac1e7955a90c34c9f299c2100fac0fa7ab7a738b103816bf8a97b1f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "13925ac071b3e864f70863b0f96ad3169061a5ea42e5d3bce713615645d65eaa",
+ "seconds": 2.11,
+ "imports": [
+  "PHI1Paper.PositiveDefinitePerturbation",
+  "PHI1Paper.TreeOrbitColorMatrix"
+ ]
+}

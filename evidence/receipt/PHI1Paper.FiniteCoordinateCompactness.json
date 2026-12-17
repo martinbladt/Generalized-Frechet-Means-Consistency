@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.FiniteCoordinateCompactness",
+ "source": "d8d8fea6d9c3da1472e4f54395930af599b4e8135e4fcd534f8a21776681578c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "5beba5679864336d6dac5ba463354f0f093a275c5f83db7c1a0b63058493d16a",
+ "seconds": 3.08,
+ "imports": [
+  "PHI1ACFree.CompactArgminCompactness",
+  "PHI1ACFree.CutEuclideanGram",
+  "PHI1ACFree.Native.ChoiceFreeUniformIntegral",
+  "PHI1Paper.CutIntervalCompactness"
+ ]
+}

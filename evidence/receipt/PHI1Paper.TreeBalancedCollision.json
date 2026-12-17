@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeBalancedCollision",
+ "source": "1a64c8418c3cbc1c51935e501aafd2752937c0323ed6791ca0f8f36805c35f73",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "efdab60f34f712c24595d9ae7c359b087737952acfa40df6bf07f068a43a52e7",
+ "seconds": 1.82,
+ "imports": [
+  "PHI1Paper.TreePairGramSource"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.AtlasJoin",
+ "source": "dfba07af1f9eead1d2a7da288c2c99a6b315bf932287a132c66b6e708d587331",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "36e271ef28fbcbdbd7b41c5412235026009614611582bf5a61f33db0d422e511",
+ "seconds": 174.48,
+ "imports": [
+  "PHI1Paper.AtlasLegs"
+ ]
+}

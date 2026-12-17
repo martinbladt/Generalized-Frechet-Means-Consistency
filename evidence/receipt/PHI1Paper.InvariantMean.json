@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.InvariantMean",
+ "source": "2c44243019d5aec4f58da861e6a8d9bd2987898d1a10bb27d46c63a79b6060bd",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "17fd4acc4e90e354e034cffe815b0ccc735e3a199212c22f63208f9826477243",
+ "seconds": 2.39,
+ "imports": [
+  "PHI1Paper.GridTheorems"
+ ]
+}

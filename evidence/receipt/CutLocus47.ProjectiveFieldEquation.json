@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveFieldEquation",
+ "source": "47a707853aa81de2cf9a42f270a326d5f36257630b1bd2295b96d6d3a8a3f45c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a25d31699a7a54f4f2ca3c0e2985b80390c0c1d905bae3a189485f7bafac3cac",
+ "seconds": 40.93,
+ "imports": [
+  "CutLocus47.ProjectiveVariation"
+ ]
+}

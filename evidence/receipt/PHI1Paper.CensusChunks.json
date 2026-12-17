@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CensusChunks",
+ "source": "2bcfa358dc3c192ac75be49b54055486ef64768f392b3defae3b662bbf8ae3eb",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1846325a118ecd9011532fe49444e3d55815ff5aa92dea61a258a519050fcd7e",
+ "seconds": 3.79,
+ "imports": [
+  "PHI1Paper.CensusCodes"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "Lee.SymmetricPairs",
+ "source": "50fa960501798d9b782c15341c3a8857d3a51d6df69a5f0f3c4854e4e512a05d",
+ "code": 0,
+ "log": "a1399f70d2991dd0b26df39a9f1cea8037bfe74fdb2ccef42d87d12fadf39476",
+ "olean": "c2fe0c9a436e3f33ca07d6a1b78185cf58e9df306348107bbb9ee71d14a272bf",
+ "seconds": 27.51,
+ "imports": [
+  "Lee.Constructive.ChoiceBoundary"
+ ]
+}

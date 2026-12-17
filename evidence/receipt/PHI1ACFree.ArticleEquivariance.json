@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.ArticleEquivariance",
+ "source": "cc6da468e7110e11900bbe62b3400f1502296a791ff9abf8fb2c44cc5af2b3ee",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "76ddbceac65971de1e67f58b20dcfcbefb0f300e9e83a2c64839447e866e4bfe",
+ "seconds": 1.7,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutExtendedEquivariance"
+ ]
+}

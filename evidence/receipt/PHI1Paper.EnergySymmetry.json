@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EnergySymmetry",
+ "source": "7b712fad1d25e988760bd2a40362b8aba3095ed2a93f9c9c0c03a3aac8f3a3e6",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "80e5ffc6a4c500684a3934877120464918cf5fc1c5bcd3fcb8632e37a3021708",
+ "seconds": 169.82,
+ "imports": [
+  "PHI1Paper.EnergyTransport"
+ ]
+}

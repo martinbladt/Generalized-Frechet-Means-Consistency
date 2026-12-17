@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RadialPacking",
+ "source": "adf74a19b060fccfc346f936958fb9639eeeeee6e9280ea5e65fd3e34c1e9137",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fb6fe5ecbbc7d06f54fe93d81aa95f84ba4cdca216180d3d90a3a10ec7a0b2ea",
+ "seconds": 2.51,
+ "imports": [
+  "PHI1Paper.TangentClosed"
+ ]
+}

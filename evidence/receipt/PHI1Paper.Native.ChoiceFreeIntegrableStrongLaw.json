@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeIntegrableStrongLaw",
+ "source": "4cbc4dcc15c6476b1dadceca4970602e23eb8ca1e406fccf7547adee6b1dd782",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "48613fe2dd9b8faa8a128999ebe9e439f17aaf0e9582f37c3c5d4c5507b1b273",
+ "seconds": 2.16,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeAlmostSureTruncation",
+  "PHI1Paper.Native.ChoiceFreeIndependentIntegrableProducts",
+  "PHI1Paper.Native.ChoiceFreeIntegrableChebyshev",
+  "PHI1Paper.Native.ChoiceFreeIntegrableSampleMoments"
+ ]
+}

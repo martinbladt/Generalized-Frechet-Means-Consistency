@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.PolarBounded",
+ "source": "b5e350424cb5f23c9a053c1829f4b81d0a9dee0434ada0216d6a45157b95f845",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6c6e9a2322d203162dc235427ba4e596b7cc9881576a87674f9d5e7b1798b714",
+ "seconds": 76.28,
+ "imports": [
+  "PHI1Paper.PolarDistribution",
+  "PHI1Paper.RelationalMeasure"
+ ]
+}

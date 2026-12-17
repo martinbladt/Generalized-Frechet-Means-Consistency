@@ -1,0 +1,16 @@
+{
+ "module": "PHI1Paper.Audits.DeltaGerm9",
+ "source": "b76a888d3c5e7adbe7a0daef2c2a14bbcfaf265432177defca1760ea7e1b4fa7",
+ "code": 0,
+ "log": "657bfe0230986f1e7956c4e317b6fdbfd015d25ad69d0d8ea3a14ff4381e1284",
+ "olean": "1c30139f8f83a8ecbc2451b9e9572a0dc9cd26c22f2e76a44a58a6e3ddd1580f",
+ "seconds": 2.97,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.GeodesicGerms",
+  "PHI1Paper.GermExchange",
+  "PHI1Paper.HomogeneousMeans",
+  "PHI1Paper.SignedGeodesics",
+  "PHI1Paper.SymmetricGerms"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.CompactSeparation",
+ "source": "51477d92d1aaab11d144604aa10eff5c3c2c471597ed30cfeccc248f2ce6b561",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ede8a4e5ced09acccbf1deb3c0f8e57bc55a060d514c30ce5a8d35c667d7344e",
+ "seconds": 1.94,
+ "imports": [
+  "PHI1ACFree.CompactArgminCompactness",
+  "PHI1Paper.ExtendedBounds",
+  "PHI1Paper.LossFamilySeparation",
+  "PHI1Paper.ObjectiveTopology"
+ ]
+}

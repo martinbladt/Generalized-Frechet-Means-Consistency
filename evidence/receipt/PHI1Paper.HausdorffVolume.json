@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.HausdorffVolume",
+ "source": "de23924628da7479c0339967a76d6ea5b20964b15e37e15d836854af444feec5",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2c2339d0109c6f3f1ce8a261fce09f140fb1ce5ee06583dfe4c0f9a12155a7f7",
+ "seconds": 2.2,
+ "imports": [
+  "PHI1Paper.MetricSymmetry",
+  "PHI1Paper.ProperSupportCore"
+ ]
+}

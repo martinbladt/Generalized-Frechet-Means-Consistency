@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.NativeGramLinearAction",
+ "source": "2a2e6ca3b2011cd040342debac6f5460da7f16e6299f23af3399b1c7da742a17",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "401e7ade4faf87807b4375621bc6ab8771edb3cfe1a4e8694cac129f91f2bbab",
+ "seconds": 2.08,
+ "imports": [
+  "PHI1ACFree.CutQuotientMetric",
+  "PHI1Paper.FiniteOrthogonalCongruence"
+ ]
+}

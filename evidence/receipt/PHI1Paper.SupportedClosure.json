@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.SupportedClosure",
+ "source": "baaf6e91311593824a754c51aa7564136c6ef84e2ccf8491254a78287f99f6f0",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "776fc8c4d1ee5d769ef59749126e31ec3a6a42c4cf7a103426a51b1a7c4d2d74",
+ "seconds": 1.53,
+ "imports": [
+  "PHI1Paper.TreeAlternatingClassification",
+  "PHI1Paper.TreeExactGroupRealization",
+  "PHI1Paper.WordParity"
+ ]
+}

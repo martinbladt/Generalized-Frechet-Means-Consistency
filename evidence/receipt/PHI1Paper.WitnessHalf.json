@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.WitnessHalf",
+ "source": "c92486486a5bd506bbce35cdc4218a056c9ef655222364e68f7333a79303b329",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8128d06a4851f01f620b3cb5f18f70a5d5687ea791995b9d6f7ebb356309d283",
+ "seconds": 8.0,
+ "imports": [
+  "PHI1Paper.FourFromData"
+ ]
+}

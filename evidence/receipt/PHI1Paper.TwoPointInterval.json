@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.TwoPointInterval",
+ "source": "cf6ef3a3479a9b35f41db5897aecec79533934e5c2c9e7e1adc99cd209e5cb2c",
+ "code": 0,
+ "log": "d4bb6fda0b519f89594a8f75a5e5c84e93a62cb3f1caa5ba32bb86b39a86dc82",
+ "olean": "3a76ab04fe2b0298caedd708365272ed04a001283ad32aa1addbcf1a8cef6527",
+ "seconds": 2.18,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutPowerLoss",
+  "PHI1Paper.BorelSingleton",
+  "PHI1Paper.Native.ChoiceFreeCutFiniteAtomicIntegral"
+ ]
+}

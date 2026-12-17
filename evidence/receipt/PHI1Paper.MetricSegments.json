@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.MetricSegments",
+ "source": "15f10358947d88cb65b51b4d366fbd8a6e969e0b6f0a78d16e4a6a6736141790",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "c22100b639032065e7c2b174eb6d01a9cdbfb2d501cf1906c3a194c4ba8fad96",
+ "seconds": 4.42,
+ "imports": [
+  "PHI1Paper.CanonicalTracks",
+  "PHI1Paper.MeanFunction"
+ ]
+}

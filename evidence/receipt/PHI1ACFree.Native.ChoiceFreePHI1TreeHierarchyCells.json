@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreePHI1TreeHierarchyCells",
+ "source": "dec8155a26560dc60ea334234ed0cca9e376e2fa612a4d0a94dae964b465d6e5",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "89c7c0dfaff785712c47b51fe6e25c59485a758d64199a7ee88d7aa20b49f668",
+ "seconds": 4.01,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeClusterRays",
+  "PHI1ACFree.Native.ChoiceFreeSimpleIntegralBounds"
+ ]
+}

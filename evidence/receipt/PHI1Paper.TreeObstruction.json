@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeObstruction",
+ "source": "3c057001a513a991dbacbf33a5e8c9f9862bab0eacdeb29ab2bc0dd5d6446bf6",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "32b5e12109842baa22d36c893d83884055918491ecc15059d0e2295ea6d04a9a",
+ "seconds": 2.36,
+ "imports": [
+  "PHI1Paper.TreeTripods"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.RadialConsistency",
+ "source": "af8f7b0eb3e7bdbbe448db2dfbe2b4e74d41037ee5821df55f4caec8b8cda2ce",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7ee7333b3e05b938f7781defc744f16a8c897f4d846d1a68b05f0895b3c4bfd6",
+ "seconds": 2.76,
+ "imports": [
+  "PHI1Paper.GlobalArgminConsistency",
+  "PHI1Paper.Population",
+  "PHI1Paper.RadialCompactLaw"
+ ]
+}

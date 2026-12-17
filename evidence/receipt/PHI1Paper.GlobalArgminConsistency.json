@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.GlobalArgminConsistency",
+ "source": "eb1367472e81221fe0d9c661783b7079346001c4b501735201d6b85f8e444904",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "18dbe43c03f2859c7bbb5a1d5db061af473ddaebb4b1cb12108d1d7bdf39a6c3",
+ "seconds": 1.93,
+ "imports": [
+  "PHI1Paper.CompactLocalization"
+ ]
+}

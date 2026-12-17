@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.TreeCutDecomposition",
+ "source": "55f30495c98dcfccdd5cd8d4ec3d209484ce0ffb59b1c2a8170183b67f060bcf",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "36e7af7827e1c2e34c344a46f49fb8a7d126c9d56f54cc76e79ecd097ef4d9da",
+ "seconds": 1.98,
+ "imports": [
+  "PHI1ACFree.SourceCellBridge",
+  "PHI1Paper.TreeClusterCount",
+  "PHI1Paper.TreeConvexity"
+ ]
+}

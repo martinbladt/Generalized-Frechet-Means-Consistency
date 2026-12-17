@@ -1,0 +1,15 @@
+{
+ "module": "PHI1Paper.TwoPointScaleInvariance",
+ "source": "51ed7f49eb148e475cb922967e9c94796314889cae373ac77bf47b6b9d8d54fd",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3832b3fc9380d0aad2f9223bc54ac904a1d20ab04e356d399ba610a8e836b7b8",
+ "seconds": 3.94,
+ "imports": [
+  "PHI1Paper.AdmissibleLoss",
+  "PHI1Paper.Native.ChoiceFreeCutNonnegativePower",
+  "PHI1Paper.Native.ChoiceFreeCutScalePower",
+  "PHI1Paper.RightSecantExtremum",
+  "PHI1Paper.TwoPointInterval"
+ ]
+}

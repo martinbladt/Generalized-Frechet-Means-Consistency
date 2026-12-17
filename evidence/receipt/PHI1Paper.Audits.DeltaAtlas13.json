@@ -1,0 +1,16 @@
+{
+ "module": "PHI1Paper.Audits.DeltaAtlas13",
+ "source": "9410551aa3caf5ff35272ece2c1ce4f321d5982503e68de3bd7d6ed84004abfc",
+ "code": 0,
+ "log": "2c028fd8dbf6de880cd9a6167dcc5e0abb41af8d58822165733deb6698c1a2e7",
+ "olean": "6b9daa68474d2b076e4e6cb040de6c731d4cfc17c3af0e0c39dc24ffb7908985",
+ "seconds": 12.2,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.OrthoChange",
+  "PHI1Paper.OrthoFrame",
+  "PHI1Paper.RawChange",
+  "PHI1Paper.RawReflection",
+  "PHI1Paper.RawTensor"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutTopology",
+ "source": "43009ebb41d793e32b5ab2092277eea4c66baf4c2d31977c95a5cee750f1898b",
+ "code": 0,
+ "log": "2f923f428f822ef06228ef4186a221c5f266e10af27a44c00d0cc6918e4fe177",
+ "olean": "8dc95f303c02eb2bd172247a0ed8d2c2b1160036239bc937fe2430bd3a1866ca",
+ "seconds": 1.35,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutDistance"
+ ]
+}

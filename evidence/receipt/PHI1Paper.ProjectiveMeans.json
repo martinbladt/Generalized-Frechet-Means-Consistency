@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ProjectiveMeans",
+ "source": "1c018ea3b81be275945b5bad7e8b9e4ca13f20b96be26f657da0189c88e2285c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "56ef9b9b3a29861efd5e07ae06f4923dfb904a837c3492847e7528bfe0a6a1ad",
+ "seconds": 2.46,
+ "imports": [
+  "PHI1Paper.PositiveExchange",
+  "PHI1Paper.ProjectiveDistance"
+ ]
+}

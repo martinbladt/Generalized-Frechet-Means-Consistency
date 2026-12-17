@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeSourceProperness",
+ "source": "d90d10814bdb8182b53a1c90c9616b471ff948a563b9becd4a3fbe6c786caa59",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "13fbfda6189e91d6ae5a8a4bea8ce505c299b4d3e2521baee063ef90a65423c3",
+ "seconds": 2.34,
+ "imports": [
+  "PHI1Paper.SourceEntryContinuity",
+  "PHI1Paper.TreeSourceCompactness"
+ ]
+}

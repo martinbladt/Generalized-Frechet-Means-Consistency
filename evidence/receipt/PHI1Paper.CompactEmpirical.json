@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.CompactEmpirical",
+ "source": "0f8a48f968c92b391591a97e149f096e6330119b3030aa0e52aeac6a9d9280c4",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0bb7c423d05f839fb34ce8f7fd4d882d48133402be5abdb202f8cf97c27d4328",
+ "seconds": 1.88,
+ "imports": [
+  "PHI1Paper.CenteredRadial",
+  "PHI1Paper.EmpiricalCoercivity",
+  "PHI1Paper.UniformLocalization"
+ ]
+}

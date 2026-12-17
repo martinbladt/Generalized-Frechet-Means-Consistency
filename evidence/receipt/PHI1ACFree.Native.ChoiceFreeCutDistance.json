@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutDistance",
+ "source": "4b668c801c46418a46a777c289229678143934768287a7aced51941b381e6e73",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "b493e42dd45868efad248005598e1c208d5a2731141093724e158b696de2f7e6",
+ "seconds": 3.05,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutLattice"
+ ]
+}

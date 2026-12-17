@@ -1,0 +1,6 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/ClusterDrops.lean:243:33: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/ClusterDrops.lean:243:33: warning: 'congr 1' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

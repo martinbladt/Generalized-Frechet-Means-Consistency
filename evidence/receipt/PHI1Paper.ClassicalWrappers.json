@@ -1,0 +1,30 @@
+{
+ "module": "PHI1Paper.ClassicalWrappers",
+ "source": "6c084f57b3434485ae12541901d80f1f6ecdb6f1cddbfb808ee81576e133203f",
+ "code": 0,
+ "log": "473d504f599015b42d06a20b16ac80088edd10928e9bedd2a6e3a9d46845daad",
+ "olean": "b14a6b4189ede050f518cf63d65ba74bd2172e8f2e7a362d4dc4afaf6f718550",
+ "seconds": 0.87,
+ "imports": [
+  "PHI1Paper.ArgminTheorem",
+  "PHI1Paper.ArticleCompactFamilies",
+  "PHI1Paper.CenteredHausdorff",
+  "PHI1Paper.CenteredVaryingLosses",
+  "PHI1Paper.ChebyshevLimit",
+  "PHI1Paper.ClassicalChoice",
+  "PHI1Paper.ClassicalizeCmd",
+  "PHI1Paper.EnvelopeArzelaAscoli",
+  "PHI1Paper.FixedHausdorff",
+  "PHI1Paper.GrowthAppendix",
+  "PHI1Paper.LengthConverse",
+  "PHI1Paper.MeanFunction",
+  "PHI1Paper.MetricSymmetry",
+  "PHI1Paper.OrdinaryVaryingLosses",
+  "PHI1Paper.Population",
+  "PHI1Paper.TwoPointPowerInterval",
+  "PHI1Paper.TwoPointScaleInvariance",
+  "PHI1Paper.UniformErrorSuprema",
+  "PHI1Paper.UniformHausdorff",
+  "PHI1Paper.UniformLocalization"
+ ]
+}

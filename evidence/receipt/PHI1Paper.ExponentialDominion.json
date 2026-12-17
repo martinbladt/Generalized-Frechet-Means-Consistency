@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ExponentialDominion",
+ "source": "5c16412f17174ae26aef1ff7974de74f41aee66eb3bba251e66e6cd5778edab0",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "16cb11dc145c653cf4eaebe6ea4b4abf2fee28f08b9475619bd4d4ec8d80f941",
+ "seconds": 5.55,
+ "imports": [
+  "PHI1Paper.GrowthCharacteristic",
+  "PHI1Paper.IntervalScalarCalculus"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.TwoPointMeanInterval",
+ "source": "42bbbf1c080d8b0a8f5d44cf6f1cce3dc20c3082cc55525f659527a7801f1168",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "deed2757882330d1e130ec52074f9ae02d213bda2d937d1699a3a25fe0f9b925",
+ "seconds": 4.1,
+ "imports": [
+  "PHI1ACFree.CompactArgminCompactness",
+  "PHI1Paper.CutIntervalCompactness",
+  "PHI1Paper.TwoPointGeodesic"
+ ]
+}

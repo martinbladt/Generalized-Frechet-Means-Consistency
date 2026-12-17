@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.OrthoFrame",
+ "source": "095424e0c5b1186886653f5a31187542c8fb960d43dd5446dcb967ed9cd944c0",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "bdbdfbe1df4aa9fe29d93023ec39a44b9324cab33da139743f54b29fe894a8c3",
+ "seconds": 14.64,
+ "imports": [
+  "PHI1Paper.AtlasArticle"
+ ]
+}

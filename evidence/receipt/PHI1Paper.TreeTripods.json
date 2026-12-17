@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeTripods",
+ "source": "a5a2c6e7ad19375e48c4eb21ed6257d02b823dc230bed1f5ded5a004485ebf12",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "cf9a197ccaf75ec239552bb4f501673a9913d7a50fe01ae7cce2f90f73ab4d37",
+ "seconds": 2.16,
+ "imports": [
+  "PHI1Paper.TreeTripodSteps"
+ ]
+}

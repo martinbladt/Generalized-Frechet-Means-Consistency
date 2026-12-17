@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeExpTaylorOrder",
+ "source": "9383c2fa795eab7441b1dca08acae1011f33fb32c79930093d7f59473109c6d7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8c312ff86a0ac5f19c6463c861c2d270475e059c9eac0a74499d72a2da6252a1",
+ "seconds": 2.5,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutExponential",
+  "PHI1ACFree.Native.ChoiceFreeExpTaylorAddition"
+ ]
+}

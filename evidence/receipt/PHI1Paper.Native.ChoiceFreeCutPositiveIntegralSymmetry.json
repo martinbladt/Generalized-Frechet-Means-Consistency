@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutPositiveIntegralSymmetry",
+ "source": "c7d6ea7ba591d64ef0138e2d61eabf81455da776901d77d24fdc1af8ac248241",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0c2bf5f3df51ce5a0c790485c88b64789b888bac403476d5dc50fd18dcb4feb3",
+ "seconds": 3.45,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutMetricExchange",
+  "PHI1Paper.Native.ChoiceFreeCutSymmetric"
+ ]
+}

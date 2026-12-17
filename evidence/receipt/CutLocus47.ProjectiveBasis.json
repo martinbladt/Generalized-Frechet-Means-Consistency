@@ -1,0 +1,12 @@
+{
+ "module": "CutLocus47.ProjectiveBasis",
+ "source": "8811bc4749a754ce688f9e548cf19a889e5de550eef4348067c36ad939703f01",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "cfa8aaff1cff08ae33ff9892556d945b7a519755d4eb118df699833b46dad732",
+ "seconds": 2.66,
+ "imports": [
+  "CutLocus47.ProjectiveReal",
+  "CutLocus47.ProjectiveTangent"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FourGauge",
+ "source": "c7411493cc8f4cc4240bf1e21a150e625394e82583b05c036b8c32ade43fe149",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "39be84541ca45a467a693689e4109903360b0da791ccdf8c691fc8e41ada079a",
+ "seconds": 4.45,
+ "imports": [
+  "PHI1Paper.FourAffine"
+ ]
+}

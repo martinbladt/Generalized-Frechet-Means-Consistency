@@ -1,0 +1,24 @@
+{
+ "module": "PHI1Paper.Audits.DeltaEnergy11",
+ "source": "41532405fece2189484ffd8ef6036708f2dde1f803e5c0fd6f1f8acf6033e6e9",
+ "code": 0,
+ "log": "25d1230f494a8fbaa479fe2558cb10438293e141f7ae30d5e38c75b0744ec462",
+ "olean": "1b42cce7bc425e0f874480d5b4105f8d75eb1ed6c01258e20f16b5cd2f2abcef",
+ "seconds": 66.11,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.EnergyBase",
+  "PHI1Paper.EnergyChord",
+  "PHI1Paper.EnergyGeometry",
+  "PHI1Paper.EnergyHausdorff",
+  "PHI1Paper.EnergyIntegral",
+  "PHI1Paper.EnergyLength",
+  "PHI1Paper.EnergyModel",
+  "PHI1Paper.EnergyPathMetric",
+  "PHI1Paper.EnergyRiemannian",
+  "PHI1Paper.EnergySymmetry",
+  "PHI1Paper.EnergyTensor",
+  "PHI1Paper.EnergyTopology",
+  "PHI1Paper.EnergyTransport"
+ ]
+}

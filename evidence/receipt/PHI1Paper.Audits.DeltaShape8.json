@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.Audits.DeltaShape8",
+ "source": "1e1b8d7f8744a3257b729ca4510c863ac670eb22830c6fb43a3724bebff387a0",
+ "code": 0,
+ "log": "ef4cdfea4447037368b4a294ba5329c73ddb5ee4a8fbe22755ad41a709b5bac6",
+ "olean": "fdff82e63a88ba1747a47fe27734407df2b9de0c896f9a96c8d9608edf711878",
+ "seconds": 2.27,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.CyclicApex",
+  "PHI1Paper.CyclicLift",
+  "PHI1Paper.CyclicTurn"
+ ]
+}

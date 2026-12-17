@@ -1,0 +1,10 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/GlobalPairFormulas.lean:18:30: warning: Variable name `em` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/GlobalPairFormulas.lean:107:37: warning: Variable name `em` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

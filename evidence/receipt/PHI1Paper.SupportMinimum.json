@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.SupportMinimum",
+ "source": "d042dae41b3fd8b9a16461de0fd513a60e498d265d470d69036b0c3ed9a3bea1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8be66255474c108433425c8bf51dd706d8029fce84b844410a700f329596af28",
+ "seconds": 1.66,
+ "imports": [
+  "PHI1Paper.FourSupport",
+  "PHI1Paper.SupportedDimension"
+ ]
+}

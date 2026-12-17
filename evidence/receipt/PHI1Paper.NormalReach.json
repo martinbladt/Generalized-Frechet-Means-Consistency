@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.NormalReach",
+ "source": "f8f551260a567a0f1702a1f4c5a10f71ab88cf47d5ff04085b7b939b9ff7a8fa",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "5906a914f614c84ddbd99b7f725bba507b773a2e6253e6d22b75094fff58e29d",
+ "seconds": 4.1,
+ "imports": [
+  "PHI1Paper.NormalData"
+ ]
+}

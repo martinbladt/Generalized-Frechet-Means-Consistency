@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutPowerLoss",
+ "source": "dc605f929a3446981ab8921819c455ea3e25272491ad2a0f68f65ce9feb658a4",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7ca3b08d2b67196ffbd12d10545470314d4cd62ff6de027e910e1382598ea127",
+ "seconds": 4.08,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeExpTaylorOrder"
+ ]
+}

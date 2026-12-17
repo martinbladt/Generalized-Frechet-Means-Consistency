@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.GridTheorems",
+ "source": "d4a44b5f084f734ccdeadd12ffab3b0f41fd66167a988a6c58f5acad435aac33",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "b5206b5bb2eb0e15c0c199175cdedaf1569127c12a2fe0ebe0089dd0cfe08d20",
+ "seconds": 2.09,
+ "imports": [
+  "PHI1Paper.GridVolume",
+  "PHI1Paper.Native.Geometry.ChoiceFreeCutRationalGrid"
+ ]
+}

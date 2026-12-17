@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.BridgeMeasure",
+ "source": "70c5a17b08bb61bfe53d82edb76598b8fd2ce69c62eda237ec790d1f4245ca81",
+ "code": 0,
+ "log": "5389d3fdd3e228d7979851492b996d3286c4be310d9026a947ff5f30796be010",
+ "olean": "066f6b5a070c84de077a9f0b000a21f348c5e107af2213069cbae36ebcaaa425",
+ "seconds": 1.79,
+ "imports": [
+  "PHI1Paper.BridgeReal",
+  "PHI1Paper.FiniteIntegralCore"
+ ]
+}

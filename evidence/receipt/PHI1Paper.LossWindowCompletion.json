@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.LossWindowCompletion",
+ "source": "177d119329a469a580944937136f2636afbaa19a78f967763e7976aee28af9e9",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3508297664923b8e01756ab7adcc2c8396f2b04ca3c8605912ec1a1c6e831f3d",
+ "seconds": 1.85,
+ "imports": [
+  "PHI1Paper.CenteredVaryingLosses",
+  "PHI1Paper.EnvelopeFiniteNets"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CompactNullSupport",
+ "source": "2655cc05539365a400322267438d517b1e4af1cdc4aaeedeb3d2d865824afc6d",
+ "code": 0,
+ "log": "5d659aee76a7637a78d5ad5363c1416d4772dff6f595ca417a19776e7f890916",
+ "olean": "f651bf2a1d3454d3d69e7213d1322244338145f43f0ffeef39081cbdd5feff91",
+ "seconds": 1.57,
+ "imports": [
+  "PHI1ACFree.CompactArgminCompactness",
+  "PHI1Paper.MeasureExhaustion"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.IntervalScalarCalculus",
+ "source": "d304fd9a965d952c333c5cb0c8d57d990392751583e39d342cb78b7f89385c91",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fdf901f6831a813c603be74977519355bfa2fdca908075681c76250daf351e9f",
+ "seconds": 3.78,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeSummableBounds",
+  "PHI1Paper.ExponentialDerivative",
+  "PHI1Paper.Native.ChoiceFreeCutScaleBalance"
+ ]
+}

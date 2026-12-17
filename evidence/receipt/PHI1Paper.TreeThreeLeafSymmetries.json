@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeThreeLeafSymmetries",
+ "source": "f436c68f9aa8dab6fe0fa3df3208730ce3a1715e6c36a66e39267a4338b7277a",
+ "code": 0,
+ "log": "a33bb5119af9cf4b7216341669c8e250a91a6657e732bacb8cf37c78f9cd989c",
+ "olean": "a955f6f1493ed90797caa36b54430a99784b72b4a3771dd9c77d7a9d1f4f3230",
+ "seconds": 3.09,
+ "imports": [
+  "PHI1Paper.FiniteThreeGram",
+  "PHI1Paper.TreeThreeLeafSource"
+ ]
+}

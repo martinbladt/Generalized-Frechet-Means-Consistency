@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.CurveBisectors",
+ "source": "aed468b49d164abaf100f76d3295161f43e1449d9769d4df5825bf9b9463d1ea",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "b0bab3c77485fbe9004b0af8b876c9f9e2fbb9ab60d586c8bc560a57e3c69bf5",
+ "seconds": 2.44,
+ "imports": [
+  "PHI1Paper.GaussCharts",
+  "PHI1Paper.GlobalOuterNull",
+  "PHI1Paper.GridTheorems"
+ ]
+}

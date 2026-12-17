@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.UniformAlgebraicTrees",
+ "source": "52b1d89f642b362df1a879a71dce89a9b7f9d656f405242e98bb0d88f78083db",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1111bb1e420a0d24739b936f808acb66618d5464261593afd77a5017cab85e78",
+ "seconds": 2.21,
+ "imports": [
+  "PHI1Paper.AlgebraicArrays",
+  "PHI1Paper.TranspositionReduction"
+ ]
+}

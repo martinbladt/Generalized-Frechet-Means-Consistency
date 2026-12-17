@@ -1,0 +1,12 @@
+{
+ "module": "CutLocus47.ProjectiveConcrete",
+ "source": "edadfb6c2fcec0c569ca2b670e42bce653e31cf63b2b89e2a90322dbb84a3e56",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "83e2248d4dc7406383108e4bc4628aebe25f6c5780083698876641659d769006",
+ "seconds": 1.78,
+ "imports": [
+  "CutLocus47.ProjectiveMaps",
+  "CutLocus47.ProjectiveReal"
+ ]
+}

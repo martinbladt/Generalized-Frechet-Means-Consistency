@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.UltrametricHierarchy",
+ "source": "782c52d2c688d47be1f1426312c186b0b38e21a5f9b02455b5004cf824802890",
+ "code": 0,
+ "log": "f77f09f1ad841b4e66239e424ecb5a1e8304557e6541d239cc874906ef131bdd",
+ "olean": "e669f3d6cd772647ca55a0f4aecc3a24990498ec6cd7ed297c07889bbff30728",
+ "seconds": 1.97,
+ "imports": [
+  "PHI1ACFree.ClusterDrops"
+ ]
+}

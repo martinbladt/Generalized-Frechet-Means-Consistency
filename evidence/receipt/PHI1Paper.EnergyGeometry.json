@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.EnergyGeometry",
+ "source": "dd4989e35c7c204f76d4297342b8bf28dd7867cea4f322f6b3c33422794a4d21",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ec5a0c58a5b4f4930c6f4ec8e4547195a96f545ae742ff69e0b3c152e9cfa571",
+ "seconds": 21.15,
+ "imports": [
+  "PHI1Paper.EnergyChord",
+  "PHI1Paper.EnergyTensor"
+ ]
+}

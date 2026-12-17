@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.WordParity",
+ "source": "449f61dbd078d9da6d5a1e70f5ca770164df436c695a6a7230119a06222d4ad3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "5e5b74e4fa1856528f322b5262b14c5e3395b261710d2637ae4eba73d11e24c2",
+ "seconds": 1.44,
+ "imports": [
+  "PHI1Paper.FiniteEvenPermutations",
+  "PHI1Paper.TreePairIncidence"
+ ]
+}

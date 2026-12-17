@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeGramCollisionCriterion",
+ "source": "9a94c73f3c2f3ce407cc94dc9affce90f884a5d74626090836c43064da1a663c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1a4be918bfa29539bd6e3ec9bb1b59d445d98f3ac9502e03b2d213686a7cc0e6",
+ "seconds": 1.88,
+ "imports": [
+  "PHI1Paper.GeneralTreeGram",
+  "PHI1Paper.ProjectiveCoefficientRealization"
+ ]
+}

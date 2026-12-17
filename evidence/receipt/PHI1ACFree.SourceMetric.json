@@ -1,0 +1,13 @@
+{
+ "module": "PHI1ACFree.SourceMetric",
+ "source": "48d889f61e03b7206df80aef6fde2b12a44cbf2e66a814127ecd4a688adc67be",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "240026e8a3942721bbf32b7aed9ae5e568daec80263c9fa4d6fd6d63f777b863",
+ "seconds": 4.25,
+ "imports": [
+  "PHI1ACFree.CompressedClusterFactor",
+  "PHI1ACFree.CutEuclideanGram",
+  "PHI1ACFree.SourceCentering"
+ ]
+}

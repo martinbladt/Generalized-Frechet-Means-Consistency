@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutMonotoneMeasurableRays",
+ "source": "f73faff4a561f91d2aa660efcac3956a1da0554853cf790037e2624f1a2504b3",
+ "code": 0,
+ "log": "8c25f2b3340cf07156792e8451f0c5a6ba6f9bbf19e93ac719fffc6b0a690c1c",
+ "olean": "5d10bed4eddf3c5fdf9bebea1a806f1c2aa7d982ed26073e2389ad5212c5a7c7",
+ "seconds": 1.75,
+ "imports": [
+  "PHI1Paper.CutSupremum",
+  "PHI1Paper.Native.ChoiceFreeCutFiniteMeasureRadialAdapter"
+ ]
+}

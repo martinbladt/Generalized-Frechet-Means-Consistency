@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.BridgeDiametro",
+ "source": "d7bb9513af54e3b6bc38df072436aaca3d7f8f1ebb42b93c6198ea1298b8ce2f",
+ "code": 0,
+ "log": "0efaba4746faed787815e9d1d5362ce3b8bdb7c5d7eed7c9855f4209289c15dc",
+ "olean": "1efd1989aa22e2bb67cdf4bded7fb63650f6ccf32ccb5f02b400d9a41610614d",
+ "seconds": 1.2,
+ "imports": [
+  "PHI1Paper.BridgeMetric"
+ ]
+}

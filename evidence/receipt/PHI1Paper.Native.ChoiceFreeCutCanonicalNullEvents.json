@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutCanonicalNullEvents",
+ "source": "4d31c781df6880e95b8e75a57958faa7b63754c91f1632db1d22fbd723e26ff3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1368d4c1699d0dc85c80348bbf35598417b19cf27632aca43ec68234be5e9b1e",
+ "seconds": 1.17,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutMeasurePiLambda"
+ ]
+}

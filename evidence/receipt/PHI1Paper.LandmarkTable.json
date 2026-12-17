@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LandmarkTable",
+ "source": "cc50fabaec84f34f400f55212be259492bd05987b2f884f99763a2dc80d70552",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d5906441c346d802a655ee43e2dfe8c524777134b2f72a7c2ae48c843cd742b4",
+ "seconds": 4.1,
+ "imports": [
+  "PHI1Paper.PermutationCount"
+ ]
+}

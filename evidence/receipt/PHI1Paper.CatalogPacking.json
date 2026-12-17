@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CatalogPacking",
+ "source": "7c2b714e2999fad5cf3566947adaf680b5ac26b5566db0be9f508838905fbf6d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "dbc4217457c45182582c65ca971e7b3efad43e37e96611aed91c027daafb10b9",
+ "seconds": 2.19,
+ "imports": [
+  "PHI1Paper.CatalogGrid"
+ ]
+}

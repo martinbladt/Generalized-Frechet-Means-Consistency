@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.GridVolume",
+ "source": "f932086b523c6bfd28d512057a98ca5301de93245ef3291cde1d95283c94ac3e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0698a1b59bc1bfb8f7961effd0d9c5e8c66af5b97bc22a3ad8342e425cc5c8b9",
+ "seconds": 2.43,
+ "imports": [
+  "PHI1Paper.FinitePacking",
+  "PHI1Paper.Native.Geometry.ChoiceFreeCutRationalGrid"
+ ]
+}

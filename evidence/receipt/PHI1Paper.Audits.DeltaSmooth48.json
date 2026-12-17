@@ -1,0 +1,24 @@
+{
+ "module": "PHI1Paper.Audits.DeltaSmooth48",
+ "source": "8704d976b83616cb213f24665b7dfbaaa089127a191f5d3a6332318d139dc319",
+ "code": 0,
+ "log": "9ce6bd613af9a62e83070258cffd100a06f850ec3293bdff62383fce702995b8",
+ "olean": "b29f3beab2c1352b2774f927766b42c038fa57be12e1ba487af895679ef59662",
+ "seconds": 12.96,
+ "imports": [
+  "CutLocus47.ProjectiveAffine",
+  "CutLocus47.ProjectiveAtlas",
+  "CutLocus47.ProjectiveBasis",
+  "CutLocus47.ProjectiveCalculus",
+  "CutLocus47.ProjectiveComponents",
+  "CutLocus47.ProjectiveConnection",
+  "CutLocus47.ProjectiveDerivative",
+  "CutLocus47.ProjectiveFields",
+  "CutLocus47.ProjectiveGeodesic",
+  "CutLocus47.ProjectiveManifold",
+  "CutLocus47.ProjectiveSmooth",
+  "CutLocus47.ProjectiveTangent",
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.ProjectiveManifolds"
+ ]
+}

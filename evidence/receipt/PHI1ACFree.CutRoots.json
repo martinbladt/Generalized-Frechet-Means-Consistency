@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.CutRoots",
+ "source": "981d50b83b095bf18cc43501df9c15871d1b5d64fa6b3eda8105caa3906391c6",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "140ac5f2cb52131d86d22eacaf9237a9a7e34271e5aa783f52e0fe107d366540",
+ "seconds": 0.97,
+ "imports": [
+  "PHI1ACFree.CutScalars",
+  "PHI1ACFree.Native.ChoiceFreeCutSqrt"
+ ]
+}

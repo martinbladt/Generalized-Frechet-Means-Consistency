@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeIntegrableSampleMoments",
+ "source": "c4920242938a8545ae4261b8d55bf7d9bd7016044a95322de2a2ab4306beced0",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "00e86ccfd7f618b0215d14a88e62c9770a6b021760c234f7a2dc223fde0efa8f",
+ "seconds": 1.76,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeSquareAverages",
+  "PHI1Paper.Native.ChoiceFreeTruncatedSecondMoment"
+ ]
+}

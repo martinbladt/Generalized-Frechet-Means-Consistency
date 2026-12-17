@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.Geometry.ChoiceFreeCutEuclidean",
+ "source": "2bc1a0620b70092ac4fcf3f911a169459a994a410edb834fe6fc8ef1717654b3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0b36a9c931b740d5911b2e67107abd9ba37ba7ba18c9137f4fcf19989622629b",
+ "seconds": 4.95,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutNorm",
+  "PhiMeans.Geometry.BisectorChoiceFree"
+ ]
+}

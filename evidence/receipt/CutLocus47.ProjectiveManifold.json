@@ -1,0 +1,12 @@
+{
+ "module": "CutLocus47.ProjectiveManifold",
+ "source": "9653d99e2406cb62216fd185d30f57eeab8c70050838268e898847edad8d5927",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "08d2dd065f24dd29eb8aad261e0039c7f8b7975cba0e255335a51f1dab0cbf86",
+ "seconds": 4.08,
+ "imports": [
+  "CutLocus47.ProjectiveConcrete",
+  "CutLocus47.ProjectiveGeodesic"
+ ]
+}

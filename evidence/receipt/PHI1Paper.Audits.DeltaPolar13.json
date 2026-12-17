@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.Audits.DeltaPolar13",
+ "source": "433526f781829b4c8891443b2f2608a927a8f65c22e18dfd02f2f43ec4bcb8b4",
+ "code": 0,
+ "log": "c98c0b2ed7d2c69f89d81747abfaceb0880731a923a02279a19de94c634f65dc",
+ "olean": "55480f80138220a2b5cd237f2c21a4920ec4beeb4694fdf1fce7e0c8f33bcc37",
+ "seconds": 60.87,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.PolarBounded",
+  "PHI1Paper.PolarProbability",
+  "PHI1Paper.PolarWeight"
+ ]
+}

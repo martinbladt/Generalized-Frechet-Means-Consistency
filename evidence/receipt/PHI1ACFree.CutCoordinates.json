@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.CutCoordinates",
+ "source": "3b21500b00dd890007b1788d3fd02f1c65f577abe494c32925a403fcf2184469",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6cb974f7eed69a48c7e694d2cb76efc58132831377c53bb82135eb4f0ce41c2d",
+ "seconds": 1.13,
+ "imports": [
+  "PHI1ACFree.CutRoots",
+  "PHI1ACFree.PSDCoordinates"
+ ]
+}

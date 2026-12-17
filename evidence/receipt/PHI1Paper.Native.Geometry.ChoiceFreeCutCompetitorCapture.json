@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.Native.Geometry.ChoiceFreeCutCompetitorCapture",
+ "source": "1d2cff1d1ea05d85eff02946ab74825bac35d94dbd5c2158329976e6b7d9daa5",
+ "code": 0,
+ "log": "3646dfd6ed1784f6d4f9a71a8815e9afd7320abf6e29a1bfec4d765215564c29",
+ "olean": "2d8db692fc92947db94aea5bf93ccb77bc50acec8d3950c32b0e7ddf7f8e7e56",
+ "seconds": 6.29,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutPowerRigidity",
+  "PHI1ACFree.Native.ChoiceFreeSummableBounds",
+  "PHI1ACFree.Native.ChoiceFreeUniformIntegral",
+  "PHI1Paper.Native.ChoiceFreeCutScaleBalance"
+ ]
+}

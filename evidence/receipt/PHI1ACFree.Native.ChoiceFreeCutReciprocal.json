@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutReciprocal",
+ "source": "a0c3c278622e678e50103f4bdc896e0b560c4a394ff052203663ce942feda5c4",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "39f7b19adaef9027909f75ff04ff1cdab9fdcabcc78c929c3c35c6f92de77892",
+ "seconds": 2.63,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutRing"
+ ]
+}

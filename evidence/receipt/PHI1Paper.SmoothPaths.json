@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.SmoothPaths",
+ "source": "f55fd97c2037b52059f459390aef5bd8cdc1375b8cd1226a00fcc3a1cfde0738",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d54e2e16cf6c592af6383ccb48f85c31629d57e6cdf0c82bf1f504bc1aa686f7",
+ "seconds": 33.89,
+ "imports": [
+  "PHI1Paper.GateArticle"
+ ]
+}

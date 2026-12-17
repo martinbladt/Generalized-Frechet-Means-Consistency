@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EssentialDomination",
+ "source": "06732fe7bf5dc0fe2efe22a38bf31dc99dfbaf757f04741dfa5bbf95709340fc",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9826aad1de09bf113abfd92caf77f00edb35aaec7f07ab7026c5ab1856c9e118",
+ "seconds": 3.19,
+ "imports": [
+  "PHI1Paper.RampLoss"
+ ]
+}

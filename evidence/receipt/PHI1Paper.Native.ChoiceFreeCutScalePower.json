@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutScalePower",
+ "source": "9f238751323dbd13c42935d4e58f10516a52576542eb8d3645646a547b54c31d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "17b9ac7ae151f8fe3e0199fa6c3d5ef9dbe2adcd0faee1067d43d84de0d4df68",
+ "seconds": 4.15,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutPowerLoss",
+  "PHI1Paper.Native.ChoiceFreeCutConvexBalance",
+  "PHI1Paper.Native.ChoiceFreeCutSecantRigidity"
+ ]
+}

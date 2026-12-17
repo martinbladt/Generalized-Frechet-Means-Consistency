@@ -1,0 +1,24 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/RayConverse.lean:95:42: warning: Private declaration `allocation12` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/RayConverse.lean:119:15: warning: Private declaration `allocation12` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/RayConverse.lean:276:8: warning: automatically included section variable(s) unused in theorem `_private.PHI1Paper.RayConverse.0.PhiMeans.ChoiceFree.PHI1.nearDist`:
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/RayConverse.lean:282:8: warning: automatically included section variable(s) unused in theorem `_private.PHI1Paper.RayConverse.0.PhiMeans.ChoiceFree.PHI1.farDist`:
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/RayConverse.lean:429:0: warning: automatically included section variable(s) unused in theorem `PhiMeans.ChoiceFree.PHI1.lemFinite_converse_on_Borel_ray`:
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

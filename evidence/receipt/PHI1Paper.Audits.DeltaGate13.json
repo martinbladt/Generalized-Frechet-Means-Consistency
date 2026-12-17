@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.Audits.DeltaGate13",
+ "source": "4ea07b2fa817b42f357c19bc8fd825347a9c30e130a1e8298260de9b6f6aeca3",
+ "code": 0,
+ "log": "ef26de15a5a953ea3cf9cef3619fce39902e6c100c39a2fde53899f845861890",
+ "olean": "29c36e71d2d93dc88126c6b3a17aad7d5bfe7531e34a5b35567f25d96f98c15f",
+ "seconds": 74.43,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.GateArticle",
+  "PHI1Paper.GateCarrier",
+  "PHI1Paper.GateTopology"
+ ]
+}

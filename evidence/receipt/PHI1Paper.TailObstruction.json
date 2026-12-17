@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TailObstruction",
+ "source": "84643d21c5191795cfa8ded3ed174355bf7c275fe4d9f0697b65281b571ec445",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0ec8bebd5ab050dedb39c6381114f3e6cff264ed6456b53a85d700aa57d4bf6f",
+ "seconds": 26.68,
+ "imports": [
+  "PHI1Paper.TailAtoms"
+ ]
+}

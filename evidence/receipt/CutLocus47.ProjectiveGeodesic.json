@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveGeodesic",
+ "source": "fac5588d721551b78aa7347a82056fb910f77cb1ebfddc7f59732e83795cdefd",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "549da47fca3191a9a8579e645204afccf31df5d8d83a783bf2180745c180ca7b",
+ "seconds": 7.72,
+ "imports": [
+  "CutLocus47.ProjectiveConnection"
+ ]
+}

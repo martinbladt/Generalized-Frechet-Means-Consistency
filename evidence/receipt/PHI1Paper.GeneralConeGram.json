@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.GeneralConeGram",
+ "source": "38ab163fd05ac9988f21155ac090f5a8b68beb679fcc2ae2677e3aa4f62e039b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a40cdc6070d1ac6721b634f3b885e46af759dbe06168d3c5a35b0441dd14735c",
+ "seconds": 2.0,
+ "imports": [
+  "PHI1Paper.ProjectiveGramClassification"
+ ]
+}

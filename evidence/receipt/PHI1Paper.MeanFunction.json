@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.MeanFunction",
+ "source": "fc2d3fa9e979b1e3f9187b5a00d989461d0263d170b09a64c16c8e4a618d0c1b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "cf09ed3cfbb1a99be2f2ef66d4fc23addfd4cd66573ef0d59d43d2d17ac85608",
+ "seconds": 2.27,
+ "imports": [
+  "PHI1Paper.CutUniqueValue",
+  "PHI1Paper.OrdinaryVaryingLosses"
+ ]
+}

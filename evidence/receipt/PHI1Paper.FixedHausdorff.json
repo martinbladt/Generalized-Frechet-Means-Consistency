@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.FixedHausdorff",
+ "source": "2eafdbda2f1479f937a737c7070e007d50d903e9d0c084ea5e7611b8a32591e0",
+ "code": 0,
+ "log": "043907df7685674c7ed6f25d366255f1ef89053d72ae1c3251a40dc6331a8f04",
+ "olean": "b7931a02e940e65a493ba763a5f4ac6b3b6c6b7b8b42aee0cd9e446e549ccad4",
+ "seconds": 1.96,
+ "imports": [
+  "PHI1Paper.FixedConsistency",
+  "PHI1Paper.HausdorffDistance"
+ ]
+}

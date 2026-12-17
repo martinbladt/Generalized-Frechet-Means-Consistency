@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeMaximal",
+ "source": "8310835dd5156a632b49bd0635e3040495e830cae1444e7aae916f2faf083e60",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0ee84d69d13aade613a15ecf59eb3d36d0c9e9503d1dbe5a44989086050a0d62",
+ "seconds": 2.01,
+ "imports": [
+  "PHI1Paper.MaximalHierarchyCriterion",
+  "PHI1Paper.TreeDimension"
+ ]
+}

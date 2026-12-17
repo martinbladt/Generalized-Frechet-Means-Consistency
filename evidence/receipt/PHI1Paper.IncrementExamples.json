@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.IncrementExamples",
+ "source": "542a4b5debf0b1187fcc7d7162fb7e1fe0bebeaf8ef4706b742b4c81d5ea7a2d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "233691f8a54fa9088180b1bea6522dade93cc62635cecb5970cfbb68705e2cf1",
+ "seconds": 4.96,
+ "imports": [
+  "PHI1Paper.CenteredRadial",
+  "PHI1Paper.PowerTangent"
+ ]
+}

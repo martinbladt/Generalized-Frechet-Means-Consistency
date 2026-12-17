@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.BranchProjection",
+ "source": "fb399d8842a830c274ea7cd84ba8cc73b1e95d30a64f056cb489a83b7428fd6b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7ee9f57363d6f81efc62332d9d5b6413c3b61007c7c89bf062b82e81243c0ee4",
+ "seconds": 2.47,
+ "imports": [
+  "PHI1Paper.BranchMasks"
+ ]
+}

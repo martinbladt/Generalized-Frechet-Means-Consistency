@@ -1,0 +1,8 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/ExchangeDominance.lean:71:63: warning: Variable name `hBA` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/ExchangeDominance.lean:201:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

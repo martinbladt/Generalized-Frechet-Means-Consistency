@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreePHI1TreePairVertices",
+ "source": "d9a75596fc7d0f6d244ac9eeee749f6c8a1e6721d5c3a1e41309c79571a1300e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "311088fa7ae4832f6f6e4a2165aad646c46af3dd2e58d80ca1cea53fb54f2d2b",
+ "seconds": 1.49,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeMatrixBridge"
+ ]
+}

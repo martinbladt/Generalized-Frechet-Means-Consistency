@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.MaximalHierarchyCriterion",
+ "source": "aef79fa25fcfcd89301147f9564ecd9d06a3dde97f2d1276234650c4a5092b9a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "20cc9eafbac78edd26610b79c0936bff4088f906cdd74049a9ca9f7770f282cd",
+ "seconds": 1.73,
+ "imports": [
+  "PHI1Paper.TreeTopologicalEmbeddings"
+ ]
+}

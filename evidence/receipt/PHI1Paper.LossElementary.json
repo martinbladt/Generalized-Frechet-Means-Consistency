@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.LossElementary",
+ "source": "124eae83afd03b5da85781a658bc4783373dc198f7d043402b2f205cf362bee1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "09afe9b9c3e87c23649644c5aeaaf762de538206d7e441fbb9de427b7878bdae",
+ "seconds": 2.09,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeSimpleIntegralBounds",
+  "PHI1Paper.Native.ChoiceFreeCutConvexBalance"
+ ]
+}

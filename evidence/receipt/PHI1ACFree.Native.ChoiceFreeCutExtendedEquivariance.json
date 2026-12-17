@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutExtendedEquivariance",
+ "source": "9eb0056bf09e59b0df32e646f86493431c630fdaac8a2adc2588901dd3039333",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "81993466020f00c03f70ccb264fab8ca5a08978d22cc06f83f79e7e97b7e4531",
+ "seconds": 2.1,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutTopology",
+  "PHI1ACFree.Native.ChoiceFreeIntegrableOperations"
+ ]
+}

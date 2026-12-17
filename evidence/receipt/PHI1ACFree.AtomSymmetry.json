@@ -1,0 +1,14 @@
+{
+ "module": "PHI1ACFree.AtomSymmetry",
+ "source": "45e52177bb86b9872d26604fd02e57dae1d61aba370f6218bb90c51ddbd71f7d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fd189cfe47b6a8d81925dadd0b88e88864e30b72b56ae59ae3e0b27a8abff712",
+ "seconds": 1.45,
+ "imports": [
+  "PHI1ACFree.CutQuotientMetric",
+  "PHI1ACFree.IndexedCompletion",
+  "PHI1ACFree.MaskPermutations",
+  "PHI1ACFree.NormalizedCompletion"
+ ]
+}

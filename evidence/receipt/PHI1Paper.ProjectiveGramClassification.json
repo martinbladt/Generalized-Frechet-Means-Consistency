@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ProjectiveGramClassification",
+ "source": "769cef9c062aca9fe0353e646908be3d751ce8d64769cea30a2ef8a0b9c985c6",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3414c18466023707bf51c3565225a473fc0da24c1d73d048d039527675bd7569",
+ "seconds": 2.42,
+ "imports": [
+  "PHI1Paper.TreeGramCollisionCriterion",
+  "PHI1Paper.TreeRayPoints"
+ ]
+}

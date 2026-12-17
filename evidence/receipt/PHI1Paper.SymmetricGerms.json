@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.SymmetricGerms",
+ "source": "a1d67215bec05bc86c690560b4dbd288ed29362321c84beca1914b47f58646f6",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0549c77aecbcf39877f57fb2616a1abf3af7884a2e56d4e74354f10d1b4cf8d2",
+ "seconds": 2.08,
+ "imports": [
+  "PHI1Paper.SignedGeodesics"
+ ]
+}

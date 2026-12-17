@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.LocalReduction",
+ "source": "a714e26b879557bd0489f54a1bda8d045d8d2bafb0cb7a57aa8eb5e318ee2205",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2ed2518f2279675decc9cc0812ccde2cd061b4354ec7f6ea4554fffee1de5992",
+ "seconds": 1.81,
+ "imports": [
+  "PHI1Paper.SupportMinimum",
+  "PHI1Paper.TreeAmbientNormalization",
+  "PHI1Paper.TreeThreeLeafModels"
+ ]
+}

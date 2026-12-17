@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.CenteredConsistency",
+ "source": "0dd986dfd0643deb8138864aeb31468d2b9394716e6f18205b7d1278dc627c9c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ed04b08f53b3172371c44ea100fc1648f1b9e37630371948b7b575d30c292952",
+ "seconds": 3.04,
+ "imports": [
+  "PHI1Paper.CenteredLocalization",
+  "PHI1Paper.GlobalArgminNullAssembly",
+  "PHI1Paper.LossFamilySeparation"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FourList",
+ "source": "55d12c1c322d34b4fe234e4cc6c0ebc357ced417efd6beae3d7f191c0edc1e42",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4d16cbd9541df28d15d5ab8f7b1530b2abff297b3c01cc9434b7a54586c3193e",
+ "seconds": 2.35,
+ "imports": [
+  "PHI1Paper.KleinObstruction"
+ ]
+}

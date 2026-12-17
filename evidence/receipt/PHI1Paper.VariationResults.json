@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.VariationResults",
+ "source": "3f069e25d2bce476d2b34dc0297151afb735d548181b2835e0c5852360d794a8",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "86cb8f768121f19570ef9c3e35b6eaee7d4d66883894310b46fa7d9a39c80bd4",
+ "seconds": 3.7,
+ "imports": [
+  "PHI1Paper.RadialJacobi"
+ ]
+}

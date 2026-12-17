@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CosineContinuity",
+ "source": "631e4d23becd99c50af8ec8a78459d0964a7dc8dbffff974ccdce22633ca7fc3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4fa22ad7df826da8e296f5a95998e51bcb3550e794934d0a88591eb92a24896c",
+ "seconds": 2.63,
+ "imports": [
+  "PHI1Paper.ScalarIntermediateValue",
+  "PHI1Paper.TrigReflection"
+ ]
+}

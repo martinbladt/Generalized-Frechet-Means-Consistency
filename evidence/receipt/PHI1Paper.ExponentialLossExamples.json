@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ExponentialLossExamples",
+ "source": "95f5889ddd98bfa072e12ce906b3b3ef1dab679cc9fd960ffb12eee0fb7e317f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4f37d8b2800fbb6519d0f03c964a09a37b8f0be765cf5f6916bdbffa2b05871f",
+ "seconds": 4.42,
+ "imports": [
+  "PHI1Paper.ExponentialDominion",
+  "PHI1Paper.PowerLossExamples"
+ ]
+}

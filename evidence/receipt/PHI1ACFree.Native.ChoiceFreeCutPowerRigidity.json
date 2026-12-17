@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutPowerRigidity",
+ "source": "f7003a74e7bfca0d28b24079e04631e2f86c5baeed5b1a863ba400d6eda9ec3c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a3d77159306e92f8fbee8992e8457ad99364036856521e6f964b40195880a3dd",
+ "seconds": 1.4,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutAdditiveLinear",
+  "PHI1ACFree.Native.ChoiceFreeCutReciprocal"
+ ]
+}

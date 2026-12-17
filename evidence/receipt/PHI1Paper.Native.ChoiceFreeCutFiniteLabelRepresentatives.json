@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutFiniteLabelRepresentatives",
+ "source": "ef3ac1e94a9985f82306931025659d4a48699550806943a9548125f611861036",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "734425411400527ac1d39658475bd5e19c33a3c2d5e724a262b825d9440680b4",
+ "seconds": 0.93,
+ "imports": [
+  "PhiMeans.ChoiceFreeCore"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutFiniteIntegralApproximation",
+ "source": "8e9734b58488e531fa770aa4091c06c78cb3bbd5b5b06828593e3c06967a4775",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "28cbf21e009f48df5a988575759d7c414ff0899bd9463669e115107504b25980",
+ "seconds": 3.97,
+ "imports": [
+  "PHI1ACFree.CompactMinimum",
+  "PHI1Paper.FiniteIntegralCore",
+  "PHI1Paper.Native.ChoiceFreeCutMeasurableScalarOperations",
+  "PHI1Paper.Native.ChoiceFreeCutRelationalTruncation"
+ ]
+}

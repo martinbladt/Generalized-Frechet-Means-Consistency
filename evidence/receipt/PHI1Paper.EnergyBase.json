@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.EnergyBase",
+ "source": "568e1bac5f1959bb4da7d7737d7c10843c91bf1cf907f42a0ff1a78ea3489ad9",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "b41b97ee5e5f1c93fd7fc8c8057b86620eae1c5df3a10e64d5de2723587bbd65",
+ "seconds": 6.96,
+ "imports": [
+  "PHI1Paper.CompleteGeometry",
+  "PHI1Paper.PositiveExchange"
+ ]
+}

@@ -1,0 +1,6 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/SupportIntegral.lean:138:6: warning: 'change 0 ≤ s.toFun y ∧ s.toFun y ≤ f y' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/SupportIntegral.lean:141:6: warning: 'change 0 ≤ s.toFun y ∧ s.toFun y ≤ f y' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

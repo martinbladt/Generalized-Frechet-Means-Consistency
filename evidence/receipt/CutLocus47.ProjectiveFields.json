@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveFields",
+ "source": "5128c99ed87d962a3220d2d0c48bac41c3e2c73fedc0ba6c9ec66f5aba398565",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9a82ba394a88a0e228db859be4ba92185fdc7bb13e5cddfd14eb967c0956c9f8",
+ "seconds": 31.84,
+ "imports": [
+  "CutLocus47.ProjectiveSmooth"
+ ]
+}

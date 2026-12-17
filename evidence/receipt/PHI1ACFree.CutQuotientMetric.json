@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.CutQuotientMetric",
+ "source": "112f213198b188fc004a88977f97d888a37e43c0543021246df2e97324dd492e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1aa5226307621a1f251921959bbf80712290d063106029d2377216088bfed052",
+ "seconds": 2.06,
+ "imports": [
+  "PHI1ACFree.CutEuclideanGram",
+  "PHI1ACFree.CutGramRealization"
+ ]
+}

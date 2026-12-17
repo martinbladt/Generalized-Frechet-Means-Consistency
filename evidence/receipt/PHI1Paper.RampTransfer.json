@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RampTransfer",
+ "source": "071ccbd6adf19f2e30426570f92c51a043913ea273908cca31c1e8c16ca92275",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "46194c84cabae718cc8ec20f13c1f36c3de589ef9cf65cee951867c2c35dbc43",
+ "seconds": 3.66,
+ "imports": [
+  "PHI1Paper.RampGrowth"
+ ]
+}

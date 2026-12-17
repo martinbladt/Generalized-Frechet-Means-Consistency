@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.JointCoordinates",
+ "source": "8002c1c0884e063636ba1b28686ceeb2c0d5a53b45afe8f7d781c3b83dedbc73",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "82c42a3ff2747e27bce205a9a8f0932785d7357baedeead412e05286b923a28d",
+ "seconds": 3.73,
+ "imports": [
+  "PHI1Paper.NormalContinuation"
+ ]
+}

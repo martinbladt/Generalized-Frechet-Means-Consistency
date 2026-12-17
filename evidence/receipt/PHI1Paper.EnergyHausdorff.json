@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EnergyHausdorff",
+ "source": "699c40f4cf1efe80fd6a29bc87a8f2470aa04788a61fbfc019f47e57f576ae6c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0b193c35bd84c4c2b24ea93a8ac869a50f68e8c3a3af49690c720784d224e99d",
+ "seconds": 53.33,
+ "imports": [
+  "PHI1Paper.EnergySymmetry"
+ ]
+}

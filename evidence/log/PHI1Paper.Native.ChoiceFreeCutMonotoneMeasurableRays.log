@@ -1,0 +1,3 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutMonotoneMeasurableRays.lean:44:33: warning: Private declaration `decodeRayInteger` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.

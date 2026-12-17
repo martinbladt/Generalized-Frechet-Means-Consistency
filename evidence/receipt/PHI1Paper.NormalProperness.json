@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.NormalProperness",
+ "source": "4582d79c5e9240f67f27d626ca1628fa3263e0b099ef259b2e8780a2c809fe7e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "c2d1fd81b26f6f1b1aee7650b521ae6dfe3bff7e5261bab2f6233f3b77b8b804",
+ "seconds": 3.68,
+ "imports": [
+  "PHI1Paper.ShortSplitting"
+ ]
+}

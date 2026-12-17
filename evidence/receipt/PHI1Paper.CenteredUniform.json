@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CenteredUniform",
+ "source": "ce1253ed1b31c37afdde6b4b3e2d7663bbb0b705bc3e06f0c8008f8b7cbbb3ff",
+ "code": 0,
+ "log": "939d16c74b0486ba189443899e4d7c95e3475b618871a9b30a1ae713e7775522",
+ "olean": "92960cdff56855b6cb00f21d53dfcbbae5d8dc714ac6a46f5b5ed50f8ee2f065",
+ "seconds": 2.12,
+ "imports": [
+  "PHI1Paper.CenteredIntegral"
+ ]
+}

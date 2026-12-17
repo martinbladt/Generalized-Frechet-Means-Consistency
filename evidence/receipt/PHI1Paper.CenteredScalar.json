@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.CenteredScalar",
+ "source": "200fdcc7d3c479fd3a9e719f65c1a33c35dc0b11438d1cf35bf578eab0d2bf51",
+ "code": 0,
+ "log": "1e56b6f5616b6179ade40ec52ab67c6bc9d7c8cf6226a7ead5d177c91ab4fddc",
+ "olean": "561910cc7d13d0c5f3c8be3ddd25774473ec7d7cfc59281379ef7f4582f5d777",
+ "seconds": 4.45,
+ "imports": [
+  "PHI1ACFree.CompactMinimum",
+  "PHI1Paper.LossElementary",
+  "PHI1Paper.Native.ChoiceFreeCutRationalAveragePresentation"
+ ]
+}

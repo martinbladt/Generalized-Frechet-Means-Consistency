@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.QuotientTreeEquivariance",
+ "source": "f5a1432358c051bc7814fba9edd7c1538d1f763fa26dcecc1b35899eb2e07a42",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "388f94b64f215282c8af6d342cf2a3fd6eb17eb72a1c37e7dd80c28e7fc95e58",
+ "seconds": 1.38,
+ "imports": [
+  "PHI1ACFree.NormalizedTreeSymmetry",
+  "PHI1ACFree.SourceMetric"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeDimension",
+ "source": "dc3e2cdbd446c91b6574e44121a0918728b59bfadb64a0162d3c75706371444d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0ab9b8304538788e558d5521b4f22dc630a5176c440274b7ad6ba0698027614d",
+ "seconds": 1.22,
+ "imports": [
+  "PHI1Paper.TreeClusterCount",
+  "PHI1Paper.TreeRayPoints"
+ ]
+}

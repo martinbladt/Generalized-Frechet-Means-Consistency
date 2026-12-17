@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.TreePairGramSource",
+ "source": "f1f25bfc5c22c3cc4c50b14d675e496658e8cdd7ddc9e0fc02d0eac5d8dad736",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "41c5e5664146b4a4d1f44d4dd4f2331bd4fc69319f4ed97ae8e65a767a29a096",
+ "seconds": 2.15,
+ "imports": [
+  "PHI1Paper.StructuredGramBounds",
+  "PHI1Paper.TreePairIncidence",
+  "PHI1Paper.TreePairOrbits"
+ ]
+}

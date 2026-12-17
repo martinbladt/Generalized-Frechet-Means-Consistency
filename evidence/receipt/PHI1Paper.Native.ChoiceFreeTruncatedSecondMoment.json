@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeTruncatedSecondMoment",
+ "source": "6c649384ea6696ca11142dcf3b1c9ccda1a2aeca62cbfa2e5c14a7d193e55355",
+ "code": 0,
+ "log": "c22158c7e3f38d48fa319f153b2f3d5dd38d8eb67e5a91d66c81c9c814d7a157",
+ "olean": "79189286c51a3c0ca552d39113650cbee30440f85b8cf815329ee7fb5ac95361",
+ "seconds": 15.07,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeSummableBounds",
+  "PHI1Paper.Native.ChoiceFreeTruncatedIntegral"
+ ]
+}

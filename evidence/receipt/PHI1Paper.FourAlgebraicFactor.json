@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.FourAlgebraicFactor",
+ "source": "698e8c34d27304822bdda20b2fbcb4d707bcd687bbb05080258462ae9898a2ef",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "87a1912bbf4b55e8bb2ff1b820f3a358062677f0fa4f25d24e0a1472e42f28ae",
+ "seconds": 2.12,
+ "imports": [
+  "PHI1Paper.FourLabels",
+  "PHI1Paper.RadicalAlgebraic"
+ ]
+}

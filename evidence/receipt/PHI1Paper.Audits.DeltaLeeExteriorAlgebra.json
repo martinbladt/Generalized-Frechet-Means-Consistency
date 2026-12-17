@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Audits.DeltaLeeExteriorAlgebra",
+ "source": "65477dff7c856a813e05e65b11c8f9d2bb955c8d04290d724b4c0f97f0f9236b",
+ "code": 0,
+ "log": "8ae91e251fb5909476e0d92f04723d557aef02d89905827d154e79167a3395bc",
+ "olean": "cb5d5fb3ef2cf4101cccab2ea0e6bdaeb9c54b4b34b2ca99057133e35e864a19",
+ "seconds": 10.93,
+ "imports": [
+  "Lee.ExteriorAlgebra",
+  "PHI1ACFree.Audits.Engine"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreePairOrbits",
+ "source": "ab42b4652335aa61689ee6c1847ab69a2e654e11835deecabf304f7070dda896",
+ "code": 0,
+ "log": "205cfd1bf382d4f52dc8f57447e8a85f6d166f7d00172a8f1fa000b92676eb5e",
+ "olean": "528861c37ced15e2d49d4ff7ec75e713d3ce44d97f1bfe570c774c37715b01d1",
+ "seconds": 1.59,
+ "imports": [
+  "PHI1Paper.FinitePartialPermutation",
+  "PHI1Paper.TreeHierarchyFaces"
+ ]
+}

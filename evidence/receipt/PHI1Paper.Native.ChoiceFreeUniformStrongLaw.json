@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeUniformStrongLaw",
+ "source": "ae965aa7068de42f3e7a3734fb860e93db89579f076cf2cc850bb34eac52cb79",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "49660ded50280604c3838ea3b5c6a1353304c0ce40fbc14567e1b9d563339273",
+ "seconds": 1.37,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeIntegrableStrongLaw"
+ ]
+}

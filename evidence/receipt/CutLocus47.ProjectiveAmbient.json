@@ -1,0 +1,17 @@
+{
+ "module": "CutLocus47.ProjectiveAmbient",
+ "source": "8bbe8325cf4aec4430190e4818cc5b6e2a36111700d97cad8527ea77342960c8",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "cce7aba862de30e74f7efa754c6d62155c0c9b815871510ae406ecd41e24bb6e",
+ "seconds": 16.4,
+ "imports": [
+  "CutLocus47.ProjectiveOscillator",
+  "Lee.BundleAtlas",
+  "Lee.ExteriorAlgebra",
+  "Lee.ExteriorTopology",
+  "Lee.LocalCoordinates",
+  "Lee.SymmetricPairs",
+  "Lee.Topology"
+ ]
+}

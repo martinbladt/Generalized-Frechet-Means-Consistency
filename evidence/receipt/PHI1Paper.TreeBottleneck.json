@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeBottleneck",
+ "source": "c5646472965ef1c734e3698b307435cbde94d02f04410e946ff3afcd883760ec",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2c822f8d95c38da45efcb27d8686bc32fe50953b1114264fa2b729645abc5d5a",
+ "seconds": 3.13,
+ "imports": [
+  "PHI1Paper.TreeIntrinsic"
+ ]
+}

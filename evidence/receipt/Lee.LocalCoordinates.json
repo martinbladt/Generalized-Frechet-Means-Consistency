@@ -1,0 +1,11 @@
+{
+ "module": "Lee.LocalCoordinates",
+ "source": "0b187ba018b4d4afd4b2343d97c6a385d3d0169e1683aefe1bef65a087ac1104",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "73bc6af8eeeac28a88513545000fe89b894c46ac4abbdd4938cc0df40567e988",
+ "seconds": 22.67,
+ "imports": [
+  "Lee.ExteriorAlgebra"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeAlternatingClassification",
+ "source": "71e245a858e63952b9ab4bb5b49f1ffb8fac5f19017870aae13156f0ec87bf10",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4fa5e17af7264361ad36f22cd477a9763206f1e625bc98357f72a1e79497d5b7",
+ "seconds": 1.57,
+ "imports": [
+  "PHI1Paper.TreeAlternatingOrbits",
+  "PHI1Paper.TreeFullSymmetry"
+ ]
+}

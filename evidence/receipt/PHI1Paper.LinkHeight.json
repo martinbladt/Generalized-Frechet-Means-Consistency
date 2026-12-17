@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LinkHeight",
+ "source": "f5236ee9e12484937450befa857ef3f7191b8bf3fd091107af7371897f335333",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7701b5193351bf82c5555f421605e1dfae4cd3e42ecbdd37799971370db00e29",
+ "seconds": 2.49,
+ "imports": [
+  "PHI1Paper.LinkSector"
+ ]
+}

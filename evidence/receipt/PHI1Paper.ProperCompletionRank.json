@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.ProperCompletionRank",
+ "source": "0bbdbfcba5b2b8003a4376610f6116f464b4a87f57304d24bd52ba619a654ece",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7f3554f26abcc33ac1a5d3bb46e43119b8089fb287e5309a5582a9eaee88eb33",
+ "seconds": 1.74,
+ "imports": [
+  "PHI1ACFree.AtomSymmetry",
+  "PHI1Paper.PositiveDefiniteFullRank",
+  "PHI1Paper.TreeEquivariantExistence",
+  "PHI1Paper.TreeTopologicalEmbeddings"
+ ]
+}

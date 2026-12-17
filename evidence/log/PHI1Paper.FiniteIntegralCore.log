@@ -1,0 +1,14 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/FiniteIntegralCore.lean:65:9: warning: Private declaration `minorantValues` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/FiniteIntegralCore.lean:69:18: warning: Private declaration `minorantValues` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/FiniteIntegralCore.lean:78:24: warning: Private declaration `minorantValues` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/FiniteIntegralCore.lean:184:56: warning: Variable name `hb` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

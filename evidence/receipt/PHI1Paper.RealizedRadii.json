@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RealizedRadii",
+ "source": "7815ee9c56e3aa03ee8fe704d61f2dafd6a7cba5c116c91aec254a0606286eee",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ce0ef4731b0dd3ad580633ef79563fa9ad294bcd34c2b5a6254a3bf993abbbf8",
+ "seconds": 2.68,
+ "imports": [
+  "PHI1Paper.ExtendedArea"
+ ]
+}

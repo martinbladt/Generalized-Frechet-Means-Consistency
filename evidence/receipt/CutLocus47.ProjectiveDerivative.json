@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveDerivative",
+ "source": "400ef5267052e8566488c3b1bcda1336194c076a33e2deffc74e77d0a304c3ac",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0d69a1befca9b2a2b83e5e5ef63c97e10844a93becb034372709eb369414515e",
+ "seconds": 72.35,
+ "imports": [
+  "CutLocus47.ProjectiveAtlas"
+ ]
+}

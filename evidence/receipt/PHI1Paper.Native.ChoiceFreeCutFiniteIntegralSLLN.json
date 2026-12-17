@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutFiniteIntegralSLLN",
+ "source": "d6f7bf5cc239ace85239c1ff3eebce33c825bb4e0a9d2c77b112acbc2167c1fc",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9df161c70f4ecd9b266650a46f4471251119e7e9a778fd32e7a515e4fa5ff137",
+ "seconds": 2.98,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutFiniteIntegralSecondMoment",
+  "PHI1Paper.Native.ChoiceFreeCutMeasurableIntegrableSLLN"
+ ]
+}

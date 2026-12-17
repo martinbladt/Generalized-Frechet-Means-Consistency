@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CutUniqueValue",
+ "source": "75cce115cb89f688b4d7ed51e7d8043db83652a0e8abf79724fa3ad6b8d310d5",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "be950ee26337cb95b774b13602e7ac457bdd9d919bfd14fa8093d55869a395c0",
+ "seconds": 1.69,
+ "imports": [
+  "PHI1Paper.FiniteOrthogonalCongruence"
+ ]
+}

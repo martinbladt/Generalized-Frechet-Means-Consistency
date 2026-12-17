@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PetersenGroup",
+ "source": "a57491c470ad6dd4ef45482339a28a097951287a5882e823b8cd4d19a2ab2c2a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2b8e91b0f16f3469493324282d1d59b893a8eac84e4550bae7b4f19e95fa4144",
+ "seconds": 6.11,
+ "imports": [
+  "PHI1Paper.PetersenLabels"
+ ]
+}

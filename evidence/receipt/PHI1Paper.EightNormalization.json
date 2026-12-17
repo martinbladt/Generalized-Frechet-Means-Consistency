@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EightNormalization",
+ "source": "bf6cf09cffca221887a1d17c2d275cbcabcce8a9a1a48151b3a80a44229ee433",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e09a9f27c572a0ec91bb39af27fdf07e0c463352d227a209626d3c1908e4816e",
+ "seconds": 2.29,
+ "imports": [
+  "PHI1Paper.EightOrientation"
+ ]
+}

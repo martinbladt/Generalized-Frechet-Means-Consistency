@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.HingeLossCounterexample",
+ "source": "d11c3848718c687b3f1e9439cc0892b245e52a6cf7beaddd921b48b3b838462a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ee41d35d87df47bbf60b5dd06b0797cf680486d339ea56d26eb765f29e179d3b",
+ "seconds": 6.38,
+ "imports": [
+  "PHI1Paper.ExponentialLossExamples",
+  "PHI1Paper.LossSequenceCompact"
+ ]
+}

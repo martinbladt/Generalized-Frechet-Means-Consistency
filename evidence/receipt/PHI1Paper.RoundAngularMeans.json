@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.RoundAngularMeans",
+ "source": "4da98db2b27afffb4d4d93d8295771b62ab8f493a245379bdba649862d1e65d8",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "bb919c6f9b2b9f2c8d17825abfd6c1462e5edee68208018520d7e57850476a28",
+ "seconds": 1.98,
+ "imports": [
+  "PHI1Paper.AntipodalMetricMeanSet",
+  "PHI1Paper.RoundAngularMetric"
+ ]
+}

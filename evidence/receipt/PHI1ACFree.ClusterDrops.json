@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.ClusterDrops",
+ "source": "4ca701d7ebd6a2484910ed5946d75b0500966a21c57de1e2977ca4296e84bdad",
+ "code": 0,
+ "log": "072ab7bb4df819fdf661a7839fdebfa2fd98d5a4bcf53a2962a4f73b4384d2bf",
+ "olean": "f2f30385112ce79064ddbe44e2cf9b83b8083a96e38d8bbbf35978c0a607f106",
+ "seconds": 2.35,
+ "imports": [
+  "PHI1ACFree.HierarchyParents"
+ ]
+}

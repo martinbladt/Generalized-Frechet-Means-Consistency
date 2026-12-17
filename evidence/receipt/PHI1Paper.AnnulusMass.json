@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.AnnulusMass",
+ "source": "4d18a360bc3eaf195f85fdb9f4c3c13f429c12a64a9310ce1f9cef95397929f7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9edd3a2b0d5f76afb061c3817b4b1086e72f40a95d8005b325a30fd5ad27e621",
+ "seconds": 1.62,
+ "imports": [
+  "PHI1Paper.LocalCriterion",
+  "PHI1Paper.TangentClosed"
+ ]
+}

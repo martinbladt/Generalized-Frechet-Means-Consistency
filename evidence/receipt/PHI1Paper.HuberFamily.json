@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.HuberFamily",
+ "source": "2d32e1f3a0ef39cc72e218cf3e2a5d8c0d6c6899b600d5dd452856087da36e95",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d226f44038dbf4edbb9ef46703b52409b8be7273ee9e19d83bff37b72af693bc",
+ "seconds": 5.8,
+ "imports": [
+  "PHI1Paper.CutIntervalCompactness",
+  "PHI1Paper.IncrementMoments"
+ ]
+}

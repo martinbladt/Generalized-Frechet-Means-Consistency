@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.PSDQuotient",
+ "source": "712f9c3ea4c71642f2349e98006d69d8199a855f4ff0008040c96baf80194528",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "83409541d6661591e3ca0172a4da0d7553a141b294df609fae026e03909efa80",
+ "seconds": 1.44,
+ "imports": [
+  "PHI1ACFree.PSDGram"
+ ]
+}

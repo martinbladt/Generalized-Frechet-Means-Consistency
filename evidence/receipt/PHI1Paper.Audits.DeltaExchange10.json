@@ -1,0 +1,17 @@
+{
+ "module": "PHI1Paper.Audits.DeltaExchange10",
+ "source": "7b5eb3451b490e0e9bd18539b8e36dbc0a815d174772fdd01c3d9e12cd0fd433",
+ "code": 0,
+ "log": "c8de297fe157dadcdb1a1378910e0c3943b6a2a316100be9f9771d6d11ef4453",
+ "olean": "17bc5273e19f708de2da1d36b0930f1d7b1c2bead16be2bc296c1ac50c610f8b",
+ "seconds": 2.44,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.GroupExchange",
+  "PHI1Paper.PositiveExchange",
+  "PHI1Paper.PositiveMesh",
+  "PHI1Paper.ProjectiveDistance",
+  "PHI1Paper.ProjectiveMeans",
+  "PHI1Paper.ProjectiveMirror"
+ ]
+}

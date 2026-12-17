@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.ExchangeDominance",
+ "source": "25120c7549ffc42d77f022a71f795504c6878e087a08553a45f79e73e18cd4fe",
+ "code": 0,
+ "log": "a9110abed542ce0020efb425a5f6c2ff2df210ccfc525fd19c725f9a81c5e7d8",
+ "olean": "7d0102c1fbb351a5242d0d5a3198e0d3793c146571812503d8b6cb9b6a4f5b20",
+ "seconds": 4.07,
+ "imports": [
+  "PHI1Paper.BorelDistanceTools",
+  "PHI1Paper.Native.ChoiceFreeCutFiniteIntegralApproximation",
+  "PHI1Paper.Native.ChoiceFreeCutMetricExchange"
+ ]
+}

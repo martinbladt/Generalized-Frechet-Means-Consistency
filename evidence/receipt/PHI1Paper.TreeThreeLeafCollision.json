@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeThreeLeafCollision",
+ "source": "ffe357076357234227ac4db6215e7599cb48dcfc683e000aece3c92d121ee121",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a6f0cd693826a51f28fe6d94058c9e76d07b268bf2d97df5a2bb1ee08c110229",
+ "seconds": 1.99,
+ "imports": [
+  "PHI1Paper.TreeThreeLeafSource"
+ ]
+}

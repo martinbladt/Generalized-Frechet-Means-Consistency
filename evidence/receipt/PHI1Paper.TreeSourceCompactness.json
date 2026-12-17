@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.TreeSourceCompactness",
+ "source": "8df457fa6aa7835cd44f10bbdbc4a5343ebdf2191256cc63d49646dd28b311a7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "980dd73a3490b9abae6a7450e32bb17a6f7454a1ae42df7d48c1f82df2752953",
+ "seconds": 3.48,
+ "imports": [
+  "PHI1ACFree.SourceEuclidean",
+  "PHI1Paper.CutClosedConstraints",
+  "PHI1Paper.FiniteCutContinuity"
+ ]
+}

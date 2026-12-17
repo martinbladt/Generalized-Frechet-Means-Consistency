@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.SpreadTests",
+ "source": "59e16bc46b30fdc5ec118d52e4eafb036d3d10de7492b74d5e761106eca6cc3f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3180df6562f6c211806bdc9fe6557008cb8d519d1c7de0b919834f212159015f",
+ "seconds": 5.16,
+ "imports": [
+  "PHI1Paper.EventPortion"
+ ]
+}

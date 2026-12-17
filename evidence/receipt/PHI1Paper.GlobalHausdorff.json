@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.GlobalHausdorff",
+ "source": "bdbfc3e8014157534476e82f7f856586238c05bd64f3c2183001f98106ff9832",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2307844b28bec93b69d03f45b7a02b0303343b8bbd4d82f9ee85cefbc0b54b7e",
+ "seconds": 2.54,
+ "imports": [
+  "PHI1Paper.SuppliedVolume"
+ ]
+}

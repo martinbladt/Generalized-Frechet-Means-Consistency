@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.PSDGram",
+ "source": "5716e54be8847d285d103b4a118d516d8698ddc91c0733afbf78fba64d8be5e6",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "376d30f5a2249b7f6b17b38e70f1cbbaa935d120b51a45f212e4849dc9fd5caf",
+ "seconds": 2.88,
+ "imports": [
+  "PHI1Equivariance.PermutationRepresentation"
+ ]
+}

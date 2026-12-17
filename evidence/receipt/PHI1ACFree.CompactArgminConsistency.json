@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.CompactArgminConsistency",
+ "source": "50f49c83ed4d0baaffc2ef7a83178ec84b4d44de2342ea80ccb98b00335112ec",
+ "code": 0,
+ "log": "c32409b7ac1891454ceb14d465be200c1ef58b4f8c5eed0172d3ca6effdb00c5",
+ "olean": "5dd889dbc492e980def809e7587961547d4c785594f0f240ef033598f70aed15",
+ "seconds": 2.53,
+ "imports": [
+  "PHI1ACFree.CompactContinuity",
+  "PHI1ACFree.Native.ChoiceFreeUniformConvergence"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RadialSupportGrowth",
+ "source": "db9877fb6f0e58a9f3db7b23213e0f8007354fa2e01f6ecc2ddd303cbec088a9",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3e51ad942b61383c792d2dd7f8886db508a32490e69d4d14dff3d6815299b221",
+ "seconds": 4.97,
+ "imports": [
+  "PHI1Paper.OpenDomination"
+ ]
+}

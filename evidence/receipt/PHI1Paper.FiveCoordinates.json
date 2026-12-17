@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.FiveCoordinates",
+ "source": "5cb27342525a61a10b18efbc693440f6710ab9ce35d373f651ac1f0323a4cee8",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7b873e43e97446ec6c9c663b45369c211fddd01b8336a299515784d765b71ce3",
+ "seconds": 3.12,
+ "imports": [
+  "PHI1Paper.FiveEntries",
+  "PHI1Paper.FiveProduct"
+ ]
+}

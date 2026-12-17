@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ExactQuarter",
+ "source": "023cee189ebbc2af648879b97cb6499fc1cb8bda4117310719055353ed011232",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "24e4ba9507d1ea64bdd977c685adee361dabe5dab47701a1b020815b9daf201e",
+ "seconds": 3.18,
+ "imports": [
+  "PHI1Paper.FourSymmetryTest",
+  "PHI1Paper.WitnessQuarter"
+ ]
+}

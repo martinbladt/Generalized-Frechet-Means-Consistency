@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.Geometry.ChoiceFreeCutMetricMatrix",
+ "source": "a4bc68f79143313b868a45c62dc04f90bd420ffa653d7c6434402164b7943bda",
+ "code": 0,
+ "log": "8482d1e6505f59eb5158d1329a5989b0d3e646ea0b67c1de29e6773aa6a4d2bf",
+ "olean": "8e293e03774ee084f51f95e174763db0f0d167ed52d389337b5182ed24f5e3de",
+ "seconds": 3.46,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutReciprocal",
+  "PHI1ACFree.Native.Geometry.ChoiceFreeCutEuclidean"
+ ]
+}

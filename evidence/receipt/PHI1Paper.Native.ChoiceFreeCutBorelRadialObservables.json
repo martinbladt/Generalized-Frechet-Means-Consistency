@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutBorelRadialObservables",
+ "source": "9b3362fe234e09c5e5256715f193d7c944f1afe79f4fe39b96967465ae4c9563",
+ "code": 0,
+ "log": "41f049e000568a228681e8040329ed6880bfda8772f645bd15fa004e4cfe3a44",
+ "olean": "b29c0c0cf92a5b718b0d3a7a3629eebf55253ef1d00fe47b3d03b9398b373621",
+ "seconds": 1.8,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutTopology",
+  "PHI1Paper.Native.ChoiceFreeCutConvexBalance",
+  "PHI1Paper.Native.ChoiceFreeCutMeasurableScalarOperations"
+ ]
+}

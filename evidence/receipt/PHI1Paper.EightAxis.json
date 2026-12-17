@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.EightAxis",
+ "source": "c85203ca1386fa5c9577f342e46b1b25f944a2960c2bf314d27b0abc25ba12ca",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4f75bb4e10189334965e6ecbfbcda8a9e785316f15ec548bb9dfb74c3c0c354d",
+ "seconds": 4.02,
+ "imports": [
+  "PHI1Paper.EightSeparation",
+  "PHI1Paper.TreeAmbientNormalization"
+ ]
+}

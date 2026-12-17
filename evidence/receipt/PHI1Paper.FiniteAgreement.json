@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FiniteAgreement",
+ "source": "e460f90cf58bcb0aa0fc3af874dd0e3b74f6cde7c26bb0eb9e65fe53350a211c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d34e06e98a89faadab2a83ea3bc01e959e12b75c37243634c8b06562ce9d4b29",
+ "seconds": 2.31,
+ "imports": [
+  "PHI1Paper.OuterMean"
+ ]
+}

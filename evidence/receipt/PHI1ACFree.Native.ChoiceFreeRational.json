@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeRational",
+ "source": "2e6b89562a844a34ab39676639a6ad516bdf0462ed7a1fe7c3edd5dfca465afe",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "50719b3a507ffb3941c5aabab38db9a077ee1e9b9469cb2e57545814bf70a38b",
+ "seconds": 4.09,
+ "imports": [
+  "PhiMeans.ChoiceFreeCore"
+ ]
+}

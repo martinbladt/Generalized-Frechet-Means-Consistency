@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.BallDescent",
+ "source": "676aa10c7c1fe7119a10931c28556482f3332139701a18048bca7512a3edaa4b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0f8b1da973931a3f586a4511efb45f407f7a298ba9a86de30c0e9444dffbeab2",
+ "seconds": 4.14,
+ "imports": [
+  "PHI1Paper.CanonicalRay",
+  "PHI1Paper.HomogeneousProper"
+ ]
+}

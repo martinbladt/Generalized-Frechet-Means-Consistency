@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.ArticleCompactFamilies",
+ "source": "52cac3a4d6f4f65c585a9bdff8ad588f02c81bd938c6c52b4baec676a4ce42c4",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fdc86fa85994b36f40600e35b9048e68c635b460cb0bfe9a9a7cb7b8fb28c46e",
+ "seconds": 1.59,
+ "imports": [
+  "PHI1Paper.CompactSeparation",
+  "PHI1Paper.ContinuousObjectives",
+  "PHI1Paper.PopulationFamilyCompactness"
+ ]
+}

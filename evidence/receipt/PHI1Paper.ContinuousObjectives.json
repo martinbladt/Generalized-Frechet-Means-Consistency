@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.ContinuousObjectives",
+ "source": "12b16ad06315051434e963c33663995e4e2cd0c31da1afffc773262a2b6f8d96",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "11f08b300d4c1abce5ae0ae9cb473abf386fd7968d53dffbec4b142df34d0946",
+ "seconds": 3.04,
+ "imports": [
+  "PHI1ACFree.CompactContinuity",
+  "PHI1Paper.HausdorffDistance",
+  "PHI1Paper.ObjectiveTopology"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PatchVolume",
+ "source": "b7315ebde07cb4f673bb782cb4f59d27431a8d6cc755fdd0f952d2c3e9b3e372",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "053c695e2b6dd2ada8a13cc5394ce2e42278158996717c295030221f16c042d8",
+ "seconds": 2.63,
+ "imports": [
+  "PHI1Paper.HomogeneousProper"
+ ]
+}

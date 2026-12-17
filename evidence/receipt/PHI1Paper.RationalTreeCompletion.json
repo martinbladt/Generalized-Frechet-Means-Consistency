@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RationalTreeCompletion",
+ "source": "e6c9afd08e0cb9b69dd5880067945a5387e7915be7efae66e4bc2e49ac4cd5ba",
+ "code": 0,
+ "log": "3b723aa443ba21382df0b8d6f331ff8bbf02557893d2a38e01f5ad2497c70a51",
+ "olean": "ea7869b7082c1dd68d4d3f17518985f8392988b46a0e54012e2251854a2bb8a0",
+ "seconds": 4.33,
+ "imports": [
+  "PHI1ACFree.AtomSymmetry"
+ ]
+}

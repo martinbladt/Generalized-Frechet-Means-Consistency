@@ -1,0 +1,12 @@
+{
+ "module": "CutLocus47.ProjectiveJacobiFields",
+ "source": "c43a0eac77391c6b3a0f1410c42f50949fe38977666b39ce16c20ada1802b705",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "13013f509c77a8f417f5a1835b496d16ff25ad3727cdca49051f192d128f3447",
+ "seconds": 43.7,
+ "imports": [
+  "CutLocus47.ProjectiveFieldEquation",
+  "PHI1Paper.ProjectiveLoci"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutIntegrableSLLNOfEM",
+ "source": "b0c50a12cb57a4a0bc09859eac806adf0467fc6e41c00dba68db4fd2b718e253",
+ "code": 0,
+ "log": "c618b41b7a37cf846dc81741e39987a7e1740964c9d2a112f1949af117d35db9",
+ "olean": "8ce80ed92491632e1f762015b4bc3b1531cde454f9aabea2d8431eabd648879d",
+ "seconds": 4.52,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutMeasureLimitsOfEM",
+  "PHI1Paper.Native.ChoiceFreeCutRelationalTruncation",
+  "PHI1Paper.Native.ChoiceFreeLocalizedBrackets",
+  "PHI1Paper.Native.ChoiceFreeSquareAverages"
+ ]
+}

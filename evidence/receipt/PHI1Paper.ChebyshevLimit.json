@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ChebyshevLimit",
+ "source": "82adf5a3bfedc00266e61a80210cfde2b664624a7f2f7ac6b1a1d06fe6ddad7b",
+ "code": 0,
+ "log": "23fc37062e72b2773790afb28e09950b37ffc7a3d4fa275f4ecdf2806bc2b43d",
+ "olean": "4e0473375bc3e25e689ee0682a700fa363ae8025eae7a884c4acbcc86c6c85c1",
+ "seconds": 4.09,
+ "imports": [
+  "PHI1Paper.ChebyshevIntegral"
+ ]
+}

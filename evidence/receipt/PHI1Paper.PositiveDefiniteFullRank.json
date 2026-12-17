@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PositiveDefiniteFullRank",
+ "source": "851471cc780c63b9b1273c0b957730906d5d369f10cd5cc7c149d2df56db5e62",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2fe08898269645b49d5bd3fa93921bd82b969916263dd1d20a34ee2e5f6e4a2a",
+ "seconds": 1.91,
+ "imports": [
+  "PHI1Paper.SharpGramFactor"
+ ]
+}

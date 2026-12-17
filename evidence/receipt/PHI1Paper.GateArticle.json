@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.GateArticle",
+ "source": "6040ccc091a7618c3335ca19262f9d0d51be89f3b7cf6fca8b2fb810a93139c1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9891b7505ceeab9e053ff9c5aaf3e04146b4d2df51131bc54dffb59c290d266a",
+ "seconds": 124.97,
+ "imports": [
+  "PHI1Paper.GateCarrier",
+  "PHI1Paper.GateTopology"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ShrinkingSteps",
+ "source": "5de9af90601a01818653f9e0e8d5951daacbe1188024fd9655f8c78c68ef426e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "bc91d2e07419fe77e0341ee83c17bcef870a0f71e9ca10a499b3b98e5c8ba828",
+ "seconds": 3.57,
+ "imports": [
+  "PHI1Paper.BadAnnuli"
+ ]
+}

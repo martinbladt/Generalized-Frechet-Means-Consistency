@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.GrowthCharacteristic",
+ "source": "e0c9eaf9c44f39dc7137d5f842927415b78beba6e31234fd1abb837e0275af51",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "52b27a7c34ee5e6382b0357cd3697e2c72eb86b442ace708a6ada41bc30df140",
+ "seconds": 3.61,
+ "imports": [
+  "PHI1Paper.CutSupremum",
+  "PHI1Paper.LossGrowth"
+ ]
+}

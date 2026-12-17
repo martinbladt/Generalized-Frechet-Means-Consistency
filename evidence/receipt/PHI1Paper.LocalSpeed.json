@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.LocalSpeed",
+ "source": "367f0fd5fb871f71605fd8971d91bba49c37b3cc2f06064a6a95a6fe16fc41fb",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "53e65636cc67a7b23ab04cbb794bebd907e9f72cfa14fdd96161306e976a20f8",
+ "seconds": 2.49,
+ "imports": [
+  "PHI1Paper.FiniteCoordinateCompactness",
+  "PHI1Paper.LocalReflections"
+ ]
+}

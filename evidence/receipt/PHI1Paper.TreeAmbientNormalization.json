@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeAmbientNormalization",
+ "source": "55d3f8ba981cff75126d723eb95f8d67177df091fdcc3eb92f792b9802f0ae16",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "354f02e8414551a14403f3adcb7d332cb45f7d79a8d33a4fbc1f1ad59b0565db",
+ "seconds": 2.1,
+ "imports": [
+  "PHI1Paper.ConeAmbientClassification"
+ ]
+}

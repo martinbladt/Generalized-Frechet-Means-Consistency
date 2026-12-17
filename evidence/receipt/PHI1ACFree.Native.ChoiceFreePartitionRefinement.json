@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreePartitionRefinement",
+ "source": "0a9494eb896a8fd7e7ec8e827835f20ded76aeef7ca59e4348573427df09e220",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e04cc0ca58da771525f429c2ca2dfe34221e60d24bcc11e84a9af1c47454f7fb",
+ "seconds": 1.2,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeSimpleIntegral"
+ ]
+}

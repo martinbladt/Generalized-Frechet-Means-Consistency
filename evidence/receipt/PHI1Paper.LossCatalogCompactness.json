@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LossCatalogCompactness",
+ "source": "8b77cf9d6ed5d6587b974fa9d1f5975b330f4b031d8c4b133fc1b6cc998d7a19",
+ "code": 0,
+ "log": "454a2cde2c5f78719fb65a6b100aa4df92b34e735f62a5002f8d32e35b5d3dc2",
+ "olean": "74b24d1c14bda6feb1d363546d4143e2b21ce5185faca3d21c9d7857f4404afe",
+ "seconds": 2.01,
+ "imports": [
+  "PHI1Paper.LossCatalogCompactnessCore"
+ ]
+}

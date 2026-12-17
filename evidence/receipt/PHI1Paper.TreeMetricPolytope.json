@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeMetricPolytope",
+ "source": "3bfa38a914eb468b18ddecbe595dcea4b284b9ef793d96c9a5861f15333854ae",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "cbc3724b59662281227b6820f5f597c280902904254d3e8c4b44b5cae6091376",
+ "seconds": 1.2,
+ "imports": [
+  "PHI1Paper.TreeConvexity"
+ ]
+}

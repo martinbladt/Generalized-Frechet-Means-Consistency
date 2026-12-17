@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.GeodesicGerms",
+ "source": "d695b0e4367e9bb47e549871a3de0710be0c2349fc5631b0adda66540dc30fc9",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6594cea4fe9998721ec8438851c114412454f222fd4b45447101672df6425e88",
+ "seconds": 4.51,
+ "imports": [
+  "PHI1Paper.CompleteGeometry"
+ ]
+}

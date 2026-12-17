@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Population",
+ "source": "f441d10fbc55daa548fa15967fddd87ed13f603976acd748994261a3665e5439",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "cce038e047c0e8bb4c98c835a86b0ea163a035114bf6e096410615d5d03ce9e3",
+ "seconds": 2.54,
+ "imports": [
+  "PHI1Paper.AdmissibleLoss",
+  "PHI1Paper.FiniteObjectiveAttainment"
+ ]
+}

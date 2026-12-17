@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.LinkGeneric",
+ "source": "11ff06614719ccc8fc7b78df3bb9ad46c2f9be29c77805c2684c2ba1a3f11204",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4d4f5bb17cdc4a52c7aad9fb810572acf12a166300f04a422c67bdc7880800cd",
+ "seconds": 2.6,
+ "imports": [
+  "PHI1Paper.AlgebraicSelection",
+  "PHI1Paper.LocalReduction"
+ ]
+}

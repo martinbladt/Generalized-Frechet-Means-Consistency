@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.AlgebraicSample",
+ "source": "ab7e4699c79f072ddf0f11853c69686b34bfc4a2d318dc3e53f161f8593f14b9",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3d8300f95473116386e595086ea9f29019771fbb8a0a875fd61e7c186f2da700",
+ "seconds": 2.38,
+ "imports": [
+  "PHI1Paper.PolynomialSpecialization"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FiniteThreeGram",
+ "source": "c98609d5533aa36ca4ed23b6696742b98fc24352d446776417b5c99a43016c6e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a5241d2c64c32a6cd966e58f5f99128fd8b2dd337198f8be6d52adbb651144d7",
+ "seconds": 4.45,
+ "imports": [
+  "PHI1Paper.TreeThreeLeafSymmetry"
+ ]
+}

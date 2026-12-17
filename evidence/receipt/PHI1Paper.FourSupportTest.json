@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FourSupportTest",
+ "source": "f07bdc0d1eb4902d7438eaa8d69ccdc41020b62bb9b71d034071cb65ce0034c8",
+ "code": 0,
+ "log": "5e04f895f2cd2149e06c3b3fcb40efdd3209da977bcf8cf2e303b58b6a060ba8",
+ "olean": "c662f05c93303bc6365201bb760e48ca5188a4a9c227b4be9a2dc67750d063af",
+ "seconds": 5.14,
+ "imports": [
+  "PHI1Paper.RadicalCheck"
+ ]
+}

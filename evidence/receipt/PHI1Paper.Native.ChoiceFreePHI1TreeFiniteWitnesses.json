@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreePHI1TreeFiniteWitnesses",
+ "source": "90644293f6b1be364b86d0514757622bef14d1a6adce4ea112c284f25361a238",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "c0d14f9e0d2afff63f68eab5716cf86f0816643f84b13bdef9d668e63a5b5ae3",
+ "seconds": 1.56,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeClusterRays"
+ ]
+}

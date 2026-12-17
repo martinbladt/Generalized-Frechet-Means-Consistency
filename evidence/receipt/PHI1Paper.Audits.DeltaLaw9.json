@@ -1,0 +1,15 @@
+{
+ "module": "PHI1Paper.Audits.DeltaLaw9",
+ "source": "466ca4931b007953eebb8b3e33bcea204f9958e1f4718b34ba8945ebd67e2013",
+ "code": 0,
+ "log": "a3d8632516ff20e978747c610941b9f6aa0dbbbf6a721a8f154a8da1ae153614",
+ "olean": "71d838873abba03124689e6a077701c94cb8451e982181a5cf5b236dea056ea5",
+ "seconds": 2.34,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.EventPortion",
+  "PHI1Paper.OpenDomination",
+  "PHI1Paper.RadialSupportGrowth",
+  "PHI1Paper.SpreadTests"
+ ]
+}

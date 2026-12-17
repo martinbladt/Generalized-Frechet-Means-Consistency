@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.FixedConsistency",
+ "source": "491b9f9344ad8804dfa02ab5627f6f7387bb62be89f4b4a5c01de7961afde1b7",
+ "code": 0,
+ "log": "636c4eed3bb5d5961c14eb44bf1e2de6c4f61329d9c1026fc32e0e0146d738c7",
+ "olean": "9fb30812053cd8d4d96f0f7935e34130285b3c01bab3fdda8404b5f248e93b7a",
+ "seconds": 3.31,
+ "imports": [
+  "PHI1Paper.ArticleSamplingCore",
+  "PHI1Paper.RadialConsistency",
+  "PHI1Paper.UniformRadial"
+ ]
+}

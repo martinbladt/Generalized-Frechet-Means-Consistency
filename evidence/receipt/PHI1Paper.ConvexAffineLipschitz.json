@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.ConvexAffineLipschitz",
+ "source": "4a4979b0518ee22d73db2d2799a641ee1d4de5de7956f842244095832cf1ea50",
+ "code": 0,
+ "log": "5a9fe743fb6e682933315b51bb4ef39618b4c923f5255aa5fb61eff6c05a2807",
+ "olean": "cb6d9528f11b342882b42c760d1403569e142f6d1cf67d8193a26ca9c4b1d75f",
+ "seconds": 2.67,
+ "imports": [
+  "PHI1ACFree.CompactMinimum",
+  "PHI1Paper.AdmissibleLoss",
+  "PHI1Paper.LossLocalLipschitz"
+ ]
+}

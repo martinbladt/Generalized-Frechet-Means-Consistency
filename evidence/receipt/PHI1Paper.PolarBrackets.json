@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.PolarBrackets",
+ "source": "68c48015ffec25c4147876e5ac3cfe4cb62153225cf2003446ff154ef8c6f461",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "cd296dcb4a85efbaca37d124f31a2d2694bf3a8560f1ecf3f802361bdef7075d",
+ "seconds": 200.05,
+ "imports": [
+  "PHI1Paper.AntipodalProbability",
+  "PHI1Paper.Native.ChoiceFreeCutRelationalSimple",
+  "PHI1Paper.PolarShape"
+ ]
+}

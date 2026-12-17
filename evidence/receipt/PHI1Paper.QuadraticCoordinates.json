@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.QuadraticCoordinates",
+ "source": "418e0922d7ad255706fae0b9e509091c5e9682c7f2e219df6fd5a04a579bf83f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "90c3457b066c524e7ece7c079a0759a7ad13f506ed2cf9b1689330b43671d8dc",
+ "seconds": 2.54,
+ "imports": [
+  "PHI1Paper.FixedRank",
+  "PHI1Paper.RationalTreeCompletion",
+  "PHI1Paper.UniformAlgebraicTrees"
+ ]
+}

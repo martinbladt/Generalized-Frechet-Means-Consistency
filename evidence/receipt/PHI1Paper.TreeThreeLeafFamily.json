@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeThreeLeafFamily",
+ "source": "4c1e54b0d8e3eb481d6b7ee3c2060d9398fa579f6e2d4363a263fe78b85c5f2e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a01e39f4f3a39a5e8cde8a2bc9ffc11daa8c459c1cb2b20ef11fa837f784209e",
+ "seconds": 2.55,
+ "imports": [
+  "PHI1Paper.TreeThreeLeafClassification"
+ ]
+}

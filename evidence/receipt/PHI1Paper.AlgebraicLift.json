@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.AlgebraicLift",
+ "source": "1ae74b283029f827be6ac3986303c06234457c75109a760790f5fb472a0bd267",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6c4705464af7fd4d610a3b8b05f6cfd37450d7afa0d02357967dbd83c9b116d7",
+ "seconds": 1.9,
+ "imports": [
+  "PHI1Paper.RationalSystems"
+ ]
+}

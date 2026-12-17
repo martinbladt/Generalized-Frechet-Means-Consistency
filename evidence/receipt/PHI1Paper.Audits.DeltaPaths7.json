@@ -1,0 +1,24 @@
+{
+ "module": "PHI1Paper.Audits.DeltaPaths7",
+ "source": "8ab8999aec949b6d613cbaa69e4351b2755b97f4aa432f4059889c7509ef3450",
+ "code": 0,
+ "log": "5ac190f54db14aa05ddb8a1edf4536bb261732a8a288d88d6072d6c1c540b464",
+ "olean": "4c9cb8b8a8f5165c5cbf6c6179c477df5c769b91948c9845027fbf59f762e99b",
+ "seconds": 4.45,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.CurveBisectors",
+  "PHI1Paper.CurveSymmetries",
+  "PHI1Paper.DirectMean",
+  "PHI1Paper.EuclideanResults",
+  "PHI1Paper.ExtendedArea",
+  "PHI1Paper.FiniteAgreement",
+  "PHI1Paper.FlatRoutes",
+  "PHI1Paper.GaussCharts",
+  "PHI1Paper.OuterMean",
+  "PHI1Paper.PathMetric",
+  "PHI1Paper.RealizedRadii",
+  "PHI1Paper.UnrestrictedSymmetry",
+  "PHI1Paper.WindowAgreement"
+ ]
+}

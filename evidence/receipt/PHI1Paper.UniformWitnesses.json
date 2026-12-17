@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.UniformWitnesses",
+ "source": "0d2d46f51d1176ee9e4c8e32f4597a79809d087a7500235fbdcf9fac17366a48",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "09ea4a62f2bd07321699f600feb29d631a1afc81cddbd7b6df6e35dfbbf84f57",
+ "seconds": 1.62,
+ "imports": [
+  "PHI1Paper.AlgebraicGram"
+ ]
+}

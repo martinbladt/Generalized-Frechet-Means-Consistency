@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LocalReflections",
+ "source": "d8ef6aa09d73d58457bdd7e77c7cfa19dbbc5e1e2abb02ce6617a31cc3df999d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d1877c2fd79f9f8e6e85deb3a71310ccb87e1a1af94069d127dc27b655563abf",
+ "seconds": 1.98,
+ "imports": [
+  "PHI1Paper.LocalOpposites"
+ ]
+}

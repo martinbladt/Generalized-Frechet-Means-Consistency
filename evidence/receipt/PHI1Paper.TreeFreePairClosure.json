@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.TreeFreePairClosure",
+ "source": "2e0f4673bb8c189768b5fbeed19df58ec3ecd9b48ff44da355442ddb54569e61",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "52f3c5c02ac16049b03308adf0b880dbf5876557daa77bc2abc90fecf3a2c82f",
+ "seconds": 1.52,
+ "imports": [
+  "PHI1Paper.FreePairOrbitClosure",
+  "PHI1Paper.ProperCompletionRank",
+  "PHI1Paper.TreeGramStabilizers"
+ ]
+}

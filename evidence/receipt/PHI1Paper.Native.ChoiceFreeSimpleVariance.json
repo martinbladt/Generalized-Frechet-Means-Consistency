@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeSimpleVariance",
+ "source": "10dd962004025875b522ffeae3feaf20c4a9c8a81e33cc9df8d866bf2192a1e0",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ad87be52d097e543999676e83319ad87d240d4a34028930da84d74cdfb8837ee",
+ "seconds": 2.46,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeSimpleIntegralBounds"
+ ]
+}

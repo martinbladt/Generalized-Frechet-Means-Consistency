@@ -1,0 +1,15 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/TwoPointPowerInterval.lean:104:43: warning: Variable name `hExp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/TwoPointPowerInterval.lean:116:43: warning: Variable name `hExp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/TwoPointPowerInterval.lean:127:43: warning: Variable name `hExp` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

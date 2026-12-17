@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FinitePartialPermutation",
+ "source": "f9cfa6be27364a458189a16186ea5cb29460e5c82b32a4a398ad0279828d771a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d30fb0a8b08d14c8c1600788f163be0888459f268c709ee99614523a7aa000f9",
+ "seconds": 1.23,
+ "imports": [
+  "PHI1Paper.ProperTreeSymmetry"
+ ]
+}

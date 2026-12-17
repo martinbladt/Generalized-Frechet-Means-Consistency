@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.RationalTreeProbabilityMeasure",
+ "source": "64df3bbbfbed28fc29af3e68587feef401ea81e6f87b573730e08b96ced2f004",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1978aa09b05976fbab3d6262761c2349bf36d7b1254cbaeefa4fa4a367380d81",
+ "seconds": 1.97,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutFiniteAtomicIntegral",
+  "PHI1Paper.RationalTreeJointFormula"
+ ]
+}

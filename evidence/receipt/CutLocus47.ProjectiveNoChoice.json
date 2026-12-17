@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveNoChoice",
+ "source": "d910aef4ba311af8a2f7225ba1063c44c5554bf311beb0996daef9cc690c1b0e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "339517f7fdac75153013459e75a529ecbee99a58662f7db825f3c6ed6af4bba9",
+ "seconds": 16.33,
+ "imports": [
+  "CutLocus47.ProjectiveOrder"
+ ]
+}

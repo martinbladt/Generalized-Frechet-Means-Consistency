@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.RelationalMeasure",
+ "source": "9d3ce9f526a0fb4917b9c74eba916ee4e89144fa10eed7f143e4e1f71d49bdf5",
+ "code": 0,
+ "log": "ca9960e6db055506d5acf941faeae03bfc5c92f128c4617eefb652df8c633c98",
+ "olean": "b824694a8b2510945d089eacfd0b3f275a28b019bb8f94089b52f140b7508371",
+ "seconds": 2.2,
+ "imports": [
+  "PHI1Paper.FiniteIntegralCore",
+  "PHI1Paper.Native.ChoiceFreeCutFiniteAtomicIntegral",
+  "PHI1Paper.Native.ChoiceFreeCutMeasureBudgetedSum"
+ ]
+}

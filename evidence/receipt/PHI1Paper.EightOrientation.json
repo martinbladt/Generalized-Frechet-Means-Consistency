@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EightOrientation",
+ "source": "e280382548ea7d511102c6d33a0896595afaff07bf0f430e207e8ebf519fbc33",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f7b3c725ecda9c94345e3668c028d02ef72a3d4b3b921fef9dcae8a60b166f95",
+ "seconds": 2.38,
+ "imports": [
+  "PHI1Paper.EightAxis"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreePHI1TreeHierarchyParent",
+ "source": "b971f83bf79cdb2122e49feaf3feca3ae040b838810bd89d9b436fee1e397f56",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "af71ffb8a685df21cc2df24787bccceb532740ca671207b4e7b9eb77bfdadd24",
+ "seconds": 1.23,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeHeightCells"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeAlmostSureDyadicAverages",
+ "source": "e16778ac2de4280202cacec8068adedf56d4c3b7ef665ba028905202fda1b83e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "98825a651e6bd0e6e1b7f22cf5d428a13900d47b9cf9f7d47e788d4759d0ebb9",
+ "seconds": 1.46,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeAlmostSureAverages"
+ ]
+}

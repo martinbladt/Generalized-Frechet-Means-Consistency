@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CenteredVaryingLosses",
+ "source": "c522e6b55b3cb2e8377f0c4b601a99d4b955203b09d5ad09d3170d00eb962360",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "714f613fe9dd0e04e7b4459286581a3454478ad48bc940a95b42bf3d85a7556b",
+ "seconds": 3.11,
+ "imports": [
+  "PHI1Paper.CenteredAnchor",
+  "PHI1Paper.CenteredHausdorff"
+ ]
+}

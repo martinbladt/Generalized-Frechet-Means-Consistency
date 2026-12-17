@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.CompactArgminCompactness",
+ "source": "447012b750404775d646e579e6e037540dcb55218f4a460cf1f2715ffee55b36",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a9af5e119577a72c8bca0c80aeee48574995993d0a1983937418c23a69e8279c",
+ "seconds": 1.61,
+ "imports": [
+  "PHI1ACFree.CompactArgminConsistency"
+ ]
+}

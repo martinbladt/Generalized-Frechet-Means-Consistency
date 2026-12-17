@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.TreeConvexity",
+ "source": "cba8d68441f74bcb6ca3e6d4260f04d3a76db8ebab3380a98c23cfcce4e7c66c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1a40b105de8ba770de60c4b8c3055d204fa04d3e2bd70d3fa186718774826dac",
+ "seconds": 2.64,
+ "imports": [
+  "PHI1Paper.TreePairOrbits",
+  "PHI1Paper.TreeRayCoordinateBridge",
+  "PHI1Paper.TreeWalks"
+ ]
+}

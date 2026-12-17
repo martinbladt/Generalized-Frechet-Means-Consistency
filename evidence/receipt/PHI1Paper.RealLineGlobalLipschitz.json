@@ -1,0 +1,16 @@
+{
+ "module": "PHI1Paper.RealLineGlobalLipschitz",
+ "source": "8805f11410aea814756cc0ca0d34b51ee4d31e78ae03a5bf3a8896a0daebd96b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4cee820360e40d48adba57ce7c197b989788967cc3dc62b638fd2811e952a521",
+ "seconds": 3.24,
+ "imports": [
+  "PHI1Paper.ArticleSamplingCore",
+  "PHI1Paper.ConvexAffineLipschitz",
+  "PHI1Paper.CutIntervalCompactness",
+  "PHI1Paper.LossSequenceCompact",
+  "PHI1Paper.ProperSupportCore",
+  "PHI1Paper.SupportIntegral"
+ ]
+}

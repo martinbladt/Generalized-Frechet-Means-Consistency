@@ -1,0 +1,16 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/TreePairIncidence.lean:111:8: warning: This simp argument is unused:
+  ite_true
+
+Hint: Omit it from the simp argument list.
+  simp only [upperPairs, ̲List.map_append, ̲List.map_map, ̲List.sum_append, ̲Function.comp_def,
+          i̵t̵e̵_̵t̵r̵u̵e̵,̵hzero, ̲↓reduceIte, ̲add_zero, ̲zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/TreePairIncidence.lean:111:43: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  simp only [upperPairs, ̲List.map_append, ̲List.map_map, ̲List.sum_append, ̲Function.comp_def,
+          ite_true, ̲hzero, ̲↓reduceIte, ̲add_̵z̵e̵r̵o̵,̵z̵e̵r̵o̵_̵a̵d̵d̵_̲z̲e̲r̲o̲]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

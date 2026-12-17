@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreePHI1TreeConeAction",
+ "source": "49fba63628727aecac45ed8a18462d9a162f9ae8ef2b50159aed0467051941bc",
+ "code": 0,
+ "log": "c3dcb87f4afc3aea67d08331d44684ff2490e6f2f8e15e739aba7cf1065a871c",
+ "olean": "0524e503ae7d26d8c2b75f2569cbc309f787a6c055c74eb45481a96685079875",
+ "seconds": 3.82,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutSqrt",
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeCellAction"
+ ]
+}

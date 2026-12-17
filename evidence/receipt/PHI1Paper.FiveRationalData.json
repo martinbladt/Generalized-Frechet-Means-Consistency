@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.FiveRationalData",
+ "source": "8033599432aa4f8c3c7d6ebdf307425524edb766191712eeb39972bdff4b8c52",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6a40080efb58ceca523bd7a28359853e81ed9fd2140a6c93c401544fc61cb6c6",
+ "seconds": 6.48,
+ "imports": [
+  "PHI1ACFree.QuotientTreeEquivariance",
+  "PHI1Paper.CensusTable5",
+  "PHI1Paper.FourSupport",
+  "PHI1Paper.FourTestData"
+ ]
+}

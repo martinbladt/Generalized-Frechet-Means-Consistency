@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.AtomlessCountableCover",
+ "source": "1ad7a1a49cc96b96f4a4db64e77b7b49d9bbd53c0c81fa624b9cb807965213f6",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a9b969dd30267daba77795f22fa4b8b9d7944483d38c572df9165bb349a460db",
+ "seconds": 1.42,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutMeasureLimitsOfEM"
+ ]
+}

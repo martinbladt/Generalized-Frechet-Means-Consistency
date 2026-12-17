@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutRing",
+ "source": "29841ff5ce9f54ac2318224b5cea28a5f9c9dfa44a818e7d34e131d66e0865ab",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "742860637d6d6bc8c08da8658ab757674f23ee241b7abb405b1d0cc1e0bd07a4",
+ "seconds": 1.49,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutSignedProduct"
+ ]
+}

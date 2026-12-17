@@ -1,0 +1,16 @@
+{
+ "module": "PHI1Paper.AntipodalProbability",
+ "source": "79ed0d3f012d56eb316551cb1c05c58c8a84d5dbd3b29c5222c04fe458ad2379",
+ "code": 0,
+ "log": "68092f6258b95309783fa9fe0d61279d640857b834fe0e814c1aadc473d47c5d",
+ "olean": "fe5f2d37fe932b5067f50d703376da10e20c158e302643e5fc55839530fd6f69",
+ "seconds": 2.9,
+ "imports": [
+  "PHI1Paper.ExchangeDominance",
+  "PHI1Paper.FiniteIntegralZero",
+  "PHI1Paper.Native.ChoiceFreeCutBorelRadialObservables",
+  "PHI1Paper.ProperSupportCore",
+  "PHI1Paper.RoundAngularMeans",
+  "PHI1Paper.SupportIntegral"
+ ]
+}

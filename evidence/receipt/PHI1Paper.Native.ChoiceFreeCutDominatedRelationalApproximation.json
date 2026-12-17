@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutDominatedRelationalApproximation",
+ "source": "527074034f8dd9bbddbe70f09be4b0ea27fbff199ca844c8c1ce97339f228a40",
+ "code": 0,
+ "log": "9074516c91c9d6630ebda9ca9ee4356982666b19bfc4267aa19b42b6da44e405",
+ "olean": "023ed8a8b925c09e7fcf683378b2802d8468317679be30c81dea31b7cb759867",
+ "seconds": 2.27,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutRelationalQuantization",
+  "PHI1Paper.Native.ChoiceFreeLocalizedBrackets"
+ ]
+}

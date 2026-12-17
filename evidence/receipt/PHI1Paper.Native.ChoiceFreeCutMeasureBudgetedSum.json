@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutMeasureBudgetedSum",
+ "source": "823558b8368dd47b9b659d615070fad05bc7491566f92f19b4a049238068b493",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "73dcce2e96e255deaf484eab62c0f9dad5426aadea5b98d9c02e602aebee149a",
+ "seconds": 1.81,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutLocatedPositiveSeries"
+ ]
+}

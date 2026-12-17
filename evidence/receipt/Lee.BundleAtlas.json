@@ -1,0 +1,11 @@
+{
+ "module": "Lee.BundleAtlas",
+ "source": "2cf3413b5db2e81982303510f3047800485bb21e68efbb788d64a1ac7baa7091",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1ac5c2994cfea750946234f35479c7bf8f88e1e0177b47cda26082f4c5b3c98b",
+ "seconds": 11.82,
+ "imports": [
+  "Lee.ExteriorTopology"
+ ]
+}

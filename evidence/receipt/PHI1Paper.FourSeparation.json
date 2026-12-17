@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FourSeparation",
+ "source": "cf84ba74e245dccbaec30707d813a13f0d28185c6d0ac859555f7a9250418f67",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e838a5b967002b0ca8add6912fcdea115f9d5c85b23fafcc2a3429cf256ca201",
+ "seconds": 2.1,
+ "imports": [
+  "PHI1Paper.FourSupportTest"
+ ]
+}

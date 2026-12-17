@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.SmallLeafProbe",
+ "source": "9496d5896137b4806d1163c79ef24e9c23365dc9d5650b251da76192d4c8c140",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7645867b3d5ee85d3a35f53535ac351ee1de633aa8df72fcdccc391ff7f847b0",
+ "seconds": 2.12,
+ "imports": [
+  "PHI1Paper.FourSupport",
+  "PHI1Paper.SupportedDimension"
+ ]
+}

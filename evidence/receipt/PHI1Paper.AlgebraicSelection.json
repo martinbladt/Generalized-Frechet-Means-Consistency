@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.AlgebraicSelection",
+ "source": "ccb99423fa47d9166eecc95bae3e64034396685faaf93701c9ddb947a1eb0b14",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "282d9c31418d6e78ebb3912081714212bbfd073157051ba7727e280635978202",
+ "seconds": 2.03,
+ "imports": [
+  "PHI1Paper.CutUniqueValue",
+  "PHI1Paper.LossCatalogCompactnessCore",
+  "PHI1Paper.SharpGramFactor"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveOscillator",
+ "source": "fa7d8edcd58654b17596d2bf0e70c9c195291dfcda0f095b6a579ca30026bd20",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7a181caf41bb692df412e9c135a7213bd370fae880561c7649b018df972bb49b",
+ "seconds": 10.2,
+ "imports": [
+  "CutLocus47.ProjectiveScalar"
+ ]
+}

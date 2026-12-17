@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.FourAlgebraic",
+ "source": "d80e60cb34e2bdf57ba1856d4e81af245fbc4da10efff223a7157e8274ddd3ab",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "632d29fc6c67461f1165119d88bbf4ac6962a827d9bcadb08ccd1c147b4d36aa",
+ "seconds": 1.83,
+ "imports": [
+  "PHI1Paper.AlgebraicLift",
+  "PHI1Paper.FourAlgebraicFactor",
+  "PHI1Paper.FourComplete"
+ ]
+}

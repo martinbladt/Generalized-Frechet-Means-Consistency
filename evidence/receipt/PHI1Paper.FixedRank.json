@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FixedRank",
+ "source": "2b3da796af4698e5532692cf4fe4a4795375d217fb0c46011410eb4803aa116a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e10beeda34373922c24ccb7b096d16adcd93d2b505db4f91cf7fe68646408425",
+ "seconds": 2.61,
+ "imports": [
+  "PHI1Paper.FixedProjection"
+ ]
+}

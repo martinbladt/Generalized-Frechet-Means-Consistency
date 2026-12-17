@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.GroupExchange",
+ "source": "c1a3d5d7b79aae73c3b3d4e4b110eaabffe443dd1af87e11d127f58eb7bf56e3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0bf81db16e50e8d7943c7ab3ece9ce04d2f17c65775aa86fa5a9f11211f45e32",
+ "seconds": 2.83,
+ "imports": [
+  "PHI1Paper.GermExchange",
+  "PHI1Paper.HomogeneousMeans",
+  "PHI1Paper.PositiveExchange"
+ ]
+}

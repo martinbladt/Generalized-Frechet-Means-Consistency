@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.CollisionOpenness",
+ "source": "ab4ea4af32ab5260d8e9e516e3e4f32e0b26d17272cd4d6d706216e83e80f36e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d769b95a49834b6f4e479e6112408d0abc3555620c55e501404a1fb5fc527e8d",
+ "seconds": 2.9,
+ "imports": [
+  "PHI1Paper.AlgebraicSample",
+  "PHI1Paper.PolynomialTube",
+  "PHI1Paper.TreeGramCollisionCriterion"
+ ]
+}

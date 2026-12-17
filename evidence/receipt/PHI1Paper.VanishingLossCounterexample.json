@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.VanishingLossCounterexample",
+ "source": "8bb0eed49f943b90abb1cb0d63da568a5d17fb5216f0a757541d8798320cc3d9",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1933e6e4a2c556f3defc249bbc001c6af95f553ad47f8e7aa249e6d9c804749c",
+ "seconds": 2.02,
+ "imports": [
+  "PHI1Paper.PerturbedLinearCounterexample"
+ ]
+}

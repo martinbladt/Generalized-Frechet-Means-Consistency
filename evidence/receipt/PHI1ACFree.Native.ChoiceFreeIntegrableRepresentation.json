@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeIntegrableRepresentation",
+ "source": "6c167c7dbc4449c00ca0e998b2ebb8e7713882b89557af2efa370c2b92052a64",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ea4a573a77c2c0a903c0dc86b5a58c84f772e5a16671851e4f7a7f057c0266f3",
+ "seconds": 2.3,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeL1Completion"
+ ]
+}

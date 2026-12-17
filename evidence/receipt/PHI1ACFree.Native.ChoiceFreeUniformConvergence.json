@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeUniformConvergence",
+ "source": "364e93c1c824e44fee3238921cdac476cf7569e757b61a8900dd37431a8a4769",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2548439b75c57373275b5a456ea11f0d9ed0e87ce5c367ccfbc8a990deeff063",
+ "seconds": 2.49,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutDistance",
+  "PHI1ACFree.Native.ChoiceFreeMeasureLimits"
+ ]
+}

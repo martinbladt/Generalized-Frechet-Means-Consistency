@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.CutScalars",
+ "source": "557497ec0a68abc138a85fa26d4ea7c4a76787aa9f283a480bc863cb967da71e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a941663a378b808bbc925bec4088168525e1a2301d088254e829678392a3138a",
+ "seconds": 1.29,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutReciprocal",
+  "PHI1ACFree.Native.ChoiceFreeRational"
+ ]
+}

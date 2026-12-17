@@ -1,0 +1,13 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeSimpleIntegralBounds",
+ "source": "667dbb4fc7f6fcd88ff5f5f2a6c6d9669a9f80d8af975cc87e10752e0deb19e2",
+ "code": 0,
+ "log": "5309de4d9958d9ef09068fb15974f806bca75870f17a3543a983f8acbf19bb90",
+ "olean": "d4f4b84bd11fd25ace2fb551993ec9bdb86c005d9a2e7090378382e0890bcc69",
+ "seconds": 2.2,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutDistance",
+  "PHI1ACFree.Native.ChoiceFreeCutReciprocal",
+  "PHI1ACFree.Native.ChoiceFreeSimpleIntegral"
+ ]
+}

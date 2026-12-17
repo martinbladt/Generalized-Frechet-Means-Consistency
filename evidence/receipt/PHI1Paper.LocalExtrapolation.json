@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.LocalExtrapolation",
+ "source": "6fef8e68f8f29c5b9c41449e6ab14a75a1c1d43083ab32ef8f581df7b5c12407",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0b742c92902376f109c9fd4c2a2a220e8f672f7e6d3ee1b4c917267a42dde0d3",
+ "seconds": 4.45,
+ "imports": [
+  "PHI1Paper.CanonicalRay",
+  "PHI1Paper.GlobalOuterNull"
+ ]
+}

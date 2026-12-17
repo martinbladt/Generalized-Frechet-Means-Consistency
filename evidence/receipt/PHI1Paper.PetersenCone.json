@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PetersenCone",
+ "source": "c32b38eadf1316d171c1bc8a2b8daa3420f15a4c819f905c2a08785c73cbd4a4",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6b20f73ff9bbf2dee755c5d4077b82a942f7acba797739ca9988bd7819912941",
+ "seconds": 2.63,
+ "imports": [
+  "PHI1Paper.FourFlatten"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreePHI1TreeClusterIncidence",
+ "source": "227dfb42e98a6e16399518fafec7f1fdb84212972522dec2209af6bfe0311adf",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "581aed048e8bc691d29dc75e828bdf3262f8bbab6f156111a926abbad6b73b33",
+ "seconds": 3.4,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeMatrixBridge"
+ ]
+}

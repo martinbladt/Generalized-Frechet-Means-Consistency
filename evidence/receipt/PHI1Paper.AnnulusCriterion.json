@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.AnnulusCriterion",
+ "source": "3def4841dbc5d22631ccdabec58cbd550e4dfe5586de15aa99bbda112fec5a4f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "dc601b5e9ef5cbaa0cd1374ee7ec4f5f60bf11def7c62ddc3f68db2052b39543",
+ "seconds": 3.37,
+ "imports": [
+  "PHI1Paper.BadAnnuli",
+  "PHI1Paper.RampTransfer"
+ ]
+}

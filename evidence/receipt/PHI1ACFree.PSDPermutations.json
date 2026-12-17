@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.PSDPermutations",
+ "source": "bb39c80ae52e3d814ee248a3972ee2dc3e2da8740581d9271f6227ac49528ace",
+ "code": 0,
+ "log": "b68b05cc746c997cce807f49990fef068d59b6931618dfb20e523cb9c326cf25",
+ "olean": "fb2eb9e880c840d0311d66e29b0eaee7f2ddcc42917774adf5cd6d8895491a6d",
+ "seconds": 1.51,
+ "imports": [
+  "PHI1ACFree.PSDQuotient"
+ ]
+}

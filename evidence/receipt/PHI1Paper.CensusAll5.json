@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.CensusAll5",
+ "source": "6043268450314df89376009adb023af0eff14ba2f64cb9a57698db8cabc3eb4a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ab3f4a2959d95a231149989c35ef6d562f925a85ddcbefcf26f6bf2e71444ae5",
+ "seconds": 79.96,
+ "imports": [
+  "PHI1Paper.CensusChunks",
+  "PHI1Paper.CensusDescent",
+  "PHI1Paper.CensusList5"
+ ]
+}

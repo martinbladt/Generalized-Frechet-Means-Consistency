@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutMeasurableIntegrableSLLN",
+ "source": "73c7a1477b2ae49f4545d8099f1b1e956fc560312a9d3ae98b184f72a317090c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0656aa3ca9914b4f326f4a762f7ceba0f3f5f5fddf5a7882fb3ae0e72380954c",
+ "seconds": 1.13,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutIntegrableSLLNOfEM",
+  "PHI1Paper.Native.ChoiceFreeCutMeasurableScalarOperations"
+ ]
+}

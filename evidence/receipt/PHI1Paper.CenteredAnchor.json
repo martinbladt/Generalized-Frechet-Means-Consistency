@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CenteredAnchor",
+ "source": "20bbed8756f3ef925594e9cddff45451b337dee1c1563ad837528ca225e554af",
+ "code": 0,
+ "log": "c94ce95b792f26e3a68bc0d45182a6cd6eceb0bf4e100d379c19953d2fb0dc3d",
+ "olean": "83c175791adc2d24019c088f3bd0fd886bf698598e271c61a0377df3e9a01e1c",
+ "seconds": 3.31,
+ "imports": [
+  "PHI1Paper.CenteredRadial",
+  "PHI1Paper.UniformRadial"
+ ]
+}

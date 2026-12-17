@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.SegmentBisector",
+ "source": "da7d68f72cf12a8a3ad4f5b50479c2c6e13ad69e6627f275bf836a6ffd3b3327",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "60068ada3e53e30db483bf193f962b03c7d57792b5dcfeac65381236d0888a4a",
+ "seconds": 1.84,
+ "imports": [
+  "PHI1Paper.ChartDensity",
+  "PHI1Paper.MetricDifferential",
+  "PHI1Paper.NormalProperness",
+  "PhiMeans.Geometry.ChoiceFreeCutRadialBisector28"
+ ]
+}

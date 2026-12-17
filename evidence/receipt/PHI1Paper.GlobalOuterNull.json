@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.GlobalOuterNull",
+ "source": "f0fc7cfe55819fbf1fe2d63c675000863005bdaca2ba43ca39ff32fb772ce1db",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fc346687218d36be6267bbde20b5171269bac65a30599d00861dcb1e4386d82d",
+ "seconds": 2.13,
+ "imports": [
+  "PHI1Paper.CodedRows",
+  "PHI1Paper.DiagonalBudget"
+ ]
+}

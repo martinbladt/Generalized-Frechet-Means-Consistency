@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FourTestData",
+ "source": "a4e82a64c4a7e7d9eddb79e87b3c0151fa9d157e787835120ce71b8b01c6ac53",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3d2b587a6fcf42fe6532e82532743ff9cd4823e714606d7efe07e93563c25a52",
+ "seconds": 1.69,
+ "imports": [
+  "PHI1Paper.FourSeparation"
+ ]
+}

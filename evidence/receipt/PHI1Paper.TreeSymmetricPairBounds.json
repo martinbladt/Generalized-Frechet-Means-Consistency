@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeSymmetricPairBounds",
+ "source": "5a9f85d1526fe109f53eea13fb5913219528bc0066f6c4b3d514e95a710d339d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fabf1ba18adce151715d1cd8b7966babb4bfa28cd59a41da8c7d31b3ab682e84",
+ "seconds": 1.93,
+ "imports": [
+  "PHI1Paper.TreePairStructuredMatrix"
+ ]
+}

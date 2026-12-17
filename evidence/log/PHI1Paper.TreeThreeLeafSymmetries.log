@@ -1,0 +1,6 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/TreeThreeLeafSymmetries.lean:199:28: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/TreeThreeLeafSymmetries.lean:199:28: warning: 'exact (hxy.trans hyz).symm' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

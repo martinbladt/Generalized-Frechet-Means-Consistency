@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LocalOpposites",
+ "source": "8678dee4eafa969e1a44e59df6fbb472b4af263ebe7e80b9ceedf4307c01f189",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "42c0f6e17a7ab0ffde642187ef7d61386946911bd6e84538b07234ce946afa5c",
+ "seconds": 2.35,
+ "imports": [
+  "PHI1Paper.MetricIntervals"
+ ]
+}

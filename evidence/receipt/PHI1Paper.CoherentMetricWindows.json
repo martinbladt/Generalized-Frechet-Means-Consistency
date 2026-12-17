@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CoherentMetricWindows",
+ "source": "a29721cb4549af8c6fb4a5961979f33d4ffc0fe1d3231aa2ef102ff86b2213b1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ae9dcff70d75a09b6feb49ede816fe26aca840d2c7003fbac8627480bf15340d",
+ "seconds": 2.07,
+ "imports": [
+  "PHI1Paper.BorelDistanceTools",
+  "PHI1Paper.FiniteIntegralCore"
+ ]
+}

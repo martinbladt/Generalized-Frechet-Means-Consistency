@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.NormalizedCompletion",
+ "source": "85a8fbc737e661d4fec089c9a6f25f69be9d3191074476481c5b656d7b350fd2",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "51882c6b5abc4cee0c36cc032fff295b5bd447a1d01f19fde570d727ea5e9d3b",
+ "seconds": 2.08,
+ "imports": [
+  "PHI1ACFree.CutAtomCompletion",
+  "PHI1ACFree.ScaledAtomForm"
+ ]
+}

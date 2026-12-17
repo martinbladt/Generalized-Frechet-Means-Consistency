@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.HausdorffDistance",
+ "source": "5a31b92163d58c8ef649a949030227434a7fbe626d10b86e1da6bc927ad6ba72",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fda038c934156edf13e519a685270120cc2c3aeecab587b67132e7f31a15f614",
+ "seconds": 1.55,
+ "imports": [
+  "PHI1Paper.ArticleSamplingCore",
+  "PHI1Paper.CutSupremum"
+ ]
+}

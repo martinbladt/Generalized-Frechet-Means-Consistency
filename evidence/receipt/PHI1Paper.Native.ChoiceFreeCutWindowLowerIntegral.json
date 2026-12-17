@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutWindowLowerIntegral",
+ "source": "b58e10708e095ebcb2ec51c9e4f1d740cf5f2f466a9e68df032aaf4f279de578",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "dff7b90a489f91cce6e775ae41927506fb5f6a9ebaed63964ee7b2b4cc23235d",
+ "seconds": 3.26,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutAdditiveLinear",
+  "PHI1Paper.Native.ChoiceFreeCutMonotoneMeasurableRays"
+ ]
+}

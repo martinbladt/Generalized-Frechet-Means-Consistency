@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.FinitePacking",
+ "source": "c493cd272525e7806a5c33aef9c39ff4afdea7f61af6a03038d9abe4cf8c9a5a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "337a49f1e1d13bd2e223194a3c8d3494728a78af1a53ad501a3950bc5e5a841d",
+ "seconds": 2.41,
+ "imports": [
+  "PHI1Paper.FiniteSeparation",
+  "PHI1Paper.Native.Geometry.ChoiceFreeCutRationalGrid"
+ ]
+}

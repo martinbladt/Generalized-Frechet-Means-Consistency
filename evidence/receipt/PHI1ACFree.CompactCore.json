@@ -1,0 +1,13 @@
+{
+ "module": "PHI1ACFree.CompactCore",
+ "source": "f542d479bb5c11c52d701a6a70599fcd170826708b4efbe3bf24c606e2405afb",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "bca84c989b49ccc929060b9018211d28ea2ef025d34735d923ab418448e40f93",
+ "seconds": 1.8,
+ "imports": [
+  "PHI1ACFree.CutScalars",
+  "PHI1ACFree.Native.ChoiceFreeCutTopology",
+  "PHI1ACFree.Native.ChoiceFreeScaleBalance"
+ ]
+}

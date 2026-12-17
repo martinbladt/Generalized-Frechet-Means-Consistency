@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CensusOrbit4",
+ "source": "e7f7c9f1bdaef0c0130bba59fe0cc9a4b28bbae6509bb9cd2aeb5bc20795ea9d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f4cf38199a3778af0712d5b5bb36ebfe9f675ab88489ed599dda51ec15e46865",
+ "seconds": 25.74,
+ "imports": [
+  "PHI1Paper.CensusAll4",
+  "PHI1Paper.CensusConjugacy"
+ ]
+}

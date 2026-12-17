@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutNonnegativePower",
+ "source": "a8f467ef2c0ff059e0d1446986d9e3bbfb1c946069098b58a0342ed1282fab3c",
+ "code": 0,
+ "log": "ec38a8e7176637e3d8172c85c8c2542a021a42c3a97c4f1e0eb11147de39664d",
+ "olean": "4558ac0b622a57a0bb5054be8a88688e27ac49e9ead6f1808d30cd24a57d1e8b",
+ "seconds": 2.05,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutPowerLoss",
+  "PHI1ACFree.Native.ChoiceFreeSimpleIntegralBounds"
+ ]
+}

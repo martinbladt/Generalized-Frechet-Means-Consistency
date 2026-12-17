@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CrossingRegions",
+ "source": "69121b3482a072e07678b8ce24062102cb78a059802039ea724fe1332774aa36",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ed3d2d7bdeb607f297b9ada3399e7c3676fb05b028563f6446699b94d42df3d9",
+ "seconds": 2.32,
+ "imports": [
+  "Lee.ExteriorAlgebra",
+  "PHI1Paper.TreePairOrbits"
+ ]
+}

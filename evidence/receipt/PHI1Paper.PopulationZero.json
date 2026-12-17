@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.PopulationZero",
+ "source": "b613735b1e8ee794075cb6b628632cb8fd4524801139db2767e82982f619b011",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8ba5874684d3481abb493afe3a864c0c8f34d3566374b0c85ace7c92f778623e",
+ "seconds": 1.66,
+ "imports": [
+  "PHI1Paper.FiniteIntegralZero",
+  "PHI1Paper.Population"
+ ]
+}

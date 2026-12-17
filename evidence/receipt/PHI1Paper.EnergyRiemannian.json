@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.EnergyRiemannian",
+ "source": "626eda75e9f3181b1ae0371db32842bd6fcd634ac307042070579a18eeae9098",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "85b5e8df5f0345462c44666e511693d74369bc84861b5dee3f00e8f2d0bd2fa5",
+ "seconds": 17.54,
+ "imports": [
+  "PHI1Paper.EnergyLength",
+  "PHI1Paper.IntervalScalarCalculus"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutMeasureLimitsOfEM",
+ "source": "d68dc65fbbfd004d1147240ab983bcb70cf259af38bf417082f9b6cc243c1f36",
+ "code": 0,
+ "log": "b74223c9a11923d212fe14561500d0dc2f99389d355a7838da3e78712b651098",
+ "olean": "dbd3722d0fba775c3ef78a913cb6e0eb5d999353efd81358af6b0d200d5c1d80",
+ "seconds": 1.28,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeMeasureLimits",
+  "PHI1Paper.Native.ChoiceFreeCutCanonicalNullEvents"
+ ]
+}

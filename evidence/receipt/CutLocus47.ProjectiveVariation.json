@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveVariation",
+ "source": "6e55bacc1c4f0485b515045ff04d1b3596665da87fa41ec044098914c8df5f86",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "77ed34eb6b68b922825a57602a823b4a2a80ee6e81af86dc4405ebf6131d60c9",
+ "seconds": 69.67,
+ "imports": [
+  "CutLocus47.ProjectiveManifold"
+ ]
+}

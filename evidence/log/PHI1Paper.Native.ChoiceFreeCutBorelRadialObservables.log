@@ -1,0 +1,6 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreeCutBorelRadialObservables.lean:64:8: warning: automatically included section variable(s) unused in theorem `_private.PHI1Paper.Native.ChoiceFreeCutBorelRadialObservables.0.PhiMeans.ChoiceFree.distance_to_anchor_contracts`:
+  [MeasurableSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

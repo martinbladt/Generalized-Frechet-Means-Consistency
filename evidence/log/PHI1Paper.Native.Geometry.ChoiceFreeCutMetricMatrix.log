@@ -1,0 +1,9 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/Geometry/ChoiceFreeCutMetricMatrix.lean:214:15: warning: Private declaration `solvePositiveDefinite` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/Geometry/ChoiceFreeCutMetricMatrix.lean:216:42: warning: Private declaration `solvePositiveDefinite` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/Geometry/ChoiceFreeCutMetricMatrix.lean:215:18: warning: Private declaration `solvePositiveDefinite` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.

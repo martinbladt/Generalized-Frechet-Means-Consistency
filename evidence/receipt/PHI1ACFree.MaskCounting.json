@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.MaskCounting",
+ "source": "c490ae490a9f4c07a462fb486471d5482bbe0e19414e49ac30a79c115a18345a",
+ "code": 0,
+ "log": "b39087bacb00e1c098f9ffe196aaf352d8ba6880a3429acddeaad18650500417",
+ "olean": "e0e1a06fd8ac530e85d296adafa2f9e3a057099866e9d4a1338045fc0c40977c",
+ "seconds": 2.27,
+ "imports": [
+  "PHI1ACFree.MaskStructure"
+ ]
+}

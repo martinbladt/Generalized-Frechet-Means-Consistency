@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.GeneralArgmin",
+ "source": "cfefe8d3f1209dfafcf5e394ada9fd52740db25fe289a333a181baf56ce989ed",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6b77ac9cfbbed130ea5397d4a7eb8f358f0c68c47e064dbee3fb450a13701aae",
+ "seconds": 2.69,
+ "imports": [
+  "PHI1Paper.CenteredHausdorff",
+  "PHI1Paper.CompactLocalization"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "module": "PHI1Paper.Audits.DeltaCyclic10",
+ "source": "fcb9dda826576f66e7aa8363ff3415a2634e77c4bbfa7624ff3f6992a5fd4252",
+ "code": 0,
+ "log": "6ddb0a56396bab2fed4e3c2a718168daf74a7ce6258c3d6f4eace6ed5d53c0a0",
+ "olean": "475b9ca8fd6e744da7ae8f5b59ac6d546e678d794cc2eab24c5840beeb259f4e",
+ "seconds": 5.74,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.EightAxis",
+  "PHI1Paper.EightCollisions",
+  "PHI1Paper.EightCrossings",
+  "PHI1Paper.EightElimination",
+  "PHI1Paper.EightIdentification",
+  "PHI1Paper.EightMaps",
+  "PHI1Paper.EightOrientation",
+  "PHI1Paper.EightPairing",
+  "PHI1Paper.EightRoots",
+  "PHI1Paper.EightSeparation",
+  "PHI1Paper.EightSystem",
+  "PHI1Paper.EightTable"
+ ]
+}

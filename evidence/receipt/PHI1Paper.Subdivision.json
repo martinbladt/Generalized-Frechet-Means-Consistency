@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Subdivision",
+ "source": "ebbb15702a751e5121d521dbabf0d683e748049e1fec7e28c6d40f8133e2b675",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ee535f6106b4fd2126c2f6b0b12f6d2c79e7016f89cb1237ba4183d6a07d57b8",
+ "seconds": 5.77,
+ "imports": [
+  "PHI1Paper.BalancedVertex"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeIntegrableTruncation",
+ "source": "b9723f0812bc1c54449909dd0c172df5210f74dcc481a45b7b2d7f3608b3294f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e6cf4da3e23520bbb8b495f4ca1bb57216e84bd38ec1bf9f9dedd7d638d14da8",
+ "seconds": 3.15,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeIntegrableOperations",
+  "PHI1ACFree.Native.ChoiceFreeMeasureLimits",
+  "PHI1Paper.Native.ChoiceFreeL1Markov"
+ ]
+}

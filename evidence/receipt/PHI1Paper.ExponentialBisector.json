@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ExponentialBisector",
+ "source": "e934fef3287de4e0d86127aac844572fcfb443e1758969d901a21cf88bb73f18",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "41b0a1f02e2dc2394e41fe8c60e469627150440a1f6e292b989304fe7500123e",
+ "seconds": 2.24,
+ "imports": [
+  "PHI1Paper.RadialPacking"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreePHI1TreeClusterGeometry",
+ "source": "ebd8b346d2beffc4092abf39e5f6d13edf3b66b447b267863821c9b50e7673e3",
+ "code": 0,
+ "log": "916e0eeb8fb062af33cf8f2cc997244edde7ab627b65d5e2f6ed1c9031858d8d",
+ "olean": "951028305662b874ec917c4feb316a54c3e24033be16efb557e0ffdfd4eb4684",
+ "seconds": 4.18,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeLeafAction"
+ ]
+}

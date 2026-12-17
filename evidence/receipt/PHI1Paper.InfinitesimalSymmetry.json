@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.InfinitesimalSymmetry",
+ "source": "65ab56b031614a268652b09d4d2ae265dc34c2d0b90a24f596f7c5fc32e7ac38",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "18495a68aee53fa358d1b62c7ef97f4b8b6624ad127c2b67f2a82c2a5a46d6e5",
+ "seconds": 2.96,
+ "imports": [
+  "PHI1Paper.IsolatedSymmetries"
+ ]
+}

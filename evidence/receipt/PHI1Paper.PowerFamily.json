@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.PowerFamily",
+ "source": "be2c8d0bbb1bd2947f697450931f20435a39cdca779145816e06907a0ebac018",
+ "code": 0,
+ "log": "2732be600140388e1d5c860ef5ff4d14e78affc33c7f388825df74f8aff8ef57",
+ "olean": "e03107428c77d243e67a2986fc1e1181094345762eef71db244cbc751c49f2d3",
+ "seconds": 4.21,
+ "imports": [
+  "PHI1Paper.CutIntervalCompactness",
+  "PHI1Paper.PowerLossExamples"
+ ]
+}

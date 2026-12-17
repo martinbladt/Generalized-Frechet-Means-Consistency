@@ -1,0 +1,12 @@
+{
+ "module": "CutLocus47.ProjectiveReal",
+ "source": "69611858663a775a43b1e801cc9685e41fa748bfe18b28d24803ceb28078f520",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "136a4fe3b2760ee11544fd37be4272e1d19ca58aba35ab81f4d9a21ec563ff93",
+ "seconds": 2.49,
+ "imports": [
+  "CutLocus47.ProjectiveScalar",
+  "PHI1Paper.CutSupremum"
+ ]
+}

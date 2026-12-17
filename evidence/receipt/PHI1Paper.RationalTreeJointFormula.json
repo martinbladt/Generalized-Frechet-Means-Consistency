@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RationalTreeJointFormula",
+ "source": "4485679bd0355778202d737ea5e10012677db81df8f26459f131b9e2e86d8108",
+ "code": 0,
+ "log": "cb9e4e356219b6551d43ef4016b4f6353b31c967ab628a337fbce4f7e914daf4",
+ "olean": "f53a49d4e262ac04d025898ffa5a01cac27f8481c65b844ef64c5b618a94c2a1",
+ "seconds": 1.73,
+ "imports": [
+  "PHI1Paper.RationalTreeCompletion"
+ ]
+}

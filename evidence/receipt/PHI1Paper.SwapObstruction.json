@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.SwapObstruction",
+ "source": "1b8dc0daaebdf30852a7ad938bf378f32d560569d1c61eae892dea26757cd23e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9becd96e133a5a16293142159a332c9cfd68847b3227019049a9a2dbd5b7d4cc",
+ "seconds": 1.35,
+ "imports": [
+  "PHI1Paper.LinkObstruction",
+  "PHI1Paper.SwapPath",
+  "PHI1Paper.ThreeLine"
+ ]
+}

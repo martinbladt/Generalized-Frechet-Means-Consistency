@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveComponents",
+ "source": "17fc558aee99b3170d630a01cd6873f7b7a42593c0ae011296c12a0e883ca18e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4b41714b090c79e633422285352887a8546b15368077bd187499aee3f36d80c5",
+ "seconds": 19.89,
+ "imports": [
+  "CutLocus47.ProjectiveAffine"
+ ]
+}

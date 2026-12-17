@@ -1,0 +1,15 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeAlmostSureAverages",
+ "source": "79cff5b722f08b73274f10f7369f01f980a18ca1b0698722f45c6cf080b40ade",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8bc3816fffe54698e3e2588001caeb295c81e592186e4d2019d08a34f19fd787",
+ "seconds": 1.62,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeMeasureLimits",
+  "PHI1ACFree.Native.ChoiceFreeSimpleIntegralBounds",
+  "PHI1ACFree.Native.ChoiceFreeSummableBounds",
+  "PHI1ACFree.Native.ChoiceFreeUniformConvergence",
+  "PHI1Paper.Native.ChoiceFreeSquareAverages"
+ ]
+}

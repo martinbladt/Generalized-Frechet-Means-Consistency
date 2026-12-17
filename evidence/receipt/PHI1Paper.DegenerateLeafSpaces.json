@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.DegenerateLeafSpaces",
+ "source": "22da2f39ec664f976904bd1dd43fb62dfef466d591a1b487025711270395fdbd",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "de0249aec45c6699367ebb97d5d0f60fdf1ecbf1ee2c74f68eb35ae051c3d842",
+ "seconds": 1.45,
+ "imports": [
+  "PHI1Paper.TreeSourceCompactness",
+  "PHI1Paper.TwoLeafSpaces"
+ ]
+}

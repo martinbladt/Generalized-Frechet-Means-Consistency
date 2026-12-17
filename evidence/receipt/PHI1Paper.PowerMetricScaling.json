@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.PowerMetricScaling",
+ "source": "7f271fe039e245430262f78658482763a0b80255f0b4cc72918162636e08426d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fd4814165c17d724ccc205d27439a55833760848763109eb88c5ebe66cef72c5",
+ "seconds": 2.28,
+ "imports": [
+  "PHI1Paper.PositiveIntegralScaling",
+  "PHI1Paper.PowerLossExamples"
+ ]
+}

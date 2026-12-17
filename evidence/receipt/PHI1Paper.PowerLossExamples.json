@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PowerLossExamples",
+ "source": "4a26a072612b0977a77dfd7cb63c4b8416ed837143a61af0f3b2370cb636d11b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2bad586f29defa16f14ea461ae71ea9fc4b8df3ff8dbb3b0c48fc0d5ab885ac8",
+ "seconds": 3.12,
+ "imports": [
+  "PHI1Paper.IncrementMoments"
+ ]
+}

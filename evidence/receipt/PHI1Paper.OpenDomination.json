@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.OpenDomination",
+ "source": "3cdcaa61590e127a58e703962f24dffd7cf88d62e9fbd31fdac0134a884ac88c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "85f5817b20930b4d93d4de1ba1e2017823c9a106cf54bd8795b2c4f7d0c926f6",
+ "seconds": 3.78,
+ "imports": [
+  "PHI1Paper.MetricIntervals",
+  "PHI1Paper.SpreadTests"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.AtlasIsometry",
+ "source": "1ad3a641e6af4b605b4295c57ceb80241cd754e197f047c4c2febb574ae1df1c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0091c1e8d919b435f1f6e32a00c952945b5471f03d114866efecfe8e072ddeed",
+ "seconds": 72.15,
+ "imports": [
+  "PHI1Paper.AtlasManifold"
+ ]
+}

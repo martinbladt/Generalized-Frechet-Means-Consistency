@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.VaryPolynomial",
+ "source": "a8a932c44b9f1ee8fceff9ebcdf3e63ea66dea0166c467115a825ee71dea14f6",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "119fb5c586a2b24a02ab1d31f2bfe57e90eae4e023edbc833cfd21bce0699bca",
+ "seconds": 2.14,
+ "imports": [
+  "PHI1Paper.PolynomialSlices",
+  "PHI1Paper.VaryScalar"
+ ]
+}

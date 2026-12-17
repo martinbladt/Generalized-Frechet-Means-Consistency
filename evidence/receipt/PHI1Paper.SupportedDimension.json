@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.SupportedDimension",
+ "source": "7b8064d97939223ab6937f5047c3f7300777e3b2e5b0725ce82f1ea14958e316",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "85864ca9a8b446131aa819957fe0c0bab8a08a32e16e7392000108ebfa537e97",
+ "seconds": 2.03,
+ "imports": [
+  "PHI1Paper.BranchAction"
+ ]
+}

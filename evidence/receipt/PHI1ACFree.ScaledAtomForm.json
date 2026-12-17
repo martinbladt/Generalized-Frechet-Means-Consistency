@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.ScaledAtomForm",
+ "source": "5193898fa2545d15f543208f37d0af62efa7df7163530b32456a50c9d465adef",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "bcff74606e91d0ff0660f8fcbed35de28f6de6ab4828dc724a00e9a237df928d",
+ "seconds": 1.18,
+ "imports": [
+  "PHI1ACFree.PartialAtomForm"
+ ]
+}

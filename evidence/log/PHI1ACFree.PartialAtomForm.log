@@ -1,0 +1,18 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/PartialAtomForm.lean:74:0: warning: automatically included section variable(s) unused in theorem `PHI1ACFree.TreeAtoms.Partial.square_nonnegative`:
+  [IsOrderedRing K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsOrderedRing K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/PartialAtomForm.lean:79:0: warning: automatically included section variable(s) unused in theorem `PHI1ACFree.TreeAtoms.Partial.zero_of_square`:
+  [IsOrderedRing K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsOrderedRing K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/PartialAtomForm.lean:86:0: warning: automatically included section variable(s) unused in theorem `PHI1ACFree.TreeAtoms.Partial.zero_of_nonzero_mul`:
+  [IsOrderedRing K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsOrderedRing K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.PowerTangent",
+ "source": "62045bbe9d16b4de029ae2ebeecb5df30a482bc30b998ab5f94f4e1720af352c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0e65d32586f8bc4286dc466c87bc789851d222f2cbb79470115dfd658bb04565",
+ "seconds": 6.81,
+ "imports": [
+  "PHI1Paper.IntervalScalarCalculus",
+  "PHI1Paper.LossElementary",
+  "PHI1Paper.Native.ChoiceFreeCutNonnegativePower",
+  "PHI1Paper.Native.ChoiceFreeCutScaleBalance"
+ ]
+}

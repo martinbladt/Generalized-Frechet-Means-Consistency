@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeTruncatedIntegral",
+ "source": "1917a53d78e4aa04a063e3214798e9bb6483343d2929f683713685eca7caaded",
+ "code": 0,
+ "log": "ff56e0fdac8a10ec5d522d7228389ac7d9c6ac950b5192e26a4e48475239f72b",
+ "olean": "b0ee6ca0a4c5071f695fa5249482c4388e3952a15aef7fef83b846347205d0de",
+ "seconds": 3.73,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeIntegrableTruncation"
+ ]
+}

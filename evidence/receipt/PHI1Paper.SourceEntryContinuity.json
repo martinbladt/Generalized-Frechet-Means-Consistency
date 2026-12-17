@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.SourceEntryContinuity",
+ "source": "9b10b2374e774fc74a26d6bbff5a282c71c8daf88edeb37d76431c9e0654d903",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "caf3750dce2890656bd2b3a71216eba7ef83e52cb0f002ba022c064ab1a0f4d3",
+ "seconds": 1.43,
+ "imports": [
+  "PHI1ACFree.SourceEuclidean",
+  "PHI1Paper.FiniteCutContinuity"
+ ]
+}

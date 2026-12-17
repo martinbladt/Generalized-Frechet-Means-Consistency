@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.KleinPairs",
+ "source": "ef56b872906e3b141b816454b9cdf2caf000dea13daae3a7080ad619df275b31",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "addeeb8e28c4946c2e5b0ad5cceb8f8d16cfb316ca57716f5ba020a2fc2dc8d4",
+ "seconds": 2.2,
+ "imports": [
+  "PHI1Paper.ThreeLine"
+ ]
+}

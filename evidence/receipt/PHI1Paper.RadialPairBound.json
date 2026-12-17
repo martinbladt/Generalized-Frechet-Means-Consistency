@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.RadialPairBound",
+ "source": "c923da72e37a51444bdfb7b12709e47c687e2b7f3d666532fd3565469d45de0f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "95e02ad48268f03f82e5f8419c14c0888312e5264b082136e6538de17340d084",
+ "seconds": 2.13,
+ "imports": [
+  "PHI1Paper.FiniteIntegralCore",
+  "PHI1Paper.LossElementary",
+  "PHI1Paper.Native.ChoiceFreeCutBorelRadialObservables"
+ ]
+}

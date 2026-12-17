@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Audits.DeltaJacobi50",
+ "source": "455f17f16618049c141da544dbdcc72650ba2b9b205cb20c75b585e985c242cb",
+ "code": 0,
+ "log": "cccfac40b255af3f3a09736c3542db95264c1224d1714068d7238d643bc139f9",
+ "olean": "3065441ea9a7444167962a00139eba783d7863d18f62ef57e057048d746fd451",
+ "seconds": 34.44,
+ "imports": [
+  "CutLocus47.ProjectiveFieldEquation",
+  "CutLocus47.ProjectiveJacobiFields",
+  "PHI1ACFree.Audits.Engine"
+ ]
+}

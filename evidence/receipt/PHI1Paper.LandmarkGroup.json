@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LandmarkGroup",
+ "source": "94df8eba85cc110061533feb24bdd84af68453b249f988f3c512e29effcf204b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "896cf5923faf2b7c87a1676ad0e45ab5991f79ee342cf9ef97529d7be451b4f4",
+ "seconds": 3.35,
+ "imports": [
+  "PHI1Paper.LandmarkTable"
+ ]
+}

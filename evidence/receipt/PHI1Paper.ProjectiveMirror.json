@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ProjectiveMirror",
+ "source": "cced762ec58605a5e0f84e7fc9fd498643d2bbd2e1fd64f0bb3fac7e480dccd1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f17c40cb19672825fd386bc195318a46900c940ff7fb918fd5d5bbfa274bebfc",
+ "seconds": 2.33,
+ "imports": [
+  "CutLocus47.ProjectiveConcrete",
+  "PhiMeans.ChoiceFreeCore"
+ ]
+}

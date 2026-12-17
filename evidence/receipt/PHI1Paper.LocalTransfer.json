@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LocalTransfer",
+ "source": "73b2318f43d407469ccfe1a53bcad9389c6f65d8c4a4ea4c9418f0fbd6b5534e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "be08fb31ffb0f596f5b4d4edded185351b4456f5250daecb3ea5079efc92742c",
+ "seconds": 1.76,
+ "imports": [
+  "PHI1Paper.LocalAnnuli"
+ ]
+}

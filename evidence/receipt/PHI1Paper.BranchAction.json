@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.BranchAction",
+ "source": "be0b119918271ad35e895f0bf09d4aa8d75696aea83664130babe94db93c3557",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "512b2c38e3729cf2b6094598cdc4529f59bef8f9b1290bee5cf28dbf4ddb48c0",
+ "seconds": 1.65,
+ "imports": [
+  "PHI1Paper.BranchRank"
+ ]
+}

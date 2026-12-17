@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.FiniteMesh",
+ "source": "5c1407ff7f0576f7a226625c1d33d38c0853977af8a49801b0a372fec5f954ba",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f0abedc84e950a73d9a1459ae119c0af75e2a127664e993841753a7e3ed17eeb",
+ "seconds": 2.67,
+ "imports": [
+  "PHI1Paper.MetricDifferential",
+  "PHI1Paper.Native.Geometry.ChoiceFreeCutRationalGrid"
+ ]
+}

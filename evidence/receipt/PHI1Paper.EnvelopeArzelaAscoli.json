@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.EnvelopeArzelaAscoli",
+ "source": "152417c2d7d0d4516ff72e6204f7f1a2154a928bbe8c49b8b6cab5008b444e65",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "09b6c11d1d1beda22fbf96b7865d43f132531d423b1d6083a4a2c8212bc7bee5",
+ "seconds": 3.31,
+ "imports": [
+  "PHI1Paper.LossCatalogCompactness",
+  "PHI1Paper.LossLocalLipschitz",
+  "PHI1Paper.Native.ChoiceFreeRadialLossCatalog"
+ ]
+}

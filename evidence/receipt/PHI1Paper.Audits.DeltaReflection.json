@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Audits.DeltaReflection",
+ "source": "390e7d88878720dc2d8fc5ab187543c0e828497c959af6d5b5ed4068f45e7845",
+ "code": 0,
+ "log": "3cc45141a1602df430de5bdeefba3dca6634f475a02d2586822caba367404740",
+ "olean": "eb2f1d86b99f60e95c3a2492c97f42ae0b737fd67fa0b2717a40b3c96fc1cf5f",
+ "seconds": 2.07,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.InfinitesimalSymmetry",
+  "PHI1Paper.ReversalExchange"
+ ]
+}

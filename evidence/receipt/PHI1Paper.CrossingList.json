@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CrossingList",
+ "source": "d7c17bb555ea7aa1c8f9722f0cd4b7e4065ee14776587205fac455ce4591da71",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "da3aac2a3daa0b38fb2104f6dfb409d11424bc83d491f0b2400eb9ae2e1bfe31",
+ "seconds": 2.77,
+ "imports": [
+  "PHI1Paper.CrossingProfiles"
+ ]
+}

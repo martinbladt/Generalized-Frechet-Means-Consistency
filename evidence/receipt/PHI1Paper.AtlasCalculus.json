@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.AtlasCalculus",
+ "source": "1e93877008589d6ccbcebae62ac69c9a65a1eaa8784d627e7b9c9688c5a82e4f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6635736d0105eb6bf18b0830c05e2cc4629f304aca855920efd65f91400370e8",
+ "seconds": 5.26,
+ "imports": [
+  "PHI1Paper.AtlasLegs"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutTwoPointPower",
+ "source": "a17fb7e236455d8f5c31c27a7d1d79528285b77bd9df4787a68072b9a69615f0",
+ "code": 0,
+ "log": "61549555ae9d676e55e8a05c7d9f9a4ad0a1b15ab5844bd41f55d0dc28736827",
+ "olean": "576f4ee7efb196c8f65718a9ec92e856b73fb2f7df4d5984ec6b61d6f59a6b19",
+ "seconds": 6.38,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeUniformIntegral",
+  "PHI1Paper.Native.ChoiceFreeCutNonnegativePower",
+  "PHI1Paper.Native.ChoiceFreeCutScaleBalance"
+ ]
+}

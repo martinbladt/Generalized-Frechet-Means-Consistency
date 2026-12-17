@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeLocalizedBrackets",
+ "source": "7a7ae9374aeaf43bd51e9047ab2852dd156b220e526bd5d744c327c3f25243eb",
+ "code": 0,
+ "log": "fbbcaf17635dc24257e37c763cc98e912ecde40a47456f305d8139230d42c492",
+ "olean": "81b3c35da83c4ea97d887e132e734c19791c4b9a1c0d8ecccb462b7b0a0e70cd",
+ "seconds": 4.22,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutConvexBalance",
+  "PHI1Paper.Native.ChoiceFreeUniformStrongLaw"
+ ]
+}

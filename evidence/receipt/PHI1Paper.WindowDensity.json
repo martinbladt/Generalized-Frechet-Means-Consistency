@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.WindowDensity",
+ "source": "fc9e0896b6e8a2026ec182a9e20ed10848f4287ac189e284ac69990a1a24edc5",
+ "code": 0,
+ "log": "1ce88013c1d3dd45e27e79bbbc26d3cdafa845a9ab2dc611f758dc89ce2e9a72",
+ "olean": "ae63b55b3c56f00852bfd00ac44e4e5585855ec45c906027e98787507ee6a753",
+ "seconds": 3.14,
+ "imports": [
+  "PHI1Paper.CoherentMetricWindows",
+  "PHI1Paper.ExchangeDominance",
+  "PHI1Paper.MeasureExhaustion",
+  "PHI1Paper.SupportIntegral"
+ ]
+}

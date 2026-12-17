@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.TreeTopologicalEmbeddings",
+ "source": "2fa3df58c50b200ae580ab26e9e31adc130b90940d7088e7d5481ceb0995b83e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "deeee24b10832d1b5e7ae6f62d0608fcbfc83dfc060ffc8cdeccab0030528fdf",
+ "seconds": 1.94,
+ "imports": [
+  "PHI1Paper.CutCompactEmbedding",
+  "PHI1Paper.TreeCoefficientContinuity",
+  "PHI1Paper.TreeSourceProperness"
+ ]
+}

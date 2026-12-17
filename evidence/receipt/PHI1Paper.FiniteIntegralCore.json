@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.FiniteIntegralCore",
+ "source": "349c3c6ca7f5850918b5bb1a8300f4dd846a5662a244ebb54ca7a321bb6ed8ea",
+ "code": 0,
+ "log": "14a18cb4b9b328a6c5fbfe975fb11e296025e319c0f92fd5fa9f3f2c944c5c94",
+ "olean": "bc87faa928e47645739009e0704d66ab56f898d2100fa5d4e12ad999630647a2",
+ "seconds": 2.96,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutExtendedEquivariance",
+  "PHI1Paper.CutSupremum",
+  "PHI1Paper.Native.ChoiceFreeCutDominatedRelationalApproximation",
+  "PHI1Paper.Native.ChoiceFreeCutWindowLowerApproximation"
+ ]
+}

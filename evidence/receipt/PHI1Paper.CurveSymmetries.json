@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CurveSymmetries",
+ "source": "94970000dd7fab010502c0731cdbaf65da1a3534957e09529fa3d601a5733ba5",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "34a09ec3b9ab41d8439cd87d08cf45899d6e29a847758ac91ec4c45454d79db9",
+ "seconds": 2.89,
+ "imports": [
+  "PHI1Paper.GaussCharts"
+ ]
+}

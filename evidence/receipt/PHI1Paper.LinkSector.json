@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LinkSector",
+ "source": "346333146ac84c945c894399c91eb7579d3fe61739f843856f82a41e15a8c8e0",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "644b988067b977ec65b11b35694bea067145b56fe2fca915e275d89b105b4f05",
+ "seconds": 2.11,
+ "imports": [
+  "PHI1Paper.LinkArc"
+ ]
+}

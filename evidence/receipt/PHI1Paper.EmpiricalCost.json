@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.EmpiricalCost",
+ "source": "41c0450f03cab73e39214c216b976fc41a2b7ae9138dd8ca1f7f58fba55bcf16",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ebe0699aeb58d22013d29d6ef16cc5c5e3e03ee85716529ecb5d4a8138bc29af",
+ "seconds": 0.9,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutTopology",
+  "PHI1Paper.Native.ChoiceFreeSquareAverages"
+ ]
+}

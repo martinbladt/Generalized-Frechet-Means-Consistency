@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RadialSquareSupport",
+ "source": "49bb57f4c4c80396d468988675d55c079037e4b11292a0aa805020d0fcd927af",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "985fee9368ac5e9c2c97d2675a2e8f53a7faedd1ef6a4c473eb4e95e4a447cb3",
+ "seconds": 2.76,
+ "imports": [
+  "PHI1Paper.AntipodalProbability"
+ ]
+}

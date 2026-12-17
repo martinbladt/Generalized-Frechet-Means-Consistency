@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.GlobalPairCriterion",
+ "source": "5e6fe95fd5ffcf6d8b6d15bd27966e7770b615f7a5311a19fabcca33ff12ba05",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ac77976dffb54e06b948a68dd3ce980ff680b7ffaeefe8ccb2dedbccce6abe69",
+ "seconds": 2.02,
+ "imports": [
+  "PHI1Paper.GlobalPairFormulas"
+ ]
+}

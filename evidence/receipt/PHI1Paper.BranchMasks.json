@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.BranchMasks",
+ "source": "61dfe7a2736c3ccccec1b571b67bf8197bcca7b6d0ee9e884e3a03095c7831b2",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "be855572c38f7bb62ec8803954ba8528ffe758a9c9ea98ba90df73398beeb194",
+ "seconds": 2.5,
+ "imports": [
+  "PHI1Paper.BranchCollision"
+ ]
+}

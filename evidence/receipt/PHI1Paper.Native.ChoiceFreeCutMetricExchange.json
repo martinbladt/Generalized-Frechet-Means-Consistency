@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutMetricExchange",
+ "source": "2e7f660b5c5243ce263cfddac48415d8d2f1a018f8b1a388ac3af1daf4854700",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "5d30becdd5fb3688bf8aee9705897924a61151a94c4c5adba01c52fd4c429b8f",
+ "seconds": 1.57,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutScaleBalance"
+ ]
+}

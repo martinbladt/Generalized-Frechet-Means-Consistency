@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeRayPoints",
+ "source": "11e766c8849a89af4db9d5a27fbef8d4aff8b87bfac3237975131cbaf8c52a2b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f438a9a9d32861b7374b6dfd24807622c4813182036854d454870be69b3a8f5a",
+ "seconds": 2.08,
+ "imports": [
+  "PHI1ACFree.SourceCellBridge",
+  "PHI1Paper.ProjectiveCoefficientRealization"
+ ]
+}

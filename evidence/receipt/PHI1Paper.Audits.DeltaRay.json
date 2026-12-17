@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Audits.DeltaRay",
+ "source": "4e2451c23ef1f682371458fbe15e55ffe94a992c33f14dc22401cf938087b4bb",
+ "code": 0,
+ "log": "c24f1473b476a669292f4a5433b96f13112b43b45d5adbabc73b6174e9c30ef3",
+ "olean": "713f53a9b111469831c9dfc5b9671507f030fe9bd053d636849a52b7e7c7aa22",
+ "seconds": 1.87,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.NormalRay"
+ ]
+}

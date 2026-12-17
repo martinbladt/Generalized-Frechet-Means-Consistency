@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutSymmetric",
+ "source": "d1bf2a250354452d4a1bb7e1054ab37a446c7c9668300ad573b19096f539d23d",
+ "code": 0,
+ "log": "875fad13c2e40d689cf5868a81bbac80457229addc08700173dcb135a03d8430",
+ "olean": "bf14d5607588634332fab67bf4b27f99988ece2b74958e1e30200e9402bafdfb",
+ "seconds": 2.83,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutScaleBalance",
+  "PHI1Paper.Native.ChoiceFreeTruncatedIntegral"
+ ]
+}

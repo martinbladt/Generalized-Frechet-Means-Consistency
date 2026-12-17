@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.NormalizedTreeSymmetry",
+ "source": "05569e3087247141db8b983415f9994f11e4d742031910da9880997cc256a316",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7ea68b80bb25b769070984f6f4836078a98f1b9856dc54c00533bf16f6fe6b99",
+ "seconds": 1.31,
+ "imports": [
+  "PHI1ACFree.CanonicalTreeSymmetry",
+  "PHI1ACFree.SourceCentering"
+ ]
+}

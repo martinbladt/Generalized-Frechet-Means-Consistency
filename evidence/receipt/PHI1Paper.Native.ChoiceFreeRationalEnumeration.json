@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeRationalEnumeration",
+ "source": "ed64c87738c7c18b4525e435651908ff314c5142c90bd9ee52ffc8499cdbe839",
+ "code": 0,
+ "log": "635826aca2657a18e19b4c453080dbade51fd823275f679e740b1010ff9d403c",
+ "olean": "f5eab440a394232aba4db36e4590414cd26d1399ffad615ba07a1b07f08c97c7",
+ "seconds": 1.23,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeRational",
+  "PHI1Paper.Native.ChoiceFreeSquareIndexing"
+ ]
+}

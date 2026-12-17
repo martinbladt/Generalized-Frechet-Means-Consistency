@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.LossFamilyTopology",
+ "source": "5b29610e6af114ec050ac3051393c74cc3ad231c45c0aa76e31d584f0f7d0879",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "42556458eccc592761b5f8685b832dac09e838c60cf0eb5c3f7c9d6285097894",
+ "seconds": 1.75,
+ "imports": [
+  "PHI1Paper.AdmissibleLoss",
+  "PHI1Paper.CompactLocalization"
+ ]
+}

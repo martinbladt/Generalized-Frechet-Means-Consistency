@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeGramStabilizers",
+ "source": "f547961d3158b6e5579a6a26cefc2d044668dafcf7e7bad73084b7535b7ad082",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "5daf02a330208e5c90ca40e920fcd20bc2b27a318d8b611f21156ee1c8d45a5f",
+ "seconds": 1.42,
+ "imports": [
+  "PHI1Paper.FiniteGramStabilizer",
+  "PHI1Paper.TreeComplementRepresentations"
+ ]
+}

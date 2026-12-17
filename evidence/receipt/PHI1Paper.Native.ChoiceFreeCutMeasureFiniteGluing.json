@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutMeasureFiniteGluing",
+ "source": "8e0536aa294d32928e3cce013d7cfef904ec2617da3c476d2aed911a746391d0",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "aff4f654fcc251b29bb3c248d5d6e97682a6e4edf266ffb220d248d39d7ef646",
+ "seconds": 1.94,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutLocatedPositiveSeries"
+ ]
+}

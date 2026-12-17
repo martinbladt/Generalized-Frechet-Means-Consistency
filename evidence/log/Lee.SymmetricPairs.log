@@ -1,0 +1,36 @@
+/workspace/scratch/c42cc72237ec/work/src/Lee/SymmetricPairs.lean:1730:8: warning: automatically included section variable(s) unused in theorem `Lee.Lie.SymmetricPair.mem_fixedSubalgebra`:
+  [CharZero R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/Lee/SymmetricPairs.lean:1733:8: warning: automatically included section variable(s) unused in theorem `Lee.Lie.SymmetricPair.mem_antiFixedSubmodule`:
+  [CharZero R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/Lee/SymmetricPairs.lean:1744:8: warning: automatically included section variable(s) unused in theorem `Lee.Lie.SymmetricPair.plusProjection_apply`:
+  [CharZero R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/Lee/SymmetricPairs.lean:1747:8: warning: automatically included section variable(s) unused in theorem `Lee.Lie.SymmetricPair.minusProjection_apply`:
+  [CharZero R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/Lee/SymmetricPairs.lean:1754:8: warning: automatically included section variable(s) unused in theorem `Lee.Lie.SymmetricPair.plusProjection_mem`:
+  [CharZero R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/Lee/SymmetricPairs.lean:1759:8: warning: automatically included section variable(s) unused in theorem `Lee.Lie.SymmetricPair.minusProjection_mem`:
+  [CharZero R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ProjectiveDifferential",
+ "source": "6dc27eab799ae0d0f74ceb420869ef6102c303a09a7e25c6f8b9ce77752289ee",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f612d8ebb69bb4eeb5d846a244dc0e58971f9213103735501ddbecaca59b6b44",
+ "seconds": 20.5,
+ "imports": [
+  "CutLocus47.ProjectiveSmoothDistance",
+  "PHI1Paper.ProjectiveManifolds"
+ ]
+}

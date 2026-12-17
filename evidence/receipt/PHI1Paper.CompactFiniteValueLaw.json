@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CompactFiniteValueLaw",
+ "source": "c5bc185ce04f159d4e14c134ed5808ca36e74f41d37cfc5e162b6a99fb06fc57",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ccabe6af0afb58c3e84db7ea84459d60945520b50ec5db2be72b5b867014458c",
+ "seconds": 2.62,
+ "imports": [
+  "PHI1Paper.FiniteValueUniformLaw"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ProperTreeSymmetry",
+ "source": "ff26cc072379c1fbfefeb599738c89a677a9e5246cf512cfa1d741501d467b9c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "383719a71eb9f4d6e08ff55fd984129cb3612d28e81d5bb0074c54173df73ca6",
+ "seconds": 1.64,
+ "imports": [
+  "PHI1Paper.ProjectiveGramClassification"
+ ]
+}

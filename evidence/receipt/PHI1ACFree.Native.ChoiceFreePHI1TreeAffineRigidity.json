@@ -1,0 +1,13 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreePHI1TreeAffineRigidity",
+ "source": "705e4cdc41996d419ca85c1534f042e659a8fba1a4543ce0b45d2e107223e7ad",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "09299de1cf78e808880dd9cf532d05207014876c52d0b5e80f19e61763e83458",
+ "seconds": 3.43,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeSimpleIntegral",
+  "PHI1ACFree.Native.ChoiceFreeSummableBounds",
+  "PHI1ACFree.Native.ChoiceFreeTreeClusterRelabeling"
+ ]
+}

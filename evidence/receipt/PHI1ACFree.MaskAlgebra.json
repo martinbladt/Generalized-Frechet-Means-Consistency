@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.MaskAlgebra",
+ "source": "3ec85025dbe1dae02cc495ad8a35494eb805cc22944582fe2b8cce2a9f276747",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "13e7cbc523a7f714b2294ce52ad0758ef64534311bd7c3ca902941ad54eaf52b",
+ "seconds": 2.27,
+ "imports": [
+  "PHI1Choice.FiniteGram"
+ ]
+}

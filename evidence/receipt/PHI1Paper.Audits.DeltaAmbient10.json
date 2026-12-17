@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.Audits.DeltaAmbient10",
+ "source": "47703e4348f8aeaa90ad50c861e9ce9f2c195694d267f17e53c7c20b3eab4442",
+ "code": 0,
+ "log": "5a0abfcec7b37473ac26bf67b37d41a3ad6aaf76c045e3659110a0008221e6f1",
+ "olean": "10a1d2d87077634f1b9ee816ee7c808b2356eb7d6248e023ee86da669470ead8",
+ "seconds": 3.6,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.EightClassification",
+  "PHI1Paper.EightLifts",
+  "PHI1Paper.EightNormalization"
+ ]
+}

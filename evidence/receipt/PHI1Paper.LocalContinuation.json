@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.LocalContinuation",
+ "source": "2087847ff7652eb7c3830df0f7a378ce03e774583cf5352f2c792afb1e9c54be",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a9d73a0c7d07ab0be98f87cd6c85c1dafe98f78db6fa542422069f78ddd19b18",
+ "seconds": 2.18,
+ "imports": [
+  "PHI1Paper.BasisGrowth",
+  "PHI1Paper.InvariantMean"
+ ]
+}

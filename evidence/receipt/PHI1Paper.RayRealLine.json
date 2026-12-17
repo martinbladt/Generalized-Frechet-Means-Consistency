@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RayRealLine",
+ "source": "d63b5b31341a87aedc5341872997a291690aa1ac2a0c0bc4d908599792d54437",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e4a0a0446d1c1b1985030e0f56c36dd9b37d8ceab05010cbb30614a0a7312d03",
+ "seconds": 1.51,
+ "imports": [
+  "PHI1Paper.RayConverse"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TwoPointGeodesic",
+ "source": "47722711a10598b99776ee6af15c0f7b6f7c540d063c0717b7da1f13421a6ed1",
+ "code": 0,
+ "log": "faf9eaaca24c140ad4736442eb60f0c52b15f800fc366e2d4820a66cc89b1a5b",
+ "olean": "46120be8e8d9743cfc239c50e8b7d9135f826e9a6f7996e4a165bcd931bf06fd",
+ "seconds": 4.25,
+ "imports": [
+  "PHI1Paper.EmpiricalMeasure",
+  "PHI1Paper.TwoPointScaleInvariance"
+ ]
+}

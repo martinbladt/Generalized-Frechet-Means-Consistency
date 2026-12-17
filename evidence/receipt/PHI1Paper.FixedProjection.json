@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.FixedProjection",
+ "source": "9fc57af8bdc32fd53131e6e7168ef782f8851e97aebc3a318a3074f456825bc7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a84199959606d90cf594490c0ff5682e5d0fd7392c0668dadbd95ea49c392305",
+ "seconds": 3.78,
+ "imports": [
+  "PHI1Paper.LinkNodes",
+  "PHI1Paper.TranspositionReduction"
+ ]
+}

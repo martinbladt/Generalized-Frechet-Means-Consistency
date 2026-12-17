@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CutCompactEmbedding",
+ "source": "3f7fb27d930147e333f708b26cc0837e985d1a3b8a28507ccacd5fa0de12e14f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "94a90f8b0ae9048b65b0fa504e52fd2c4e087f7c8f270baa61dd752946c54a61",
+ "seconds": 1.81,
+ "imports": [
+  "PHI1Paper.FiniteCutContinuity"
+ ]
+}

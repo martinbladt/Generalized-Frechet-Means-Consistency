@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeDyadicVariance",
+ "source": "b9bbffea132e57df4292bb2a89b80756491e5004244c9ca9275371c0634e2253",
+ "code": 0,
+ "log": "fbfbef76852cf5caad775c08afb9277bac61f589903f1c31c7bad04f5e79ab61",
+ "olean": "749b350f531a47fddc787f52548f68fc415ca65a90273636f3be17417804ff82",
+ "seconds": 5.7,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeMeasureLimits",
+  "PHI1ACFree.Native.ChoiceFreeSummableBounds",
+  "PHI1ACFree.Native.ChoiceFreeUniformIntegral"
+ ]
+}

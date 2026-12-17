@@ -1,0 +1,15 @@
+{
+ "module": "PHI1Paper.AntipodalMetricMeanSet",
+ "source": "6062a134b4cbec685c22c805b305f6263bae32571ee3e2246b09d1534b24ec9a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8d698da094c8986fdcc09abd21483c63763676fd9414828dfc895731f250aaa3",
+ "seconds": 2.35,
+ "imports": [
+  "PHI1ACFree.CompactArgminCompactness",
+  "PHI1ACFree.Native.Geometry.ChoiceFreeCutEuclideanMetric",
+  "PHI1Paper.BorelSingleton",
+  "PHI1Paper.LossElementary",
+  "PHI1Paper.Native.ChoiceFreeCutFiniteAtomicIntegral"
+ ]
+}

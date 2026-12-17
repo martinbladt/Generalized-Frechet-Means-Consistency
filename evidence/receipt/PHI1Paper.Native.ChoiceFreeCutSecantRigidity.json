@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutSecantRigidity",
+ "source": "170335de99ce5bbbe0cf7ec503bffdba4e584cbae4074573f32fdf0c44262872",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "64b5693b52717f3dbb1fc884a875796606d8dd77c49f46a2f184e7adc0ca8408",
+ "seconds": 6.05,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeSummableBounds",
+  "PHI1Paper.Native.ChoiceFreeCutScaleBalance"
+ ]
+}

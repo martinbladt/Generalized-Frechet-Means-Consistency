@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.Native.Geometry.ChoiceFreeCutRationalGrid",
+ "source": "8a03e31aa215e5412bd5e7920ba85db8e7034c5136fb04af5c210a65fccbadee",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d97372ee95d2b09735720e7142782ae9db781a5d3f5a878b8998051ec157f107",
+ "seconds": 3.07,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeApproximateMinimizer",
+  "PHI1Paper.Native.Geometry.ChoiceFreeCutCompetitorCapture",
+  "PHI1Paper.Native.Geometry.ChoiceFreeCutLinearInverse",
+  "PHI1Paper.RationalIntervalGrid"
+ ]
+}

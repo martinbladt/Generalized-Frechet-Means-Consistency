@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.PolarDerivative",
+ "source": "2d8f5c2c63dfdab9813f282d3e0ff0dab4ec0c86a3968754fedd9c24fa3eff54",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "b3103e85746c9271f9d62a2f167334581c97cb48128f88d894fb5975d19c8769",
+ "seconds": 16.6,
+ "imports": [
+  "PHI1Paper.AtlasDarboux",
+  "PHI1Paper.TrigReflection"
+ ]
+}

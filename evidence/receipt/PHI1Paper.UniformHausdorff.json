@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.UniformHausdorff",
+ "source": "419179f5ee5927d9669fade595d83891fe3d924a85044709c45d5d096c57eac7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "b619d3e29a3115125120862580c93d3a9048fea70f19d99ecdefc21237adcf5a",
+ "seconds": 1.93,
+ "imports": [
+  "PHI1Paper.CenteredHausdorff",
+  "PHI1Paper.UniformConsistency"
+ ]
+}

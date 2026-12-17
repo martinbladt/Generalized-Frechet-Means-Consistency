@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ProjectiveLoci",
+ "source": "0900d715c87ea36d1ebe5d309e781c6df9427c26690e6c3dcaf5a8204383221e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "26b41b3b49b390fdb0ad853aca7185d4b6bfb90d9c77fcaf1863e9af96a5229e",
+ "seconds": 4.64,
+ "imports": [
+  "CutLocus47.ProjectiveVariation",
+  "PHI1Paper.ProjectiveManifolds"
+ ]
+}

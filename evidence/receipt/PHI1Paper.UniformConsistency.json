@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.UniformConsistency",
+ "source": "4ebc4b1a380d2f77200479c701ce78cd6a0564127a08d77f08ee167c05a21bf7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2eceafd32c0bf30af020943101f327cc47849766a1a7776283e2b0d076cf220f",
+ "seconds": 2.16,
+ "imports": [
+  "PHI1Paper.PopulationFamilyCompactness",
+  "PHI1Paper.UniformLocalization"
+ ]
+}

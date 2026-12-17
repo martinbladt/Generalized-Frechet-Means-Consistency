@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CompleteBalls",
+ "source": "ca32539908d5bbd7d2022b8502a96b4d5a0e8b69802d58606bed24066a80f8d1",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "73a4b03d66c97c2f5f2eba44605fcf22f7dcc8ac4ebd1159c34a4c8fb0ff2cdc",
+ "seconds": 2.7,
+ "imports": [
+  "PHI1Paper.BallSequence"
+ ]
+}

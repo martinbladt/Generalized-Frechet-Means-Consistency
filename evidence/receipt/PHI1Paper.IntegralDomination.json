@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.IntegralDomination",
+ "source": "15178d6932c4fcbcd453125cf9110ee9a90b85dab7db3f683c65af58791f353a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "67e65bdf1bb83b798e482b9e7e737b1f1451966439e2d0bd0bab5cc960ee97b3",
+ "seconds": 2.75,
+ "imports": [
+  "PHI1Paper.RayConverse"
+ ]
+}

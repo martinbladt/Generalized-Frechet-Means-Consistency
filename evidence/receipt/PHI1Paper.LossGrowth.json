@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.LossGrowth",
+ "source": "79da4e402749306c7ec45296ecb0d9cf5d89924293f9d2623ed4b36684040767",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "b51c3ac7b657119866e3ea0057d54aba1dc579d9c6032392b87a71d613230a0f",
+ "seconds": 6.13,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeUniformIntegral",
+  "PHI1Paper.LossElementary"
+ ]
+}

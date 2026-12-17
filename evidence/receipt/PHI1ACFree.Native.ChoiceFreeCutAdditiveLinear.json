@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeCutAdditiveLinear",
+ "source": "4f5405337d8dd11e2a87439736d2a6768fb9fdb68172894b96a0568494c657a2",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6c0236a65bf9e0b47a68e0acac16f6dcdda45ccb821121191eaa007cb1c83c65",
+ "seconds": 2.96,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutNorm",
+  "PHI1ACFree.Native.ChoiceFreeScaleBalance"
+ ]
+}

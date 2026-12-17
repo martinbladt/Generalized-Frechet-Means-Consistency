@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LocalHomogeneity",
+ "source": "5c7f4a0cacf4790dc6f5cebb137afcf323d6bb1c28e7663b090d512b6eef1e96",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ab8ec8a14e410d0d6b0a29b285be8ac33176d30e7a35778c2c586e5b944b1255",
+ "seconds": 2.21,
+ "imports": [
+  "PHI1Paper.LocalContinuation"
+ ]
+}

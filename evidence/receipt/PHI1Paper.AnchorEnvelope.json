@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.AnchorEnvelope",
+ "source": "67f33dd8f5dcedc237946b1d4be7d1611e01722fdb3e215683c05a18d016fb29",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "757c0a691663ec24805dc4e4f9d1f15d316de8a7d21100e67e40e89159651ab7",
+ "seconds": 3.04,
+ "imports": [
+  "PHI1Paper.CenteredAnchor"
+ ]
+}

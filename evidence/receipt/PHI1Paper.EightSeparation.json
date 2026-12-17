@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EightSeparation",
+ "source": "dc0b77f3e80d05d8f2004df13c31237ba25b0a89844c8ef9bbf2d94be9293faf",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "94e04355411261ac4d1c0a2bf23d3c2ebbe1988518e0ccd0fd00f88aca90e673",
+ "seconds": 2.81,
+ "imports": [
+  "PHI1Paper.EightIdentification"
+ ]
+}

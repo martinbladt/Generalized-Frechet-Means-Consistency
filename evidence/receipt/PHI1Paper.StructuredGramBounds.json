@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.StructuredGramBounds",
+ "source": "c75217537b5b3edb692e280c7468450ac6b9e6a772eda53dc4a73b3a4d90f7a7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "13775a89bfff492b71d2aec07d0f7db647eae3f8488e3fbab928482127da6ed7",
+ "seconds": 2.06,
+ "imports": [
+  "PHI1Paper.FiniteOrthogonalCongruence",
+  "PHI1Paper.PositiveDefiniteFullRank"
+ ]
+}

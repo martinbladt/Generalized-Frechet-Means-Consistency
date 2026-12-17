@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.RadicalCheck",
+ "source": "abca23229d4d23cc96a0745db55c1a444c442aa0126bae4dbc0570dc2543d100",
+ "code": 0,
+ "log": "0b4d419c2be21a78cfa23279591ec5487ee84963de1bc0682dd32f02c8159012",
+ "olean": "bd292e916cff96cd2fec01712a2bae1bbe4bfdb3311d25e36aba577e6374d90c",
+ "seconds": 4.49,
+ "imports": [
+  "PHI1Paper.FourFrontier",
+  "PHI1Paper.UniformAlgebraicTrees"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeScaleBalance",
+ "source": "9d0177eb8b99a1a4cd4a756ac3f21a18a111cdc09a028a0fa70c71cba85d22c5",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8dceadf0bd3ccbf19033673bab52380c2404e3748fda7c919c538149097ecd48",
+ "seconds": 1.97,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeRational"
+ ]
+}

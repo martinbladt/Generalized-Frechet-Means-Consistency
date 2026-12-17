@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.FourCells",
+ "source": "ea278642703d274bee422f9b4e4205a595716c89c3c94c2795231a442279fabb",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fb8076e0696e560c2c78465bca30325518c77c410bf98f348206bf4041d8bd60",
+ "seconds": 3.66,
+ "imports": [
+  "PHI1Paper.LandmarkGroup",
+  "PHI1Paper.TreeTopologicalEmbeddings"
+ ]
+}

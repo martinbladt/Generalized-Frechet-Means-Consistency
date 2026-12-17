@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.FiniteValueUniformLaw",
+ "source": "73dd2a2624386ca90ccbe6b4dbdb3aad3cafa3d5ab21d6bc183f691d1fc76262",
+ "code": 0,
+ "log": "0c372bdad21113c367f5be70f04a32e4bb679becb983c2a56c7f80d9c45fa73f",
+ "olean": "51bb7b2357961a75a0235e70ec9c987045ac5217ffb2930dd66a875b48c34129",
+ "seconds": 3.23,
+ "imports": [
+  "PHI1ACFree.CompactArgminConsistency",
+  "PHI1Paper.Native.ChoiceFreeCutCompleteProbabilityUniform",
+  "PHI1Paper.Native.ChoiceFreeCutFiniteIntegralSLLN"
+ ]
+}

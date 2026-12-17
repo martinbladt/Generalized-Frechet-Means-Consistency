@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeIndependentIntegrableProducts",
+ "source": "e12314752934e7c501c5b4cb2de89d9e6945550ec6b78d48352736b032f2133c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "da3c493e4621c8c38308209cc8fc9f7facaf50e2dae72342db8995d0fd9f17bc",
+ "seconds": 3.25,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeSimpleVariance",
+  "PHI1Paper.Native.ChoiceFreeTruncatedSecondMoment"
+ ]
+}

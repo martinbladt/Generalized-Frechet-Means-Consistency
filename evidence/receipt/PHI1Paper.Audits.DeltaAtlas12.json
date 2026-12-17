@@ -1,0 +1,22 @@
+{
+ "module": "PHI1Paper.Audits.DeltaAtlas12",
+ "source": "ca4a493c8d7ce35473d5ea35de76da72fdc71a1b63b557b0f67a580a87d57dcc",
+ "code": 0,
+ "log": "0c7a53175e6a963aa9ca94c54396d7db966b3513d0fc51cc932eb283268175d1",
+ "olean": "9123d8c7856a5fb07fc6d3856d407a06b2e527daeda5a5dc0ddc334bcd1c4aaf",
+ "seconds": 9.13,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.AtlasArc",
+  "PHI1Paper.AtlasArticle",
+  "PHI1Paper.AtlasCalculus",
+  "PHI1Paper.AtlasDarboux",
+  "PHI1Paper.AtlasIsometry",
+  "PHI1Paper.AtlasJoin",
+  "PHI1Paper.AtlasLee",
+  "PHI1Paper.AtlasLegs",
+  "PHI1Paper.AtlasManifold",
+  "PHI1Paper.AtlasTensor",
+  "PHI1Paper.AtlasTransitions"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.UnrestrictedSymmetry",
+ "source": "b546a4099031cc8628096ccc0ff9de56eb1ebfa9412a8ff288321c3d853ed8d2",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "5bd0a4e39c2c8b6a40c932c1726d6e28bedfddcde7743e32af03fac8890de107",
+ "seconds": 1.97,
+ "imports": [
+  "PHI1Paper.RealizedRadii"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeCellConvexity",
+ "source": "349bf5b1b18a861faeae620b2b8a3b1714494b8d0121436015886f70c5b4616a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7d1762bbdde67c1f0dacd83ac2d549595fd24b76499902acc55c9a1753049d1e",
+ "seconds": 1.52,
+ "imports": [
+  "PHI1Paper.TreeCutDecomposition",
+  "PHI1Paper.TreeMaximal"
+ ]
+}

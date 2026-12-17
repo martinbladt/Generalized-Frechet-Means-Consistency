@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ExactTrivial",
+ "source": "9f1a5dd68011baced075b9fb1568ae008a80eb67d224093dc54f41584753682a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ce6f5c8b0981cfd01c8bf096d5cd699f56ab3f51f082a022ef931f0df7048786",
+ "seconds": 2.97,
+ "imports": [
+  "PHI1Paper.FourSymmetryTest",
+  "PHI1Paper.WitnessTrivial"
+ ]
+}

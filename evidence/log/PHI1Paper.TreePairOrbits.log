@@ -1,0 +1,7 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/TreePairOrbits.lean:88:45: warning: This simp argument is unused:
+  Fin.cases_succ
+
+Hint: Omit it from the simp argument list.
+  simp only [̵t̵r̵i̵p̵l̵e̵,̵F̵i̵n̵.̵c̵a̵s̵e̵s̵_̵z̵e̵r̵o̵,̵F̵i̵n̵.̵c̵a̵s̵e̵s̵_̵s̵u̵c̵c̵]̵[̲t̲r̲i̲p̲l̲e̲,̲ ̲F̲i̲n̲.̲c̲a̲s̲e̲s̲_̲z̲e̲r̲o̲]̲ at hij
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

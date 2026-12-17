@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.CatalogGrid",
+ "source": "c39239269050ae62b82da93e8f765e14bd9079afdfc7bdcf5ef1ba0d028c4508",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ade502f563694f2777d36e8f495b23a79aedd576129cb78b09907c97668b473d",
+ "seconds": 2.06,
+ "imports": [
+  "PHI1Paper.ChartDensity",
+  "PHI1Paper.GridTheorems",
+  "PHI1Paper.LossCatalogCompactnessCore",
+  "PHI1Paper.Native.Geometry.ChoiceFreeCutRationalGrid"
+ ]
+}

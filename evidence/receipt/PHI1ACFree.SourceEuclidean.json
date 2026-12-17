@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.SourceEuclidean",
+ "source": "0bf34982a0e5cac02cec681ed289b48c56f24f4131bf5c69ce773298eaa667e5",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "72ce5d4c8d54791f87dbacbb73907e6e1829c4370bd172c1c21ae02fe8cbeba4",
+ "seconds": 2.14,
+ "imports": [
+  "PHI1ACFree.SourceConeMetric"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.LossSequenceCompact",
+ "source": "252a3f4e262ba0ef7546b3abc54ac2a0aab878d395abb09e2860c7e7a0e64a34",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "59be37305c436bbaa6b9a49de5368e3bef3244eb668ef9f30a3434c65f60939b",
+ "seconds": 2.16,
+ "imports": [
+  "PHI1Paper.CenteredVaryingLosses",
+  "PHI1Paper.IncrementExamples",
+  "PHI1Paper.LossClassAlgebra"
+ ]
+}

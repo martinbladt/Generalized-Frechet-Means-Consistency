@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.PermutationCount",
+ "source": "db213a7a2c7202ba96ad9242c221bbc4f3c61ed1e8d79b02d7b41974ab174d86",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4f435fc519c4c2e1b69eb618ebd5011c00db40845ada2cf5a843f526c89ccfd4",
+ "seconds": 2.82,
+ "imports": [
+  "PHI1Paper.PetersenGroup"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RelationPacking",
+ "source": "b70614874ea06497405f1def9035df7608349e882a9838bd3ac091821f789a71",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7662e2430c2d4ef903163f49d964b291a0d0a62f8feeff037589a80cdfc57f36",
+ "seconds": 4.36,
+ "imports": [
+  "PHI1Paper.ClosedContractions"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.RadialRegularity",
+ "source": "15268942e08c2cc7757c4d157ba90475ffb59179eea546f79a80699f90321489",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "abe7d908bb91ac62ee2afcfee7c818208b2375e8bf5a6aacbcadf06db46f8dc4",
+ "seconds": 5.96,
+ "imports": [
+  "PHI1Paper.GrowthCharacteristic",
+  "PHI1Paper.RadialFiniteBridge"
+ ]
+}

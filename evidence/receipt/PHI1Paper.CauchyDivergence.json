@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.CauchyDivergence",
+ "source": "c0cc1024a05c9030bd0fdf28c6d8a338e772fbcf2de30472380e3c95f7249a1b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9131abb8f1e024b6280da1f559698608e1fdc9cf590893842b486627a04e99bb",
+ "seconds": 4.59,
+ "imports": [
+  "PHI1Paper.AdmissibleLoss",
+  "PHI1Paper.CauchyIntervalDensity",
+  "PHI1Paper.PositiveIntegralScaling"
+ ]
+}

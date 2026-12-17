@@ -1,0 +1,15 @@
+{
+ "module": "PHI1Paper.CenteredRadial",
+ "source": "f5463ea5ce75b0e383db6fd2b6c6d133fce24667fba913b4c087e2e4d741e287",
+ "code": 0,
+ "log": "5210e7bb73514c15c32c2c9a0831982aa4a0603523d91ac2dea14d2784b730de",
+ "olean": "6db8d882eaafa33ca4372f1644f8afabe9dd13a2ae63c870008495a941f3d148",
+ "seconds": 6.08,
+ "imports": [
+  "PHI1Paper.ArticleSamplingCore",
+  "PHI1Paper.BorelDistanceTools",
+  "PHI1Paper.CenteredScalar",
+  "PHI1Paper.CenteredUniform",
+  "PHI1Paper.LossFamilyTopology"
+ ]
+}

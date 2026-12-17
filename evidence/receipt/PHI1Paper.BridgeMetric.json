@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.BridgeMetric",
+ "source": "4f5670327233c4090ca4c5761cec66add4842da92463044dd6268f115ad2d80e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2a451ae30ea6fd278ee95ee48dea6848da04593d4e456542fb61068410f19052",
+ "seconds": 1.64,
+ "imports": [
+  "PHI1Paper.BridgeMeasure",
+  "PHI1Paper.Population"
+ ]
+}

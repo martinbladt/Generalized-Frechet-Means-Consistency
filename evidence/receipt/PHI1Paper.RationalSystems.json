@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.RationalSystems",
+ "source": "1da084963d39143d1150df8c5f379881738447e0f174b7f78d340e9eacd5f3a4",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0cf7f4d283d2673c72fe44848d9d94a0407fc92576991e9dbee89567564cb701",
+ "seconds": 2.44,
+ "imports": [
+  "PHI1Paper.RationalFactor",
+  "PHI1Paper.TreeRayCoordinateBridge"
+ ]
+}

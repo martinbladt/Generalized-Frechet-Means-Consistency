@@ -1,0 +1,15 @@
+{
+ "module": "PHI1Paper.EmpiricalMeasure",
+ "source": "96ecd0fa5e312b6540aa7c2304c8dfb4657b5a211a96022427496fb2172c9cd9",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "106cdfd91fbe3a859ba3b71bd72f957556474e7aea8e8439482d84ecb70e91d2",
+ "seconds": 2.51,
+ "imports": [
+  "PHI1Paper.BorelDistanceTools",
+  "PHI1Paper.EmpiricalCost",
+  "PHI1Paper.Native.ChoiceFreeCutFiniteAtomicIntegral",
+  "PHI1Paper.Native.ChoiceFreeCutRationalAveragePresentation",
+  "PHI1Paper.Population"
+ ]
+}

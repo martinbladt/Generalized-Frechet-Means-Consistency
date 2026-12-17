@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TreeArms",
+ "source": "55beae08a97635c8c2671f1aca796794a1a3236f12508cf02ac5eab004c9fae8",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1fcb6b63786c1262936f3dddfb9f6dacca60a0ecce12513a0a7b3a416092732c",
+ "seconds": 7.81,
+ "imports": [
+  "PHI1Paper.TreePadding"
+ ]
+}

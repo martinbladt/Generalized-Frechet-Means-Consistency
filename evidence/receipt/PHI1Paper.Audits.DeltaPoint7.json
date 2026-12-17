@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.Audits.DeltaPoint7",
+ "source": "0ace4e210c51fce81d39035d01015e7aa74940ef37fbfba743a5bba64dcd5771",
+ "code": 0,
+ "log": "a51a005036fa80e21ce3b4a307cd84665a52b1d61b05596b338f1d0f7743faa5",
+ "olean": "30ab6154416cc6e5128bb02f19eaf6bd41e25ce9be50b7981f177ace00960653",
+ "seconds": 1.93,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.BasisGrowth",
+  "PHI1Paper.CanonicalMean",
+  "PHI1Paper.CompactPoint"
+ ]
+}

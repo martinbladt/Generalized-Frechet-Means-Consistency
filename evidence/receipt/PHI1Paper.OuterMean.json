@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.OuterMean",
+ "source": "1371ce3f47c50708a7712f40e3f08c659835541f9dfb4fd538197b82818ea4e6",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "bb2f8e20e4cf2fca23596791f15977a6f58751de31a3b46b0a9f6e197e349172",
+ "seconds": 2.55,
+ "imports": [
+  "PHI1Paper.UnrestrictedSymmetry"
+ ]
+}

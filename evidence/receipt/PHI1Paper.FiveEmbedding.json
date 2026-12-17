@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.FiveEmbedding",
+ "source": "f7a6c9bc688b16e957a0e20f40f6d7c797f39d90a4169f6cae29066c77e4c077",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "816efbc952a9ea6179d2311f2c3b983cbf3bc4e9bef0b3ce2e28a721c97f4154",
+ "seconds": 2.53,
+ "imports": [
+  "PHI1Paper.FiveCoordinates",
+  "PHI1Paper.FiveStabilizer"
+ ]
+}

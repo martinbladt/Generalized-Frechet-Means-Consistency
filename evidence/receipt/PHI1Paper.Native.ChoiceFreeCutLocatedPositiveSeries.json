@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutLocatedPositiveSeries",
+ "source": "a22863338dfe52d6bb2df7ef3d1fbe8cae3bc620a09efc51589cd3e2a678aade",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "69d15e54c4fee77989bc45c5bcb085463219e02a40ec3e6db32b3db297fc3f95",
+ "seconds": 2.86,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeSummableBounds",
+  "PHI1ACFree.Native.ChoiceFreeUniformIntegral"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EnergyTensor",
+ "source": "d998ca8e65fd2f10fa17f1ada735a00911116d7315c46d9c3216ead906a1f829",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "76048240e917a772e1983556b08f0cfd13377cd8f0101b063477cb13143078fa",
+ "seconds": 31.95,
+ "imports": [
+  "PHI1Paper.EnergyBase"
+ ]
+}

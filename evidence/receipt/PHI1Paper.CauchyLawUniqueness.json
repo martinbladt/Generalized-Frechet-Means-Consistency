@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.CauchyLawUniqueness",
+ "source": "c040d5df484c849bbdf13bd1e47c14913640317c5e86735e21fe9fa838ffe02f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e4426f0dc8a159cbba03feb3e8c786b5da60a4dcbba2b4de34e4f62c01898143",
+ "seconds": 2.7,
+ "imports": [
+  "PHI1Paper.AtomlessCountableCover",
+  "PHI1Paper.CauchyIntervalDensity",
+  "PHI1Paper.Native.ChoiceFreeRationalEnumeration"
+ ]
+}

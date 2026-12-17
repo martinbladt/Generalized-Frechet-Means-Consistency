@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.ChartDensity",
+ "source": "b8cee4974bbfe249b3e0146fb05e1a36aaa04e32452620f8b33581cdf1d77f13",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3f543075783bc86a9a77ed042881140b934403ef54e3eafcb22d9c1eb8f2d63c",
+ "seconds": 2.7,
+ "imports": [
+  "Lee.Constructive.ChoiceBoundary",
+  "Lee.Constructive.CountableCoding",
+  "PHI1Paper.Native.ChoiceFreeRationalEnumeration",
+  "PHI1Paper.NormalAtlas"
+ ]
+}

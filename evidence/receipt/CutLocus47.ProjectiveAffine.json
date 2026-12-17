@@ -1,0 +1,12 @@
+{
+ "module": "CutLocus47.ProjectiveAffine",
+ "source": "061c7b1f46233962bc0129c825fb1192b605d06f82c8832b3185dacb5ccb8928",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "c5546117c72a9f940efde60c59070ae7a4e87a87cac0dc84ba3e4963baea4397",
+ "seconds": 56.85,
+ "imports": [
+  "CutLocus47.ProjectiveCalculus",
+  "CutLocus47.ProjectiveMaps"
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.TailCounting",
+ "source": "0fd646e94e15acb61affae2b8dd5aa739d2ee15c81c8d0c04dfb7682c9128c8e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f0391c6deaaa1ff4d2e92f954a8857094821f089475b23b635a97e43c74dc8cd",
+ "seconds": 21.64,
+ "imports": [
+  "PHI1Paper.BorelSingleton",
+  "PHI1Paper.RelationalMeasure",
+  "PHI1Paper.SpreadTests",
+  "PHI1Paper.TailObstruction"
+ ]
+}

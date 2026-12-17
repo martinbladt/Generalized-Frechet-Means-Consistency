@@ -1,0 +1,15 @@
+{
+ "module": "PHI1Paper.FourAttained",
+ "source": "7758f8a7efa39b9bd9b4004e30166cd150850f3569562a7dd407c1f21c9b9863",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "89520516606e45e896a32ca4d6ee753de7645edba6a8406c770552142770cfb1",
+ "seconds": 1.93,
+ "imports": [
+  "PHI1Paper.ExactHalf",
+  "PHI1Paper.ExactQuarter",
+  "PHI1Paper.ExactThird",
+  "PHI1Paper.ExactTrivial",
+  "PHI1Paper.FourLabels"
+ ]
+}

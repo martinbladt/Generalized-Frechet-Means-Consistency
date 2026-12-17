@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CompleteGeometry",
+ "source": "85df43e84764029b2941ecb617f02aaa11d8cff94166619a73d2bff3253089c9",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ad3fbecd7eed5d247719b280aa67a8bf2aa796fcc35d6735c6e98e99a9404504",
+ "seconds": 4.77,
+ "imports": [
+  "PHI1Paper.CompleteBalls",
+  "PHI1Paper.VariationResults"
+ ]
+}

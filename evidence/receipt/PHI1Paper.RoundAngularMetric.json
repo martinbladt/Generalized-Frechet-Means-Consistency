@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.RoundAngularMetric",
+ "source": "4770f75076eba1387cbc7d59e85aa5864144c1f1b075e561e22361cf764d07c3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "299a8cf3c6acd63e01103d8a4cf51ab9ce8f8cb17cf84997be75121b2735cf4a",
+ "seconds": 3.22,
+ "imports": [
+  "PHI1Paper.CartesianSphere",
+  "PHI1Paper.HalfTurnCosine"
+ ]
+}

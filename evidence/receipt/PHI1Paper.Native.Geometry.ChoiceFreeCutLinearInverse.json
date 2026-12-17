@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.Native.Geometry.ChoiceFreeCutLinearInverse",
+ "source": "27622766286fd9f208b33741ccff54a92df6711017473582ea2f644fd7d44aaf",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9728640c005799c858a35336830ee7eebeb5dc4b9d6137ccc9a9f4846a520040",
+ "seconds": 4.78,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutPowerRigidity",
+  "PHI1ACFree.Native.ChoiceFreeSimpleIntegral",
+  "PHI1ACFree.Native.Geometry.ChoiceFreeCutEuclideanMetric",
+  "PHI1Paper.Native.Geometry.ChoiceFreeCutMetricMatrix"
+ ]
+}

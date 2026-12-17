@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeWalks",
+ "source": "d843a429252bc5c2e4353559c8770514213055b5c8ca994636a1fa42eb174ba7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "65d4244df572dc9e4bcd1def28fddcdbc1e422bc69e196b8f482e9b87699642a",
+ "seconds": 2.87,
+ "imports": [
+  "PHI1Paper.ScalarIntermediateValue",
+  "PHI1Paper.TreeTopologicalEmbeddings"
+ ]
+}

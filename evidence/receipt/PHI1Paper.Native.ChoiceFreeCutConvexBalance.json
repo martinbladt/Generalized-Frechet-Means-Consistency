@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutConvexBalance",
+ "source": "c466054306cfab9e5ab4e40748400b0009ec8c616605a794fde5f946ee6dac06",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "360afbb9637e2a7cc9c2fa85c469f31e7e809630b59c088b2368192a271bddcf",
+ "seconds": 5.48,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutDistance",
+  "PHI1Paper.Native.ChoiceFreeCutScaleBalance"
+ ]
+}

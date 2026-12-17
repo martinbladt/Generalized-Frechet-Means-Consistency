@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.AtlasTensor",
+ "source": "6b425718e4bff5047b9fd2ff39cefe58486d72d16dcd3795f5a04c4caf3254d7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "5c03b33ff62c8556a361a6378c7471f9c0b99e6770eee20f0bf1e704f42627a3",
+ "seconds": 6.32,
+ "imports": [
+  "PHI1Paper.AtlasCalculus"
+ ]
+}

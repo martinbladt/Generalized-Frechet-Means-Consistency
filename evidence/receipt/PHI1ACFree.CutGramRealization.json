@@ -1,0 +1,13 @@
+{
+ "module": "PHI1ACFree.CutGramRealization",
+ "source": "73db00331fa1a5f67db2b241e2ef9161929587efe41097a7e5a30e05b0bcfc3d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "05706377f833013d139daef8983b557c89ddbe9bd43880b894318066a7cf193e",
+ "seconds": 1.25,
+ "imports": [
+  "PHI1ACFree.CutScalars",
+  "PHI1ACFree.PSDModule",
+  "PHI1ACFree.PSDPermutations"
+ ]
+}

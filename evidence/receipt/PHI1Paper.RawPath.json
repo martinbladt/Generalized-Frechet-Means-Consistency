@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RawPath",
+ "source": "a63869f7f7444e63f85efc0ae6c182b99c34a1470db98e8df64075dc8a204b44",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "cd1b260f4b9d64a52e0e7784762f214018fffde2d4718da321f8060362da43a5",
+ "seconds": 8.38,
+ "imports": [
+  "PHI1Paper.RawChange"
+ ]
+}

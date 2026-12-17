@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.SharpGramFactor",
+ "source": "4430a7bdfcc17baad832b3a40e948d2dab1a83009913aad8bdc1ef9ba0ec8cf8",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "30c4d4a568ce74f7deae6569788be3e3751060aa4caff358d8e0fa5a1a471ccf",
+ "seconds": 1.47,
+ "imports": [
+  "PHI1ACFree.CutEuclideanGram",
+  "PHI1ACFree.CutQuotientMetric",
+  "PHI1Paper.FiniteCoordinateSpan"
+ ]
+}

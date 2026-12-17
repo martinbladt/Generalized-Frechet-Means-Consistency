@@ -1,0 +1,12 @@
+{
+ "module": "Lee.Topology",
+ "source": "be5529f020eabd61be5464e2bf7c5cc67f552d9553e440933a09292fcd5ddc28",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7845e6b9f7b21da71c9ea8c0a3170f84a61dd2d5a5d7a5ba7d7a5f469a756aac",
+ "seconds": 10.49,
+ "imports": [
+  "Lee.Constructive.CountableCoding",
+  "Lee.SymmetricPairs"
+ ]
+}

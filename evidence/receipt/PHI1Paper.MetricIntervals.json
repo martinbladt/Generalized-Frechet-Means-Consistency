@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.MetricIntervals",
+ "source": "77e643a5149781e5fcef96d891f5b604e2f3fe27a0b82f1e3bfa76dc7c910fa3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d407bba747a420616bef519b60f9adbf52b47356406f3c4eeafde2d9ffa4413a",
+ "seconds": 2.55,
+ "imports": [
+  "PHI1Paper.ExponentialBisector",
+  "PHI1Paper.LengthConverse",
+  "PHI1Paper.SymmetricVolume",
+  "PHI1Paper.VaryPolynomial"
+ ]
+}

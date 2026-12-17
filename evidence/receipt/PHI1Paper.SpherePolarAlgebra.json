@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.SpherePolarAlgebra",
+ "source": "aa9b290fee7d97148b46036fd36d4c45faee3196793503859217e02e640aa3c4",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "05439aa0fb2bdecedba812ed92bc591e6f60f2565af2c1fbbf5bca75a888c3f4",
+ "seconds": 1.98,
+ "imports": [
+  "PHI1Paper.RoundAngularMeans"
+ ]
+}

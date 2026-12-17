@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveTangent",
+ "source": "0694efefb5ac65ec99fef11d21ae5d0d3a8407fa7ce6835332fbb1f897c0c40f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0e502940bac82e2f8d1e31047a38b980a2569d26d5c4136f53ceb5ba1cc69cab",
+ "seconds": 4.37,
+ "imports": [
+  "CutLocus47.ProjectiveDerivative"
+ ]
+}

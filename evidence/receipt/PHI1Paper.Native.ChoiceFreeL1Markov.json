@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeL1Markov",
+ "source": "dfd85db70ba1a350e41df504a2ba5734765fff8b559f064d23912463cc11e38f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e62e84e7774c302f92953c559ba56544e63130ed824bf3f91e4aa981b762ba2e",
+ "seconds": 1.87,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeIntegrableRepresentation"
+ ]
+}

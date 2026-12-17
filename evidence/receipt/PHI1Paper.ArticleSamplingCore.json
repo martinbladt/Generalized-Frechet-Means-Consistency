@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ArticleSamplingCore",
+ "source": "ebd993a90536fffae303af6efa4f355d4af821d5ba58abb1e1b65469dce68e3e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "c5ceadae7bf5f08e5338c62b5a0d2bae71fe80e21d60bf8c78216d164388f2b5",
+ "seconds": 2.0,
+ "imports": [
+  "PHI1Paper.EmpiricalMeasure",
+  "PHI1Paper.Native.ChoiceFreeCutFiniteIntegralSLLN"
+ ]
+}

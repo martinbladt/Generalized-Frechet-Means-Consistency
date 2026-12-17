@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.AdmissibleLoss",
+ "source": "5397e44dd57f612b36ac673093913f24cdb64bf5ccad9ac362691f5faa826599",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8f52f84d7aecbe4550e8ee8ce1b4dffd0c80f681d5bd8a035691e1cddda68ecf",
+ "seconds": 1.6,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutExtendedEquivariance",
+  "PHI1Paper.Native.ChoiceFreeCutConvexBalance"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TwoLeafSpaces",
+ "source": "46445ced0629f79abe945136a136ef07b4d41c08d93ea48379d918e23ba20cbc",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "968386973ae770d99cec37c90fefb3c1838933eb000e530b8ea01e7c2f80e465",
+ "seconds": 0.94,
+ "imports": [
+  "PHI1Paper.TreeEquivariantExistence"
+ ]
+}

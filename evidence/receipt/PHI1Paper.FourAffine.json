@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FourAffine",
+ "source": "e0f18e67d256a243e4d1b394564f0f50e376db44b1122b0fb278ed104f3667fd",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3e089366cda8ed0a08f84097a3d25fe16bae4c185292e66f0d1a140d0e670768",
+ "seconds": 3.42,
+ "imports": [
+  "PHI1Paper.FourCells"
+ ]
+}

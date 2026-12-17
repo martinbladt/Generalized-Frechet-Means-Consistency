@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeSimpleIntegral",
+ "source": "8815201e3547628d17cc7d1db9bfbbd79d5aea0232f7dd38bed2116fc35d35bb",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4d1c1c3db825d47fa69bbc86b7f5d021de6ab7cf821a36c0743981d8b8753d86",
+ "seconds": 2.32,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutRing",
+  "PHI1ACFree.Native.ChoiceFreeFiniteMeasure"
+ ]
+}

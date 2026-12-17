@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ClosedContractions",
+ "source": "293a5ac44ce21d73cb760536355d14d1c5e6f37c8a67f03289036884e7fbeb40",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "951abe4881c092a994ba70c497a6b80b82ea5e80ad19421e6d131986ab42e420",
+ "seconds": 4.09,
+ "imports": [
+  "PHI1Paper.ContractionSites"
+ ]
+}

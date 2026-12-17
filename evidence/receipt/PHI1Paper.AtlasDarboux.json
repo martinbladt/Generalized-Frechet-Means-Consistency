@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.AtlasDarboux",
+ "source": "ab3dacd6ceadafa1b3eeb3d5383c0c5430fbc6057016496d014cd282ab7fb18c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3480287f86b05af887d31066ca086ba46197073e3a9f2d0208fb13e4758c3a4d",
+ "seconds": 109.9,
+ "imports": [
+  "PHI1Paper.AtlasLegs"
+ ]
+}

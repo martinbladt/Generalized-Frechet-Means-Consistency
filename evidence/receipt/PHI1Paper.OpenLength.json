@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.OpenLength",
+ "source": "1351091b3e1ff99c26ac895bcb7db713fd6066186160612669e27a0a56730ab3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "152dedb536afc2e0e6337c1647eb9e8ae6d0bf3b02cfbc986454be9d325bdbb8",
+ "seconds": 42.76,
+ "imports": [
+  "PHI1Paper.OpenSpeed"
+ ]
+}

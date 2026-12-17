@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RationalFactor",
+ "source": "111b0fbad35c76d80fd263876f93191891c1db1fbe8e1559118eca8dd5cc012e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "841e7bbc9cb7d7c35bf9d9867a2551ffe025345ab69544cf80a9e5bc1133eb55",
+ "seconds": 2.11,
+ "imports": [
+  "PHI1Paper.QuadraticCoordinates"
+ ]
+}

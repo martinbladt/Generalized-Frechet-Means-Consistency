@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CanonicalTracks",
+ "source": "af8264d7d9ef4ed627ac93d3adeebf974db836d82daa4bd4d2e0445f90835222",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ff42adc2450388418427248e366fd7345674fe573a2edf9d4071d83107246f2c",
+ "seconds": 3.79,
+ "imports": [
+  "PHI1Paper.RadialIntervals"
+ ]
+}

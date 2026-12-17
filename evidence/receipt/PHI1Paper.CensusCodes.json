@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CensusCodes",
+ "source": "4db5b2b4c1fe55b93ee206e616e9ba04d31a0d81399c6a2ffacd42a1095b9178",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "76e9d41bc934dcaf455df34ae02b0e88583039decd927a8a1bf8fa613bf1c35c",
+ "seconds": 3.42,
+ "imports": [
+  "PHI1Paper.PermutationCount",
+  "PHI1Paper.SmallLeafExact"
+ ]
+}

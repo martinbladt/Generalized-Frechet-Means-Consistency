@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ClassicalChoice",
+ "source": "d77db0108a128b9ddf12c4140fb0617a3df0d1ec40ea23fb7fd52f2ab59e235f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "632b985dd36ac49686d9299c15ac7e0b8543b96aa94f7822abb737bd89f444e1",
+ "seconds": 2.42,
+ "imports": [
+  "PHI1Paper.IntegralDomination",
+  "PHI1Paper.MeanFunction"
+ ]
+}

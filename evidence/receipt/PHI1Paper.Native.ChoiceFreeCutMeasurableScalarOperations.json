@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutMeasurableScalarOperations",
+ "source": "a208b448f1776415d4379baf877458474c46cd45c0f54469af235c55474256c1",
+ "code": 0,
+ "log": "743b896825c772c0a79de2f849925dec09f1279c39e77641c7a491306f6d88a6",
+ "olean": "ff9449a49d964609dea4632e7610f0e01196f94fc5b5a9c48d4e7886cbf95398",
+ "seconds": 2.25,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutMeasureFiniteGluing",
+  "PHI1Paper.Native.ChoiceFreeCutRelationalQuantization",
+  "PHI1Paper.Native.ChoiceFreeCutRelationalTruncation",
+  "PHI1Paper.Native.ChoiceFreeRationalEnumeration"
+ ]
+}

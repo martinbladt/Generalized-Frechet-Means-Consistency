@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.PopulationFamilyCompactness",
+ "source": "3d76f7f006f9b1537c6ae0fd0c7de89f0482b0ebf227a6930b4154de85a7da6d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "56997a1b89a7d47a2fac479489e968ec2fa0662afaa9500e9aff73bae99b0107",
+ "seconds": 1.38,
+ "imports": [
+  "PHI1Paper.LossFamilySeparation",
+  "PHI1Paper.UniformRadial"
+ ]
+}

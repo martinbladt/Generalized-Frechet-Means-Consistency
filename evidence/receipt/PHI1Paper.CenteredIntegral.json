@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CenteredIntegral",
+ "source": "30f823d7758347d3a85558c21af997f84a0f2fcd745db1c954cf5446a96c38b7",
+ "code": 0,
+ "log": "49403234c8a4ce515a69011a1f55cce5fa23d10b0da193db03c16b6de27c3aa0",
+ "olean": "23b7567e501516f3c806c99e72050df92d968b4d3c5026d36282069d283ef9b7",
+ "seconds": 4.48,
+ "imports": [
+  "PHI1Paper.MeasureTailExhaustion",
+  "PHI1Paper.Native.ChoiceFreePHI1UniformFiniteIntegral"
+ ]
+}

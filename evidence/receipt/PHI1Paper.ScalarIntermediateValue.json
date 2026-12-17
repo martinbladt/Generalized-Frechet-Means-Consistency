@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.ScalarIntermediateValue",
+ "source": "66cf3bfd6c1e9dc0be33abc271e2c1355045840297a1e4a80131103e11782e57",
+ "code": 0,
+ "log": "07ffe8cbe5dc858b9ba7cb20748aaef22cfcef904e417a79d342a741c418385d",
+ "olean": "222b0dbc1452f72745436df416d7947f8544ee56eafd4c5776848673d0e2af5e",
+ "seconds": 1.9,
+ "imports": [
+  "PHI1ACFree.CompactMinimum",
+  "PHI1ACFree.Native.ChoiceFreeCutAdditiveLinear",
+  "PHI1ACFree.Native.ChoiceFreeSimpleIntegralBounds",
+  "PHI1Paper.CutSupremum"
+ ]
+}

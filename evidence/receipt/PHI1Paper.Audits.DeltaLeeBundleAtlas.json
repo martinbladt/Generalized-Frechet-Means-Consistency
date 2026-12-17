@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Audits.DeltaLeeBundleAtlas",
+ "source": "d614572632fd26f004ca4075622c9a02b3278221eee60dbdf657095492661aa5",
+ "code": 0,
+ "log": "e28d904c06c7344b00b474b74a9400bf23ffd216549284f7f779ed52084bec27",
+ "olean": "c08666fe46cf635b15379d66a16719d5ebdcd8f4ba7f6f92c4379078c0823f74",
+ "seconds": 5.05,
+ "imports": [
+  "Lee.BundleAtlas",
+  "PHI1ACFree.Audits.Engine"
+ ]
+}

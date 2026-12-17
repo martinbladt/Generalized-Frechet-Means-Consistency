@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreePairIncidence",
+ "source": "18bd4ceaaf238e06edffad3c4d2adc1d850ddd717934cd5d8f1050416bb52bdd",
+ "code": 0,
+ "log": "f60e9fb13d2c689a5d323dacc08d6d67cbbc69a7501eb12c8b106ef79e0b33cf",
+ "olean": "47d06272dd97315755dbeeaa5305fa15435ebd6f63b60057d3347c7094200ad8",
+ "seconds": 2.08,
+ "imports": [
+  "PHI1ACFree.SourceEuclidean",
+  "PHI1Paper.PositiveDefiniteFullRank"
+ ]
+}

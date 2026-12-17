@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.SetPopulation",
+ "source": "546ddc39cc97acf05d0a99a24738d4744227aaad08b9cbb2805ef6342c445418",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8e8b47f780aef2d347084f2608a9627a9b36fe24975ec5042d29a6d9d2abd142",
+ "seconds": 3.53,
+ "imports": [
+  "PHI1Paper.MeanFunction"
+ ]
+}

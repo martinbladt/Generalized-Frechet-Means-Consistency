@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeOverlapTransitive",
+ "source": "3998d920b42c06f15eb8511a89351820aad5ad0c488f508f783f1ccf0a7bfef6",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a7dc35247cd3b8801af1caa6169e0a30cba5f8a7dbc5b7cb4be22f0bf4aef8a5",
+ "seconds": 1.99,
+ "imports": [
+  "PHI1Paper.TreeFullSymmetry",
+  "PHI1Paper.TreeThreeLeafModels"
+ ]
+}

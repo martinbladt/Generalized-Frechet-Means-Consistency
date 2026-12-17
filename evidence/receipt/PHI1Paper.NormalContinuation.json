@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.NormalContinuation",
+ "source": "0b1cfd19b6d4b895dbf1eb72de86f55edb48c69f8fd2e843c7434c6722bba79b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "324e20fd8e3f19880cc46154e977e7f370ba879ddcc5270cfb2968bbd5ad2098",
+ "seconds": 4.85,
+ "imports": [
+  "PHI1Paper.LocalBisectors"
+ ]
+}

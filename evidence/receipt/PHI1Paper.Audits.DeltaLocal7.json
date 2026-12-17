@@ -1,0 +1,18 @@
+{
+ "module": "PHI1Paper.Audits.DeltaLocal7",
+ "source": "765dbb222250351396b5011f6d962f9ac09015929b07306d4ac1fe98deb52964",
+ "code": 0,
+ "log": "7c7be2f663dae64d7ff436b80925df9b90202f0700c6da26bc000a669cd5e705",
+ "olean": "67f30ead716f498696ad9fff96ebb6a8201034076a21e83be58c9d1b033e39a0",
+ "seconds": 2.76,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.HomogeneousProper",
+  "PHI1Paper.LocalContinuation",
+  "PHI1Paper.LocalHomogeneity",
+  "PHI1Paper.LocalSymmetricMean",
+  "PHI1Paper.NormalNeighborhoods",
+  "PHI1Paper.PatchVolume",
+  "PHI1Paper.SymmetricNeighborhoods"
+ ]
+}

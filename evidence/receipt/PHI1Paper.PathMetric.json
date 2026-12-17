@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.PathMetric",
+ "source": "359fea5610b62b4a443a006c26191ad0ed554ab51d05c48f4c1d0d9a00d9cf54",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "dfd60cef9f76096a8dc6b7dfe1065fc0c7ddff3b0fb3db15e3ac804fc43bd029",
+ "seconds": 3.44,
+ "imports": [
+  "PHI1Paper.CutSupremum",
+  "PHI1Paper.SymmetricNeighborhoods"
+ ]
+}

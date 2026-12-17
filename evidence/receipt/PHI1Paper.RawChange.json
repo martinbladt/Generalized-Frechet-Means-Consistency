@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.RawChange",
+ "source": "03386114f3fc179863d4c03411455a417bc52dcde20f5313ebecf06306949dd5",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2e87e42f3997cded9fb6b3b63480c61c9ad40ec347e2ccec6c9b0b3636b6fd2c",
+ "seconds": 14.56,
+ "imports": [
+  "PHI1Paper.RawTensor"
+ ]
+}

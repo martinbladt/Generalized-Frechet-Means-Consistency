@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.RadialCompactLaw",
+ "source": "2a3103d7066ddb5785722be7b461b31ce709156ffd6bbdbb8df7af72a5b14698",
+ "code": 0,
+ "log": "1deb6a6f7cc70334ac2bf8d963845b891c5451989b9c465085e8e8acad9f0084",
+ "olean": "64f98ae2856d17e48decb7cb5180a4c8bb5176c7d162c26012ee7e98a8b0a29e",
+ "seconds": 3.34,
+ "imports": [
+  "PHI1Paper.CompactFiniteValueLaw",
+  "PHI1Paper.Native.ChoiceFreeCutBorelRadialObservables",
+  "PHI1Paper.RadialRegularity"
+ ]
+}

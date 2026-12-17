@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.WitnessThird",
+ "source": "2784c65a78809b49df0039f634bab77e82c66eb4f61734189e5731b19893f90b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2e723a61a0d3912a59e77eb50b9ce8ee355f8603da5ad7f71e6600c2f71c7932",
+ "seconds": 9.65,
+ "imports": [
+  "PHI1Paper.FourFromData"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.PolynomialSlices",
+ "source": "61928c150abad72fcdba332a2491341cfb55cc3238eef2bddccda3b244f07607",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4c7d487601e2743c524e7bd407601ef42e26ec20cd437ea9382f2504c2c380f3",
+ "seconds": 2.74,
+ "imports": [
+  "PHI1Paper.AlgebraicSelection",
+  "PHI1Paper.ScalarIntermediateValue"
+ ]
+}

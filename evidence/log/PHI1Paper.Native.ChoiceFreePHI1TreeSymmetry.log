@@ -1,0 +1,24 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreePHI1TreeSymmetry.lean:33:0: warning: automatically included section variable(s) unused in theorem `PhiMeans.ChoiceFree.TreeSymmetry.sliceCell_eq_lcaSliceCell`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreePHI1TreeSymmetry.lean:42:0: warning: automatically included section variable(s) unused in theorem `PhiMeans.ChoiceFree.TreeSymmetry.dropCone_eq_lcaCone`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreePHI1TreeSymmetry.lean:173:0: warning: automatically included section variable(s) unused in theorem `PhiMeans.ChoiceFree.TreeSymmetry.leafLinear_trans`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/ChoiceFreePHI1TreeSymmetry.lean:179:0: warning: automatically included section variable(s) unused in theorem `PhiMeans.ChoiceFree.TreeSymmetry.leafLinear_refl`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`

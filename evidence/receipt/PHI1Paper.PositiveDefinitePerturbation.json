@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.PositiveDefinitePerturbation",
+ "source": "5e27c763a0d795d9eb57722e1e60adb8688ef4620540bbc3307478ae69da502e",
+ "code": 0,
+ "log": "3f2f895ced2c3b1da8fecca31ff0b06607a349e961b1c2c41fb19f827a53193a",
+ "olean": "176c2214861bb6a75b2b78cad04f691ca00a86c20d981123abdf687d9931c2a2",
+ "seconds": 3.48,
+ "imports": [
+  "PHI1ACFree.IndexedCompletion",
+  "PHI1Paper.FiniteCutContinuity",
+  "PHI1Paper.Native.Geometry.ChoiceFreeCutMetricMatrix",
+  "PHI1Paper.PositiveDefiniteFullRank"
+ ]
+}

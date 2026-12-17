@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CrossingProfiles",
+ "source": "08517239bbf0b9932855714c06213189647b90724406af4bdf8cddf25fc05183",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "af71a1061d73b76645b86dc60a92411d16a8315a14ff60fbbe52758ef40d31e5",
+ "seconds": 3.95,
+ "imports": [
+  "PHI1Paper.CrossingRegions"
+ ]
+}

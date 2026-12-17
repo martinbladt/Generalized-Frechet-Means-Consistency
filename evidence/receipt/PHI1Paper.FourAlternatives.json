@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FourAlternatives",
+ "source": "258017230e15ddb995a34b996e1f0377375d28684b227be1c9ba1718ac75827b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f4275427486d4d1b7c726977554d81bca501ff83db380c197be3d458e693de6b",
+ "seconds": 2.27,
+ "imports": [
+  "PHI1Paper.FourList"
+ ]
+}

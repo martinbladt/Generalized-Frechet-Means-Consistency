@@ -1,0 +1,14 @@
+{
+ "module": "PHI1Paper.TreeFullSymmetry",
+ "source": "6e0daeee64513b1d52d7ad92abd14533de031845b96fb16b28aea17100db76f2",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "97415b8b037d3810415bee869538a3593b997b4b94c93f0e8507d365e3cc5772",
+ "seconds": 1.82,
+ "imports": [
+  "PHI1Paper.CanonicalSourceEmbedding",
+  "PHI1Paper.TreeClusterSaturation",
+  "PHI1Paper.TreeThreeLeafSymmetry",
+  "PHI1Paper.TwoLeafSpaces"
+ ]
+}

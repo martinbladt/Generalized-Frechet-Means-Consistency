@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreePHI1TreeHeightCells",
+ "source": "c3c6ebac75791b9a7f83e3cdf63bcb243f1e1bcb93c27018e052febd31aa76c7",
+ "code": 0,
+ "log": "46f377b69139f2d766736f8b518738e09fa5d1398c6ec58260e664d8efa8aae4",
+ "olean": "564832889b305dc8d4408bf3d62670eca05f59f94717d3ccdba62c81f8db3b22",
+ "seconds": 4.35,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeHierarchyCells"
+ ]
+}

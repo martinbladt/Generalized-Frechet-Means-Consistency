@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.ClusterCoefficientAlgebra",
+ "source": "ea0f4d2c5479b5b1e3401485d39464ec9055b34aacd38173655b58a1a238e2a0",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ddc52d9017b600a89d6cf1fa35aacae7b428650e6e73691dd45cca7916338b5a",
+ "seconds": 1.94,
+ "imports": [
+  "PHI1ACFree.UltrametricHierarchy"
+ ]
+}

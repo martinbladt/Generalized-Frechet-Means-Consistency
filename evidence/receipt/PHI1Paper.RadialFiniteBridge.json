@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.RadialFiniteBridge",
+ "source": "5f3be7935b98541cf82f9d8cd7cb5772cfa80b1e0dc5b185b5ddf60f0462b669",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a524e322d6db04d373cea29f05230c2edd5400d58ae8aa311bccd517e1d73a49",
+ "seconds": 2.24,
+ "imports": [
+  "PHI1ACFree.CompactArgminCompactness",
+  "PHI1Paper.FiniteIntegralCore",
+  "PHI1Paper.LossGrowth"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.GridCost",
+ "source": "a4372c8ee176e1377e06c9e092d3d8c7a71c78869677ec4e0660aa0dfd643d89",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "ecc7cd92037d6fd4c0af4341f7d1e688e0c22027d2f5e26dcd6bfb07909d4493",
+ "seconds": 2.48,
+ "imports": [
+  "PHI1Paper.FiniteMesh",
+  "PHI1Paper.Native.Geometry.ChoiceFreeCutRationalGrid"
+ ]
+}

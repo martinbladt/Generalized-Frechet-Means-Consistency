@@ -1,0 +1,3 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1ACFree/CompactMinimum.lean:154:8: warning: 'change d.dist i.center x ≤ q 0' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`

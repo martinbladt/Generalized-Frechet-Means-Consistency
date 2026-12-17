@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeExpTaylor",
+ "source": "2500468df593fe5b589e671acb35c5ba3142deff56c30c8bdde6f29d03035a5e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1aa186d199d06e82c6dc2699f94e7485bd873ec47e54430e55785d9d179b8474",
+ "seconds": 2.16,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeSummableBounds"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveScalar",
+ "source": "3f5a9b7c4a536e0576bdcf0336ba5bfddf821ce20fa1226b2d6dc6a1de86690f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "5012169ee98d8f37690da0ee32600b52783ab5c546831da104e31e90821463f2",
+ "seconds": 16.9,
+ "imports": [
+  "CutLocus47.ProjectiveNoChoice"
+ ]
+}

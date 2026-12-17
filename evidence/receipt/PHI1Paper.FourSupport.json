@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FourSupport",
+ "source": "c8fd80348b2e6b2032cb558c7fb02b488f22fe4f43713fad4bae6371351ee6ae",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "b979faf4fe62c3ba5ef922fb59e670c5f9b944b5da355681616259fb437675cf",
+ "seconds": 1.9,
+ "imports": [
+  "PHI1Paper.SupportedClosure"
+ ]
+}

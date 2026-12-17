@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.UnlimitedIntervals",
+ "source": "ade7f29308f969926c169880b1e8841bb8e2b01484e4376efc729b0ccda2f75c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d8974ce77696f72c3ede83d90991e5ab8e2a23cde0329befed0dfc4cee7a0a39",
+ "seconds": 4.61,
+ "imports": [
+  "PHI1Paper.MetricSegments",
+  "PHI1Paper.NormalRay"
+ ]
+}

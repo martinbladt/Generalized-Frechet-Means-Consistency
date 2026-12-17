@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.AtlasLegs",
+ "source": "96722959f74334775cd46a9d6c50a8b87f56fd58da5c4955eaa4bcd97f792633",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "03ebd704f2d56d8de0fe6351848d67887a73d31f66f559d2f4b10c9b27332447",
+ "seconds": 10.98,
+ "imports": [
+  "PHI1Paper.EnergyPathMetric",
+  "PHI1Paper.SetPopulation"
+ ]
+}

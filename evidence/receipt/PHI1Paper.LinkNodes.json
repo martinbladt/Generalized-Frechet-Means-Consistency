@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LinkNodes",
+ "source": "38ce95e3a2d77e827d7fbbfa49fe2e7639f41a469a97708b977c15febfd87414",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3554ec25e26a479b6d5eefe357a923de6a331e87c74853d0b803105597b6c2ea",
+ "seconds": 2.28,
+ "imports": [
+  "PHI1Paper.LinkFan"
+ ]
+}

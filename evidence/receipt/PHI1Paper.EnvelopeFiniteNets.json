@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.EnvelopeFiniteNets",
+ "source": "0a86b7b262f3ca1f439eebc665eb41354a17e3a5fd23855977a7ced87d6ce767",
+ "code": 0,
+ "log": "5461da9cb34b1e82b8c66099f9d89fc0c34cd1357c7ecbbb4c39cce299f560c4",
+ "olean": "12e38eff02b0645c1f43fd85290f3216815f57dc065ac71db76a8c080f342f93",
+ "seconds": 1.97,
+ "imports": [
+  "PHI1Paper.ArticleSamplingCore",
+  "PHI1Paper.FiniteCoordinateCompactness",
+  "PHI1Paper.LossFamilyTopology"
+ ]
+}

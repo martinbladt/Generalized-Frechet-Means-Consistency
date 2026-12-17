@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.MinimizerContinuity",
+ "source": "bad8a1103f68aa100373154342a124e79ba63e284a98af6e27c6844762f2cb5e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "043b360adf71735993a81faa9ba8b66e7c72192a8e1b4cd29e6ce6795ff73716",
+ "seconds": 3.22,
+ "imports": [
+  "PHI1Paper.SetPopulation"
+ ]
+}

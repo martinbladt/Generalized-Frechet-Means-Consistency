@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.HomogeneousProper",
+ "source": "ca985e9584682350a73c9925a5125bb28e94dbf4ef2d0f9336a6f0abdef292cc",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "038d2afb7b7822c6e0288dfa0ca5f5590e7d24ac51e581c77ab657feff717bed",
+ "seconds": 2.31,
+ "imports": [
+  "PHI1Paper.LocalHomogeneity"
+ ]
+}

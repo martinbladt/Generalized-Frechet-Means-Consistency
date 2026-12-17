@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.EightCrossings",
+ "source": "cedac70f8ca7035dbfc6983610f15ec9ce51738bdadb6934fdf395780b981354",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6eb975f7deb7e76b78a5e69273c9e5c6b811df108f8004aa3919c77c1d0fd6ee",
+ "seconds": 2.8,
+ "imports": [
+  "PHI1Paper.EightSeparation"
+ ]
+}

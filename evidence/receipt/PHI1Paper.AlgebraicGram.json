@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.AlgebraicGram",
+ "source": "5979457e5a3f027eb919cf1125fe41c7e2dbbc9bcbf455e361dab88a5399bb14",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "e166bbe1d523a844289343df2460e75a1b7558d99bf4bb6de7df396198224bd7",
+ "seconds": 1.71,
+ "imports": [
+  "PHI1Paper.AlgebraicLift",
+  "PHI1Paper.CollisionOpenness"
+ ]
+}

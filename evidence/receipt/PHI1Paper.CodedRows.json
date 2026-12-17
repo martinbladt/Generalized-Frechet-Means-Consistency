@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CodedRows",
+ "source": "1cb76c6c8a179d658a9fd65585ff5833c25605a15cc17ad40a9ea711f15314da",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a2ce50dbca21ce2fadb9129d0eff5653c3f0479a9a219bb6a2ed13b8b06efb48",
+ "seconds": 2.48,
+ "imports": [
+  "PHI1Paper.NamedPacking"
+ ]
+}

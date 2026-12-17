@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreePHI1TreeClusterRays",
+ "source": "f44589b4b00502a290fd23464a397a138b9a3ebaca9ce6f06df1c53815e06003",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "2f89b7228d3527693af400152482d72c581f4fdf738a3f1d18c9d6217f691377",
+ "seconds": 2.33,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreePHI1TreeClusterGeometry"
+ ]
+}

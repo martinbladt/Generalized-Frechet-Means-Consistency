@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CanonicalClusterThresholds",
+ "source": "47cd8d5541c1a5f0653ff4c6dc7dcb0df171d67285ad40c6d85eb824ae6fabbd",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "9008ce7b30b347afdb699db62fb2a4a8eeee866f61465295532a3b2072eefdf9",
+ "seconds": 1.66,
+ "imports": [
+  "PHI1ACFree.SourceCellBridge",
+  "PHI1Paper.TreeRayPoints"
+ ]
+}

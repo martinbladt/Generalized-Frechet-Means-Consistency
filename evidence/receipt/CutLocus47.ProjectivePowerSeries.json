@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectivePowerSeries",
+ "source": "cdf9d03b81b2a9804c28abc1dd876fb1b8ed5738d01482f50915d476f0c80f68",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "edd19a392a70aaa61aa462e715eeebac6954d306f15d5e14a52cec135beb6786",
+ "seconds": 82.33,
+ "imports": [
+  "CutLocus47.ProjectiveJacobiFields"
+ ]
+}

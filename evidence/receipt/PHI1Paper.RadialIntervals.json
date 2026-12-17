@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.RadialIntervals",
+ "source": "40937a00d78dbe23b5c6dfaff70f47ce77fae3f90e9dfff44b9e45a92faa3dca",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "63697f430740b08bac09271bb5a970c0d7972ee95d4c1af58c94f5d7fb999538",
+ "seconds": 5.17,
+ "imports": [
+  "PHI1Paper.BasisGrowth",
+  "PHI1Paper.DirectMean"
+ ]
+}

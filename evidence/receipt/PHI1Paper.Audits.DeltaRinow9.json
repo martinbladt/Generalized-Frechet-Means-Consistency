@@ -1,0 +1,15 @@
+{
+ "module": "PHI1Paper.Audits.DeltaRinow9",
+ "source": "c79551d2ebfcb9648f45f497a1902ff62deaee7ce65eb996a1be7cc8e9498d2b",
+ "code": 0,
+ "log": "258b412799a5581a96abd16de301e12f060c02999c5773d7a1de245d78d6efd6",
+ "olean": "99459d771814445c7853bede15a4ac3569d9935bf40546c98f687fe9eb6b668f",
+ "seconds": 3.28,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.BallDescent",
+  "PHI1Paper.BallSequence",
+  "PHI1Paper.CompleteBalls",
+  "PHI1Paper.CompleteGeometry"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.BorelSingleton",
+ "source": "dbf1f3057e885fddab4d750af471877e5281d5e927d97d5a9a6e3cc3cd72f25c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "67722fa2b6996d276d70fa22e91b83d07e7a699d994e33d4e80bdff405681a59",
+ "seconds": 1.42,
+ "imports": [
+  "PHI1ACFree.CutScalars",
+  "PHI1ACFree.Native.ChoiceFreeCutExtendedEquivariance"
+ ]
+}

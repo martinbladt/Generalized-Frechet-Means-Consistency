@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.AtlasTransitions",
+ "source": "b2d44649a3be7eb7a92e0aba4fff7a61688850a9c4727105ab726493ca350b6c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "dda1afad4a9666963eb932fac5a87f4643fe652a71970dd54398d53436045f07",
+ "seconds": 161.61,
+ "imports": [
+  "PHI1Paper.AtlasJoin"
+ ]
+}

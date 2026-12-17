@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutRelationalTruncation",
+ "source": "86d7d70a9fb118ccd25c2437e99c36e94cf3b406a171b6928ae087d25c82d3cb",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3fb9507aecb4cecc1b0bd5a7184b80e806006104bdaf8c69135644d01f5b8ca8",
+ "seconds": 7.63,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutRelationalSimple",
+  "PHI1Paper.Native.ChoiceFreeIntegrableStrongLaw"
+ ]
+}

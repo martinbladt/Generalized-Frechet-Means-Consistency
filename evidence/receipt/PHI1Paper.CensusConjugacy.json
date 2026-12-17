@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CensusConjugacy",
+ "source": "2cf9ef24f64846190cdc2310f5591a80d6f2fed0b9ae067ce940fc3611f3bd09",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1660e62c9a9d4bb1651d163b7b4215c6f8334e3c82d6150e64144574edf2e251",
+ "seconds": 6.23,
+ "imports": [
+  "PHI1Paper.CensusDescent"
+ ]
+}

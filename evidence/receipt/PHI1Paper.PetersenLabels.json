@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.PetersenLabels",
+ "source": "3b788188527317ccc719be987468b68af0928f15f097fe2379431669b53c0199",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "55632f964268a8227669b23c2090264159f5f1edc4675b8c105d45f283e511a3",
+ "seconds": 5.33,
+ "imports": [
+  "PHI1Paper.CrossingRegions",
+  "PHI1Paper.ProperTreeSymmetry",
+  "PHI1Paper.TreeRayCoordinateBridge"
+ ]
+}

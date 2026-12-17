@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ExactThird",
+ "source": "ad9e4a5d0f96e509a3bfeebf296633c8957a470383599cc3ee6034f82c6b4879",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f9fabe35f3a7c7ca7bcc2d91f0df8e1112e0998e6676ca1e1b4f2848dff2f7ed",
+ "seconds": 3.68,
+ "imports": [
+  "PHI1Paper.FourSymmetryTest",
+  "PHI1Paper.WitnessThird"
+ ]
+}

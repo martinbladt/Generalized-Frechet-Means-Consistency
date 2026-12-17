@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutRationalObservation",
+ "source": "1fbcbf53affe5723eccc79f08e9b000024109bfda36c38d18189fff4e5928f1a",
+ "code": 0,
+ "log": "3bc9101acde4fa16f9c418b06b53c208f1467868674514dff2ace0a959745061",
+ "olean": "71b67c5eee486ea93ee2545daa22fd19aa8906b3e4ded066e13b0fa63fb8e30e",
+ "seconds": 4.25,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutThresholdApproximation"
+ ]
+}

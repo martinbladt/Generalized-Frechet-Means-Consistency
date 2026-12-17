@@ -1,0 +1,3 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/Native/Geometry/ChoiceFreeCutCompetitorCapture.lean:95:30: warning: Private declaration `leastEnclosure` accessed publicly; this is allowed only because the `backward.privateInPublic` option is enabled. 
+
+Disable `backward.privateInPublic.warn` to silence this warning.

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.BasisGrowth",
+ "source": "275c69cca627d792c903460e1f7d2a7d3d0b4a86862b376b3d4b4fca7d3ec65b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a1e27e6cc337f0429dc483f34a12cabda81698efb5b6c683fb5b15d257b8acf7",
+ "seconds": 1.73,
+ "imports": [
+  "PHI1Paper.BorelDistanceTools",
+  "PHI1Paper.CompactPoint"
+ ]
+}

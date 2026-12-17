@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.LossLocalLipschitz",
+ "source": "23979835496f82f96db5226813e9370e393a2869dc64ac9ced9ef8f7900cdde4",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "64aacf2e74d3ee7312513f3930bc95fe1463aed3657fdb3884cdf4ae212cd1a0",
+ "seconds": 1.33,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeUniformIntegral",
+  "PHI1Paper.Native.ChoiceFreeCutConvexBalance"
+ ]
+}

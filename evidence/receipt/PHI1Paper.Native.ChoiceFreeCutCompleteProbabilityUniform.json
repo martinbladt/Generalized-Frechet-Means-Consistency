@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutCompleteProbabilityUniform",
+ "source": "95ead79c610b2f4b259bc9e3b1828ed3fefe231a97053ac7e13a8730629fa933",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7f9daf2a42c205e2721e1859c78221f964b1de6e79f596524961648a8336a496",
+ "seconds": 2.16,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutCanonicalFiniteApproximation"
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.OpenSpeed",
+ "source": "44d8cafd02ccf39e6a358f731405d2e877d6618eb189fc808e81f46aeeeabae7",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "46b51ff01c92f3a045761c5226ba21189afc99e9ace03551fb23d62e294a21d9",
+ "seconds": 20.69,
+ "imports": [
+  "PHI1Paper.RawPath"
+ ]
+}

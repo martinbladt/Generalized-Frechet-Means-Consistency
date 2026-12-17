@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ExtendedArea",
+ "source": "adfff46c8723748a0b03b37e514baf6e5d6712312582b91979436a90756e9132",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "72ee6c6373e9dedebb6e827638a1ab3d21613f4fc7721d7e14cf555b5a6297e4",
+ "seconds": 2.65,
+ "imports": [
+  "PHI1Paper.CurveSymmetries"
+ ]
+}

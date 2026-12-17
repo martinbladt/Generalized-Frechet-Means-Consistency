@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveConnection",
+ "source": "544a1d4a94600199ef84217c51de899cf482df7693b1b5a286cf42ff17721a36",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "154a37cb6ff4e38dc293dc97c5428296ef406c28dd981da12eff6f31e33200d0",
+ "seconds": 59.79,
+ "imports": [
+  "CutLocus47.ProjectiveFields"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Audits.DeltaSet9",
+ "source": "1d97cbc16a7f213e5e30ef967202741fcd4430a32d86dd5fdc90f0cbfda319ad",
+ "code": 0,
+ "log": "f481319be1d097bf4c012218716fb43b25ccfd30649ab886e5ebe548d58879f6",
+ "olean": "9f601ea8285ccfdcb987cd4b0c0e44034d08ae74aa512187002e2bef6f9ee64a",
+ "seconds": 1.29,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.MinimizerContinuity",
+  "PHI1Paper.SetPopulation"
+ ]
+}

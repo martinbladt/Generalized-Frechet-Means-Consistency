@@ -1,0 +1,24 @@
+{
+ "module": "PHI1Paper.Audits.DeltaCensus10",
+ "source": "3dbf132581a01a2a3d3c55459d1a8210801a419795df5ca221b172c89c418586",
+ "code": 0,
+ "log": "fac47b9858a0dadfb1c27c3698988f1f76d8bc047e027539e0fa3c283914b894",
+ "olean": "08ca312850586cc3c258e0d437696d29074b7789ffa8ddbc2f2d12a64fe551a7",
+ "seconds": 4.16,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.CensusAll4",
+  "PHI1Paper.CensusAll5",
+  "PHI1Paper.CensusChunks",
+  "PHI1Paper.CensusCodes",
+  "PHI1Paper.CensusConjugacy",
+  "PHI1Paper.CensusDescent",
+  "PHI1Paper.CensusGroups",
+  "PHI1Paper.CensusList4",
+  "PHI1Paper.CensusList5",
+  "PHI1Paper.CensusOrbit4",
+  "PHI1Paper.CensusOrbit5",
+  "PHI1Paper.CensusTable4",
+  "PHI1Paper.CensusTable5"
+ ]
+}

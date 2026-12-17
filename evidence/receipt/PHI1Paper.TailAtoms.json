@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.TailAtoms",
+ "source": "8983e2f1a4b0e8491827aa431f372dd53351f3b787889dda62afd20fefc5b9f6",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "31d05e99b9acd27f851bccf41af3dd5642887321e4ae78fd2025d414a3ff1148",
+ "seconds": 90.84,
+ "imports": [
+  "PHI1Paper.AnnulusMass",
+  "PHI1Paper.AtlasArticle",
+  "PHI1Paper.AtomlessCountableCover"
+ ]
+}

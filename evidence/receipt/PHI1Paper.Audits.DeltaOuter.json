@@ -1,0 +1,21 @@
+{
+ "module": "PHI1Paper.Audits.DeltaOuter",
+ "source": "f362ebb5770f1179f3013171611b487ee80fbdeb0c482f431234d81fa44acb64",
+ "code": 0,
+ "log": "0ecc414c1378a5e311f5cf5f010b4afb8141fb292ef34f2dab2f7a8ef955b688",
+ "olean": "fab136b55b5552d0e2801b826a8218dd598eba81189a519bcaa874448a48d8b4",
+ "seconds": 2.81,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.BisectorBallVolume",
+  "PHI1Paper.CatalogGrid",
+  "PHI1Paper.CatalogPacking",
+  "PHI1Paper.ChartVolumeBounds",
+  "PHI1Paper.CodedRows",
+  "PHI1Paper.DiagonalBudget",
+  "PHI1Paper.GlobalOuterNull",
+  "PHI1Paper.InvariantMean",
+  "PHI1Paper.LocalBallBounds",
+  "PHI1Paper.NamedPacking"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.PolynomialSpecialization",
+ "source": "37d11fa6856a5cf132dc2e47518a694a5de59aa0da882809eff1615fb1054de3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "3a7318b03805560bc566675b3719fccf8718ef7b7ca5752d370011df53eab9bb",
+ "seconds": 4.04,
+ "imports": [
+  "PHI1Paper.QuadraticCoordinates",
+  "PHI1Paper.VaryPolynomial"
+ ]
+}

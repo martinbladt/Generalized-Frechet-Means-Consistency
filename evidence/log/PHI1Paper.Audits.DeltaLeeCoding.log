@@ -1,0 +1,548 @@
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.ChoiceBoundary.allSurjectionsSplit_of_indexedChoice","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.allSurjectionsSplit_of_indexedChoice
+Lee.Constructive.ChoiceBoundary.IndexedChoice.{u} → Lee.Constructive.ChoiceBoundary.AllSurjectionsSplit.{u}
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.allSurjectionsSplit_of_indexedChoice
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.ChoiceBoundary.propositionSetoid","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.propositionSetoid
+Prop → Setoid.{1} Bool
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.propositionSetoid
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.ChoiceBoundary.allSurjectionsSplit_iff_indexedChoice","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.allSurjectionsSplit_iff_indexedChoice
+Iff Lee.Constructive.ChoiceBoundary.AllSurjectionsSplit.{u} Lee.Constructive.ChoiceBoundary.IndexedChoice.{u}
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.allSurjectionsSplit_iff_indexedChoice
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"Lee.Constructive.ChoiceBoundary.excludedMiddle_of_finite_bool_quotients","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.excludedMiddle_of_finite_bool_quotients
+(∀ (s : Setoid.{1} Bool), Finite.{1} (@Quotient.{1} Bool s)) → ∀ (P : Prop), Or P (Not P)
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.excludedMiddle_of_finite_bool_quotients
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"Lee.Constructive.ChoiceBoundary.surjective_finite_product","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.surjective_finite_product
+∀ {I : Type w} [Finite.{w + 1} I] {A : I → Type u} {B : I → Type v} (f : (i : I) → A i → B i),
+  (∀ (i : I), @Function.Surjective.{u + 1, v + 1} (A i) (B i) (f i)) →
+    @Function.Surjective.{max (u + 1) (w + 1), max (v + 1) (w + 1)} ((i : I) → A i) ((i : I) → B i) fun a i => f i (a i)
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.surjective_finite_product
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"Lee.Constructive.ChoiceBoundary.excludedMiddle_of_decidable_bool_quotients","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.excludedMiddle_of_decidable_bool_quotients
+(∀ (s : Setoid.{1} Bool), Nonempty.{1} (DecidableEq.{1} (@Quotient.{1} Bool s))) → ∀ (P : Prop), Or P (Not P)
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.excludedMiddle_of_decidable_bool_quotients
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.ChoiceBoundary.exists_section_fin","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.exists_section_fin
+∀ {A : Type u} {n : Nat} (f : A → Fin n),
+  (∀ (i : Fin n), ∃ a, @Eq.{1} (Fin n) (f a) i) → ∃ s, ∀ (i : Fin n), @Eq.{1} (Fin n) (f (s i)) i
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.exists_section_fin
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.ChoiceBoundary.IndexedChoice","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.IndexedChoice
+Prop
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.IndexedChoice
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"Lee.Constructive.ChoiceBoundary.nonempty_finite_pi","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.nonempty_finite_pi
+∀ {I : Type v} [Finite.{v + 1} I] (B : I → Type u),
+  (∀ (i : I), Nonempty.{u + 1} (B i)) → Nonempty.{max (u + 1) (v + 1)} ((i : I) → B i)
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.nonempty_finite_pi
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.ChoiceBoundary.propositionSetoid._proof_1","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.propositionSetoid._proof_1
+∀ (P : Prop), @Equivalence.{1} Bool fun a b => Or (@Eq.{1} Bool a b) P
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.propositionSetoid._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"Lee.Constructive.ChoiceBoundary.exists_section_finite","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.exists_section_finite
+∀ {A : Type u} {B : Type v} [Finite.{v + 1} B] (f : A → B),
+  @Function.Surjective.{u + 1, v + 1} A B f → ∃ s, @Function.RightInverse.{u + 1, v + 1} A B s f
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.exists_section_finite
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.ChoiceBoundary.AllSurjectionsSplit","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.AllSurjectionsSplit
+Prop
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.AllSurjectionsSplit
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"Lee.Constructive.ChoiceBoundary.exists_finite_witnesses","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.exists_finite_witnesses
+∀ {I : Type v} [Finite.{v + 1} I] (B : I → Type u) (P : (i : I) → B i → Prop),
+  (∀ (i : I), ∃ b, P i b) → ∃ f, ∀ (i : I), P i (f i)
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.exists_finite_witnesses
+ORIGIN_DECLARATION_JSON {"axioms":["propext","Quot.sound"],"declaration":"Lee.Constructive.ChoiceBoundary.propositionSetoid_eq_iff","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.propositionSetoid_eq_iff
+∀ (P : Prop),
+  Iff
+    (@Eq.{1} (@Quotient.{1} Bool (Lee.Constructive.ChoiceBoundary.propositionSetoid P))
+      (@Quotient.mk.{1} Bool (Lee.Constructive.ChoiceBoundary.propositionSetoid P) Bool.false)
+      (@Quotient.mk.{1} Bool (Lee.Constructive.ChoiceBoundary.propositionSetoid P) Bool.true))
+    P
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.propositionSetoid_eq_iff
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.ChoiceBoundary.nonempty_fin_pi","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.nonempty_fin_pi
+∀ {n : Nat} (B : Fin n → Type u), (∀ (i : Fin n), Nonempty.{u + 1} (B i)) → Nonempty.{u + 1} ((i : Fin n) → B i)
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.nonempty_fin_pi
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.ChoiceBoundary.indexedChoice_of_allSurjectionsSplit","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.indexedChoice_of_allSurjectionsSplit
+Lee.Constructive.ChoiceBoundary.AllSurjectionsSplit.{u} → Lee.Constructive.ChoiceBoundary.IndexedChoice.{u}
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.indexedChoice_of_allSurjectionsSplit
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.ChoiceBoundary.exists_fin_witnesses","source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.exists_fin_witnesses
+∀ {n : Nat} (B : Fin n → Type u) (P : (i : Fin n) → B i → Prop),
+  (∀ (i : Fin n), ∃ b, P i b) → ∃ f, ∀ (i : Fin n), P i (f i)
+ORIGIN_TYPE_END Lee.Constructive.ChoiceBoundary.exists_fin_witnesses
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.subtypeEmbedding","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.subtypeEmbedding
+{A : Type u} →
+  Function.Embedding.{u + 1, 1} A Nat →
+    (P : A → Prop) → Function.Embedding.{max 1 (u + 1), 1} (@Subtype.{u + 1} A fun a => P a) Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.subtypeEmbedding
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.countable_list","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.countable_list
+∀ {A : Type u} [Countable.{u + 1} A], Countable.{u + 1} (List.{u} A)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.countable_list
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.unpair_right_le","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.unpair_right_le
+∀ (n : Nat), @LE.le.{0} Nat instLENat (@Prod.snd.{0, 0} Nat Nat (Lee.Constructive.CountableCoding.unpair n)) n
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.unpair_right_le
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.pairEquiv","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.pairEquiv
+Equiv.{1, 1} (Prod.{0, 0} Nat Nat) Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.pairEquiv
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.pairListEncodable","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.pairListEncodable
+Encodable.{0} (List.{0} (Prod.{0, 0} Nat Nat))
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.pairListEncodable
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.encodeNatList_decodeNatList","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.encodeNatList_decodeNatList
+∀ (n : Nat),
+  @Eq.{1} Nat (Lee.Constructive.CountableCoding.encodeNatList (Lee.Constructive.CountableCoding.decodeNatList n)) n
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.encodeNatList_decodeNatList
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.encodeNatList_cons","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.encodeNatList_cons
+∀ (a : Nat) (xs : List.{0} Nat),
+  @Eq.{1} Nat (Lee.Constructive.CountableCoding.encodeNatList (@List.cons.{0} Nat a xs))
+    (Lee.Constructive.CountableCoding.pair a (Lee.Constructive.CountableCoding.encodeNatList xs)).succ
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.encodeNatList_cons
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.subtypeEmbedding._proof_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.subtypeEmbedding._proof_1
+∀ {A : Type u_1} (e : Function.Embedding.{u_1 + 1, 1} A Nat) (P : A → Prop) (x x_1 : @Subtype.{u_1 + 1} A fun a => P a),
+  @Eq.{1} Nat
+      (@DFunLike.coe.{u_1 + 1, u_1 + 1, 1} (Function.Embedding.{u_1 + 1, 1} A Nat) A (fun x => Nat)
+        (@Function.instFunLikeEmbedding.{u_1 + 1, 1} A Nat) e (@Subtype.val.{u_1 + 1} A (fun a => P a) x))
+      (@DFunLike.coe.{u_1 + 1, u_1 + 1, 1} (Function.Embedding.{u_1 + 1, 1} A Nat) A (fun x => Nat)
+        (@Function.instFunLikeEmbedding.{u_1 + 1, 1} A Nat) e (@Subtype.val.{u_1 + 1} A (fun a => P a) x_1)) →
+    @Eq.{u_1 + 1} (@Subtype.{u_1 + 1} A fun x => P x) x x_1
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.subtypeEmbedding._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.unpair_zero","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.unpair_zero
+@Eq.{1} (Prod.{0, 0} Nat Nat)
+  (Lee.Constructive.CountableCoding.unpair (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))
+  (@Prod.mk.{0, 0} Nat Nat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+    (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.unpair_zero
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.decodeNatList","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodeNatList
+Nat → List.{0} Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodeNatList
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.encodeNatList","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.encodeNatList
+List.{0} Nat → Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.encodeNatList
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.encodeNatList_decodeNatListFuel","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.encodeNatList_decodeNatListFuel
+∀ (fuel n : Nat),
+  @LE.le.{0} Nat instLENat n fuel →
+    @Eq.{1} Nat
+      (Lee.Constructive.CountableCoding.encodeNatList (Lee.Constructive.CountableCoding.decodeNatListFuel fuel n)) n
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.encodeNatList_decodeNatListFuel
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.nextPair","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.nextPair
+Prod.{0, 0} Nat Nat → Prod.{0, 0} Nat Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.nextPair
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.right_le_pair","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.right_le_pair
+∀ (a b : Nat), @LE.le.{0} Nat instLENat b (Lee.Constructive.CountableCoding.pair a b)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.right_le_pair
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.decodeNatListFuel_succ_zero","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodeNatListFuel_succ_zero
+∀ (fuel : Nat),
+  @Eq.{1} (List.{0} Nat)
+    (Lee.Constructive.CountableCoding.decodeNatListFuel
+      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) fuel
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+      (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))
+    (@List.nil.{0} Nat)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodeNatListFuel_succ_zero
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.triangular","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.triangular
+Nat → Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.triangular
+ORIGIN_DECLARATION_JSON {"axioms":["Quot.sound"],"declaration":"Lee.Constructive.CountableCoding.equivEncodable","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.equivEncodable
+{A : Type u} → {B : Type v} → Equiv.{u + 1, v + 1} A B → Encodable.{v} B → Encodable.{u} A
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.equivEncodable
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.pair","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.pair
+Nat → Nat → Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.pair
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.decodeNatListFuel.match_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodeNatListFuel.match_1
+(motive : Nat → Sort u_1) →
+  (n : Nat) →
+    (Unit → motive (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))) →
+      ((k : Nat) → motive k.succ) → motive n
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodeNatListFuel.match_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.encodeNatList_nil","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.encodeNatList_nil
+@Eq.{1} Nat (Lee.Constructive.CountableCoding.encodeNatList (@List.nil.{0} Nat))
+  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.encodeNatList_nil
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.length_le_encodeNatList","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.length_le_encodeNatList
+∀ (xs : List.{0} Nat),
+  @LE.le.{0} Nat instLENat (@List.length.{0} Nat xs) (Lee.Constructive.CountableCoding.encodeNatList xs)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.length_le_encodeNatList
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.unpair_succ","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.unpair_succ
+∀ (n : Nat),
+  @Eq.{1} (Prod.{0, 0} Nat Nat)
+    (Lee.Constructive.CountableCoding.unpair
+      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+    (Lee.Constructive.CountableCoding.nextPair (Lee.Constructive.CountableCoding.unpair n))
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.unpair_succ
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.listEmbedding._proof_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.listEmbedding._proof_1
+∀ {A : Type u_1} (e : Function.Embedding.{u_1 + 1, 1} A Nat),
+  @Function.Injective.{u_1 + 1, 1} (List.{u_1} A) Nat fun xs =>
+    Lee.Constructive.CountableCoding.encodeNatList
+      (@List.map.{u_1, 0} A Nat
+        (@DFunLike.coe.{u_1 + 1, u_1 + 1, 1} (Function.Embedding.{u_1 + 1, 1} A Nat) A (fun x => Nat)
+          (@Function.instFunLikeEmbedding.{u_1 + 1, 1} A Nat) e)
+        xs)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.listEmbedding._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.natListEquiv","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.natListEquiv
+Equiv.{1, 1} (List.{0} Nat) Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.natListEquiv
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.finEncodable._proof_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.finEncodable._proof_1
+∀ (n : Nat) (i : Fin n),
+  @Eq.{1} (Option.{0} (Fin n))
+    (@dite.{1} (Option.{0} (Fin n)) (@LT.lt.{0} Nat instLTNat (@Fin.val n i) n) ((@Fin.val n i).decLt n)
+      (fun h => @Option.some.{0} (Fin n) (@Fin.mk n (@Fin.val n i) h)) fun h => @Option.none.{0} (Fin n))
+    (@Option.some.{0} (Fin n) i)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.finEncodable._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.sigmaEncodable","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.sigmaEncodable
+{I : Type u} →
+  {A : I → Type v} → Encodable.{u} I → ((i : I) → Encodable.{v} (A i)) → Encodable.{max v u} (@Sigma.{u, v} I A)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.sigmaEncodable
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.pair_unpair","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.pair_unpair
+∀ (n : Nat),
+  @Eq.{1} Nat
+    (Lee.Constructive.CountableCoding.pair (@Prod.fst.{0, 0} Nat Nat (Lee.Constructive.CountableCoding.unpair n))
+      (@Prod.snd.{0, 0} Nat Nat (Lee.Constructive.CountableCoding.unpair n)))
+    n
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.pair_unpair
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.decodePairList","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodePairList
+Nat → List.{0} (Prod.{0, 0} Nat Nat)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodePairList
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.natEncodable","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.natEncodable
+Encodable.{0} Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.natEncodable
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.pair.eq_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.pair.eq_1
+∀ (a b : Nat),
+  @Eq.{1} Nat (Lee.Constructive.CountableCoding.pair a b)
+    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+      (Lee.Constructive.CountableCoding.triangular
+        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) a b))
+      b)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.pair.eq_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.pair_nextPair","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.pair_nextPair
+∀ (p : Prod.{0, 0} Nat Nat),
+  @Eq.{1} Nat
+    (Lee.Constructive.CountableCoding.pair (@Prod.fst.{0, 0} Nat Nat (Lee.Constructive.CountableCoding.nextPair p))
+      (@Prod.snd.{0, 0} Nat Nat (Lee.Constructive.CountableCoding.nextPair p)))
+    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+      (Lee.Constructive.CountableCoding.pair (@Prod.fst.{0, 0} Nat Nat p) (@Prod.snd.{0, 0} Nat Nat p))
+      (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.pair_nextPair
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.encodePairList","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.encodePairList
+List.{0} (Prod.{0, 0} Nat Nat) → Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.encodePairList
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.encodeNatList_injective","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.encodeNatList_injective
+@Function.Injective.{1, 1} (List.{0} Nat) Nat Lee.Constructive.CountableCoding.encodeNatList
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.encodeNatList_injective
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.encodePairList_decodePairList","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.encodePairList_decodePairList
+∀ (n : Nat),
+  @Eq.{1} Nat (Lee.Constructive.CountableCoding.encodePairList (Lee.Constructive.CountableCoding.decodePairList n)) n
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.encodePairList_decodePairList
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.unpair_pair","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.unpair_pair
+∀ (a b : Nat),
+  @Eq.{1} (Prod.{0, 0} Nat Nat) (Lee.Constructive.CountableCoding.unpair (Lee.Constructive.CountableCoding.pair a b))
+    (@Prod.mk.{0, 0} Nat Nat a b)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.unpair_pair
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.productEmbedding","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.productEmbedding
+{A : Type u} →
+  {B : Type v} →
+    Function.Embedding.{u + 1, 1} A Nat →
+      Function.Embedding.{v + 1, 1} B Nat → Function.Embedding.{max (v + 1) (u + 1), 1} (Prod.{u, v} A B) Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.productEmbedding
+ORIGIN_DECLARATION_JSON {"axioms":["Quot.sound"],"declaration":"Lee.Constructive.CountableCoding.equivEncodable._proof_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.equivEncodable._proof_1
+∀ {A : Type u_1} {B : Type u_2} (e : Equiv.{u_1 + 1, u_2 + 1} A B) (d : Encodable.{u_2} B) (a : A),
+  @Eq.{u_1 + 1} (Option.{u_1} A)
+    (@Option.map.{u_2, u_1} B A
+      (@DFunLike.coe.{max (u_1 + 1) (u_2 + 1), u_2 + 1, u_1 + 1} (Equiv.{u_2 + 1, u_1 + 1} B A) B (fun x => A)
+        (@EquivLike.toFunLike.{max (u_1 + 1) (u_2 + 1), u_2 + 1, u_1 + 1} (Equiv.{u_2 + 1, u_1 + 1} B A) B A
+          (@Equiv.instEquivLike.{u_2 + 1, u_1 + 1} B A))
+        (@Equiv.symm.{u_1 + 1, u_2 + 1} A B e))
+      (@Encodable.decode.{u_2} B d
+        (@Encodable.encode.{u_2} B d
+          (@DFunLike.coe.{max (u_1 + 1) (u_2 + 1), u_1 + 1, u_2 + 1} (Equiv.{u_1 + 1, u_2 + 1} A B) A (fun x => B)
+            (@EquivLike.toFunLike.{max (u_1 + 1) (u_2 + 1), u_1 + 1, u_2 + 1} (Equiv.{u_1 + 1, u_2 + 1} A B) A B
+              (@Equiv.instEquivLike.{u_1 + 1, u_2 + 1} A B))
+            e a))))
+    (@Option.some.{u_1} A a)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.equivEncodable._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.decodeWord_encode","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodeWord_encode
+∀ {A : Type u} (e : Encodable.{u} A) (xs : List.{u} A),
+  @Eq.{u + 1} (Option.{u} (List.{u} A))
+    (@Lee.Constructive.CountableCoding.decodeWord.{u} A e (@List.map.{u, 0} A Nat (@Encodable.encode.{u} A e) xs))
+    (@Option.some.{u} (List.{u} A) xs)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodeWord_encode
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.decodeNatList_surjective","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodeNatList_surjective
+@Function.Surjective.{1, 1} Nat (List.{0} Nat) Lee.Constructive.CountableCoding.decodeNatList
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodeNatList_surjective
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.decodeNatListFuel_encodeNatList","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodeNatListFuel_encodeNatList
+∀ (xs : List.{0} Nat) (fuel : Nat),
+  @LE.le.{0} Nat instLENat (@List.length.{0} Nat xs) fuel →
+    @Eq.{1} (List.{0} Nat)
+      (Lee.Constructive.CountableCoding.decodeNatListFuel fuel (Lee.Constructive.CountableCoding.encodeNatList xs)) xs
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodeNatListFuel_encodeNatList
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.decodePairList_encodePairList","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodePairList_encodePairList
+∀ (xs : List.{0} (Prod.{0, 0} Nat Nat)),
+  @Eq.{1} (List.{0} (Prod.{0, 0} Nat Nat))
+    (Lee.Constructive.CountableCoding.decodePairList (Lee.Constructive.CountableCoding.encodePairList xs)) xs
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodePairList_encodePairList
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.listEmbedding","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.listEmbedding
+{A : Type u} → Function.Embedding.{u + 1, 1} A Nat → Function.Embedding.{u + 1, 1} (List.{u} A) Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.listEmbedding
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.unpair_diagonal","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.unpair_diagonal
+∀ (n b : Nat),
+  @LE.le.{0} Nat instLENat b n →
+    @Eq.{1} (Prod.{0, 0} Nat Nat)
+      (Lee.Constructive.CountableCoding.unpair
+        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (Lee.Constructive.CountableCoding.triangular n)
+          b))
+      (@Prod.mk.{0, 0} Nat Nat (@HSub.hSub.{0, 0, 0} Nat Nat Nat (@instHSub.{0} Nat instSubNat) n b) b)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.unpair_diagonal
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.natListEncodable._proof_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.natListEncodable._proof_1
+∀ (xs : List.{0} Nat),
+  @Eq.{1} (Option.{0} (List.{0} Nat))
+    (@Option.some.{0} (List.{0} Nat)
+      (Lee.Constructive.CountableCoding.decodeNatList (Lee.Constructive.CountableCoding.encodeNatList xs)))
+    (@Option.some.{0} (List.{0} Nat) xs)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.natListEncodable._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.listEncodable","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.listEncodable
+{A : Type u} → Encodable.{u} A → Encodable.{u} (List.{u} A)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.listEncodable
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.sigmaEmbedding","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.sigmaEmbedding
+{I : Type u} →
+  {A : I → Type v} →
+    Function.Embedding.{u + 1, 1} I Nat →
+      ((i : I) → Function.Embedding.{v + 1, 1} (A i) Nat) →
+        Function.Embedding.{max (v + 1) (u + 1), 1} (@Sigma.{u, v} I A) Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.sigmaEmbedding
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.decodeNatListFuel_zero","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodeNatListFuel_zero
+∀ (n : Nat),
+  @Eq.{1} (List.{0} Nat)
+    (Lee.Constructive.CountableCoding.decodeNatListFuel (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) n)
+    (@List.nil.{0} Nat)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodeNatListFuel_zero
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.countable_subtype","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.countable_subtype
+∀ {A : Type u} [Countable.{u + 1} A] (P : A → Prop), Countable.{max 1 (u + 1)} (@Subtype.{u + 1} A fun a => P a)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.countable_subtype
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.countable_product","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.countable_product
+∀ {A : Type u} {B : Type v} [Countable.{u + 1} A] [Countable.{v + 1} B],
+  Countable.{max (v + 1) (u + 1)} (Prod.{u, v} A B)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.countable_product
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.encodePairList_injective","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.encodePairList_injective
+@Function.Injective.{1, 1} (List.{0} (Prod.{0, 0} Nat Nat)) Nat Lee.Constructive.CountableCoding.encodePairList
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.encodePairList_injective
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.unpair","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.unpair
+Nat → Prod.{0, 0} Nat Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.unpair
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.sigmaEncodable._proof_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.sigmaEncodable._proof_1
+∀ {I : Type u_1} {A : I → Type u_2} (e : Encodable.{u_1} I) (f : (i : I) → Encodable.{u_2} (A i))
+  (x : @Sigma.{u_1, u_2} I A),
+  @Eq.{(max u_1 u_2) + 1} (Option.{max u_1 u_2} (@Sigma.{u_1, u_2} I A))
+    (@Option.bind.{u_1, max u_1 u_2} I (@Sigma.{u_1, u_2} I A)
+      (@Encodable.decode.{u_1} I e
+        (@Prod.fst.{0, 0} Nat Nat
+          (Lee.Constructive.CountableCoding.unpair
+            (Lee.Constructive.CountableCoding.pair (@Encodable.encode.{u_1} I e (@Sigma.fst.{u_1, u_2} I A x))
+              (@Encodable.encode.{u_2} (A (@Sigma.fst.{u_1, u_2} I A x)) (f (@Sigma.fst.{u_1, u_2} I A x))
+                (@Sigma.snd.{u_1, u_2} I A x))))))
+      fun i =>
+      @Option.map.{u_2, max u_1 u_2} (A i) (@Sigma.{u_1, u_2} I A) (@Sigma.mk.{u_1, u_2} I A i)
+        (@Encodable.decode.{u_2} (A i) (f i)
+          (@Prod.snd.{0, 0} Nat Nat
+            (Lee.Constructive.CountableCoding.unpair
+              (Lee.Constructive.CountableCoding.pair (@Encodable.encode.{u_1} I e (@Sigma.fst.{u_1, u_2} I A x))
+                (@Encodable.encode.{u_2} (A (@Sigma.fst.{u_1, u_2} I A x)) (f (@Sigma.fst.{u_1, u_2} I A x))
+                  (@Sigma.snd.{u_1, u_2} I A x)))))))
+    (@Option.some.{max u_1 u_2} (@Sigma.{u_1, u_2} I A) x)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.sigmaEncodable._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.countable_sigma_of_encodings","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.countable_sigma_of_encodings
+∀ {I : Type u} {A : I → Type v} (e : Function.Embedding.{u + 1, 1} I Nat)
+  (f : (i : I) → Function.Embedding.{v + 1, 1} (A i) Nat), Countable.{max (v + 1) (u + 1)} (@Sigma.{u, v} I A)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.countable_sigma_of_encodings
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.finEncodable","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.finEncodable
+(n : Nat) → Encodable.{0} (Fin n)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.finEncodable
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.decodeNatListFuel","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodeNatListFuel
+Nat → Nat → List.{0} Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodeNatListFuel
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.productEmbedding._proof_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.productEmbedding._proof_1
+∀ {A : Type u_1} {B : Type u_2} (e : Function.Embedding.{u_1 + 1, 1} A Nat) (f : Function.Embedding.{u_2 + 1, 1} B Nat),
+  @Function.Injective.{max (u_1 + 1) (u_2 + 1), 1} (Prod.{u_1, u_2} A B) Nat fun p =>
+    Lee.Constructive.CountableCoding.pair
+      (@DFunLike.coe.{u_1 + 1, u_1 + 1, 1} (Function.Embedding.{u_1 + 1, 1} A Nat) A (fun x => Nat)
+        (@Function.instFunLikeEmbedding.{u_1 + 1, 1} A Nat) e (@Prod.fst.{u_1, u_2} A B p))
+      (@DFunLike.coe.{u_2 + 1, u_2 + 1, 1} (Function.Embedding.{u_2 + 1, 1} B Nat) B (fun x => Nat)
+        (@Function.instFunLikeEmbedding.{u_2 + 1, 1} B Nat) f (@Prod.snd.{u_1, u_2} A B p))
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.productEmbedding._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.triangular_zero","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.triangular_zero
+@Eq.{1} Nat (Lee.Constructive.CountableCoding.triangular (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))
+  (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.triangular_zero
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.natEncodable._proof_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.natEncodable._proof_1
+∀ (x : Nat), @Eq.{1} (Option.{0} Nat) (@Option.some.{0} Nat x) (@Option.some.{0} Nat x)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.natEncodable._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.pairListEncodable._proof_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.pairListEncodable._proof_1
+∀ (xs : List.{0} (Prod.{0, 0} Nat Nat)),
+  @Eq.{1} (Option.{0} (List.{0} (Prod.{0, 0} Nat Nat)))
+    (@Option.some.{0} (List.{0} (Prod.{0, 0} Nat Nat))
+      (Lee.Constructive.CountableCoding.decodePairList (Lee.Constructive.CountableCoding.encodePairList xs)))
+    (@Option.some.{0} (List.{0} (Prod.{0, 0} Nat Nat)) xs)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.pairListEncodable._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.decodePairList_surjective","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodePairList_surjective
+@Function.Surjective.{1, 1} Nat (List.{0} (Prod.{0, 0} Nat Nat)) Lee.Constructive.CountableCoding.decodePairList
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodePairList_surjective
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.pairEquiv._proof_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.pairEquiv._proof_1
+∀ (p : Prod.{0, 0} Nat Nat),
+  @Eq.{1} (Prod.{0, 0} Nat Nat)
+    (Lee.Constructive.CountableCoding.unpair
+      ((fun p => Lee.Constructive.CountableCoding.pair (@Prod.fst.{0, 0} Nat Nat p) (@Prod.snd.{0, 0} Nat Nat p)) p))
+    p
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.pairEquiv._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.decodeWord","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodeWord
+{A : Type u} → Encodable.{u} A → List.{0} Nat → Option.{u} (List.{u} A)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodeWord
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.pairListEquiv","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.pairListEquiv
+Equiv.{1, 1} (List.{0} (Prod.{0, 0} Nat Nat)) Nat
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.pairListEquiv
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.triangular_succ","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.triangular_succ
+∀ (n : Nat),
+  @Eq.{1} Nat
+    (Lee.Constructive.CountableCoding.triangular
+      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (Lee.Constructive.CountableCoding.triangular n)
+        n)
+      (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.triangular_succ
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.pair_eq_pair","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.pair_eq_pair
+∀ {a b c d : Nat},
+  Iff (@Eq.{1} Nat (Lee.Constructive.CountableCoding.pair a b) (Lee.Constructive.CountableCoding.pair c d))
+    (And (@Eq.{1} Nat a c) (@Eq.{1} Nat b d))
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.pair_eq_pair
+ORIGIN_DECLARATION_JSON {"axioms":[],"declaration":"Lee.Constructive.CountableCoding.decodeNatListFuel_succ_succ","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodeNatListFuel_succ_succ
+∀ (fuel n : Nat),
+  @Eq.{1} (List.{0} Nat)
+    (Lee.Constructive.CountableCoding.decodeNatListFuel
+      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) fuel
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) n
+        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+    (@List.cons.{0} Nat (@Prod.fst.{0, 0} Nat Nat (Lee.Constructive.CountableCoding.unpair n))
+      (Lee.Constructive.CountableCoding.decodeNatListFuel fuel
+        (@Prod.snd.{0, 0} Nat Nat (Lee.Constructive.CountableCoding.unpair n))))
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodeNatListFuel_succ_succ
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.natListEncodable","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.natListEncodable
+Encodable.{0} (List.{0} Nat)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.natListEncodable
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.sigmaEmbedding._proof_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.sigmaEmbedding._proof_1
+∀ {I : Type u_1} {A : I → Type u_2} (e : Function.Embedding.{u_1 + 1, 1} I Nat)
+  (f : (i : I) → Function.Embedding.{u_2 + 1, 1} (A i) Nat),
+  @Function.Injective.{max (u_1 + 1) (u_2 + 1), 1} (@Sigma.{u_1, u_2} I A) Nat fun x =>
+    Lee.Constructive.CountableCoding.pair
+      (@DFunLike.coe.{u_1 + 1, u_1 + 1, 1} (Function.Embedding.{u_1 + 1, 1} I Nat) I (fun x => Nat)
+        (@Function.instFunLikeEmbedding.{u_1 + 1, 1} I Nat) e (@Sigma.fst.{u_1, u_2} I A x))
+      (@DFunLike.coe.{u_2 + 1, u_2 + 1, 1} (Function.Embedding.{u_2 + 1, 1} (A (@Sigma.fst.{u_1, u_2} I A x)) Nat)
+        (A (@Sigma.fst.{u_1, u_2} I A x)) (fun x => Nat)
+        (@Function.instFunLikeEmbedding.{u_2 + 1, 1} (A (@Sigma.fst.{u_1, u_2} I A x)) Nat)
+        (f (@Sigma.fst.{u_1, u_2} I A x)) (@Sigma.snd.{u_1, u_2} I A x))
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.sigmaEmbedding._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.listEncodable._proof_1","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.listEncodable._proof_1
+∀ {A : Type u_1} (e : Encodable.{u_1} A) (xs : List.{u_1} A),
+  @Eq.{u_1 + 1} (Option.{u_1} (List.{u_1} A))
+    (@Lee.Constructive.CountableCoding.decodeWord.{u_1} A e
+      (Lee.Constructive.CountableCoding.decodeNatList
+        (Lee.Constructive.CountableCoding.encodeNatList (@List.map.{u_1, 0} A Nat (@Encodable.encode.{u_1} A e) xs))))
+    (@Option.some.{u_1} (List.{u_1} A) xs)
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.listEncodable._proof_1
+ORIGIN_DECLARATION_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.decodeNatList_encodeNatList","source_module":"Lee.Constructive.CountableCoding"}
+ORIGIN_TYPE_BEGIN Lee.Constructive.CountableCoding.decodeNatList_encodeNatList
+∀ (xs : List.{0} Nat),
+  @Eq.{1} (List.{0} Nat)
+    (Lee.Constructive.CountableCoding.decodeNatList (Lee.Constructive.CountableCoding.encodeNatList xs)) xs
+ORIGIN_TYPE_END Lee.Constructive.CountableCoding.decodeNatList_encodeNatList
+ORIGIN_MODULE_JSON {"declaration_count":17,"source_module":"Lee.Constructive.ChoiceBoundary"}
+ORIGIN_MODULE_JSON {"declaration_count":70,"source_module":"Lee.Constructive.CountableCoding"}
+ENDPOINT_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.ChoiceBoundary.exists_fin_witnesses"}
+ENDPOINT_TYPE_BEGIN Lee.Constructive.ChoiceBoundary.exists_fin_witnesses
+∀ {n : Nat} (B : Fin n → Type u) (P : (i : Fin n) → B i → Prop),
+  (∀ (i : Fin n), ∃ b, P i b) → ∃ f, ∀ (i : Fin n), P i (f i)
+ENDPOINT_TYPE_END Lee.Constructive.ChoiceBoundary.exists_fin_witnesses
+ENDPOINT_JSON {"axioms":["propext"],"declaration":"Lee.Constructive.CountableCoding.unpair_pair"}
+ENDPOINT_TYPE_BEGIN Lee.Constructive.CountableCoding.unpair_pair
+∀ (a b : Nat),
+  @Eq.{1} (Prod.{0, 0} Nat Nat) (Lee.Constructive.CountableCoding.unpair (Lee.Constructive.CountableCoding.pair a b))
+    (@Prod.mk.{0, 0} Nat Nat a b)
+ENDPOINT_TYPE_END Lee.Constructive.CountableCoding.unpair_pair
+PHI1_CONTINUATION_AUDIT_PASSED PHI1Paper.Audits.DeltaLeeCoding
+PHI1_AUDIT_ENGINE_STARTED PHI1Paper.Audits.DeltaLeeCoding

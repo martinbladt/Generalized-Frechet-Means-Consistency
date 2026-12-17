@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.LocalSymmetricMean",
+ "source": "4d6ff4c6297cdc9e7ebb3861e82976f05f7cdb91f222755d58ab12fc8d7355f3",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f93a337eefce7e28e393f9c01d86d926e5d6eb730ff0211096c05a7f53031950",
+ "seconds": 2.07,
+ "imports": [
+  "PHI1Paper.PatchVolume"
+ ]
+}

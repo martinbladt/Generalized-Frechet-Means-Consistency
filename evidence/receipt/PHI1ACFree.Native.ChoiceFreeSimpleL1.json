@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.Native.ChoiceFreeSimpleL1",
+ "source": "29d507a19885641c4cfc83e8178ac43ac713119585fa61be0930b1876e69e590",
+ "code": 0,
+ "log": "ff8935e4af95dee9c455937736c2670b86835a33ca1de4970f02046816b95ce5",
+ "olean": "c61187e3a3fb448c388d0f24a254416cebd0fe483005c1905bba6e0072f8ab2d",
+ "seconds": 2.31,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeUniformIntegral"
+ ]
+}

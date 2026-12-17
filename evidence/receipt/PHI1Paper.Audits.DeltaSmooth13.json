@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Audits.DeltaSmooth13",
+ "source": "4d2668d08a73e0b28763854f422c82b3fbd865c196b75199c27f89c0ab9d0a53",
+ "code": 0,
+ "log": "c010faa59ed7b677a20abf2192b319a15d2fa1d8d93ad8680d7f9cef3e11a69b",
+ "olean": "eec7c378ba1effe7d9ff10b2aff5d3396fe51ab810442544cc2419a78279e925",
+ "seconds": 42.44,
+ "imports": [
+  "PHI1ACFree.Audits.Engine",
+  "PHI1Paper.SmoothPaths"
+ ]
+}

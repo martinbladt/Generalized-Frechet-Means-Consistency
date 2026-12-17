@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.Audits.DeltaLeeCoding",
+ "source": "0433101188a6deeff39d89d7fb7767418f8d532cb973b2ff2efa779b182f6365",
+ "code": 0,
+ "log": "7a55db6f00756e111c4aac7cc6ffd52f28b575000bf9b96f48255ded868254bf",
+ "olean": "c3633a0f0a8d1ddb340a354917522f8ca2f2453ab8451a57d381e42d7b6ff65f",
+ "seconds": 1.72,
+ "imports": [
+  "Lee.Constructive.ChoiceBoundary",
+  "Lee.Constructive.CountableCoding",
+  "PHI1ACFree.Audits.Engine"
+ ]
+}

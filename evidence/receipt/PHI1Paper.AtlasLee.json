@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.AtlasLee",
+ "source": "e6400d3d5ade6cea4f605c7dc9ed54bf3de508b0fd84704c681022d4dad162e5",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "83dea97168ed64222c69aac904728df1b55ffd18f6d105028972e9207db835da",
+ "seconds": 44.7,
+ "imports": [
+  "Lee.BundleAtlas",
+  "PHI1Paper.AtlasIsometry"
+ ]
+}

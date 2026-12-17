@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ExtrapolationBounds",
+ "source": "cfc91413de53e2f2fafef49f879c7d977a373a711d1563f3c4b4a5f8681bd23f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "b0e3f588df50aee178738e109a9cb8966e84eaeed5e8ea9c557e1ce3e7fc7d66",
+ "seconds": 4.11,
+ "imports": [
+  "PHI1Paper.LocalExtrapolation"
+ ]
+}

@@ -1,0 +1,5 @@
+/workspace/scratch/c42cc72237ec/work/src/PHI1Paper/RoundInvariantProbability.lean:114:9: warning: Variable name `y` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`

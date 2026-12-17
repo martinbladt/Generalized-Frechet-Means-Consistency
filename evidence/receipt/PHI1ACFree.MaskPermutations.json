@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.MaskPermutations",
+ "source": "fe9e71d1911fb5fe083ee787ff7a2e07397a0d437cd52034c3dd5aeccc615971",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "d446b42be2f05cc2d5e492dc1d3aa317133f963691c40c4de2bb795690603dab",
+ "seconds": 1.2,
+ "imports": [
+  "PHI1ACFree.MaskCounting",
+  "PHI1Equivariance.PermutationAction"
+ ]
+}

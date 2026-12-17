@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.EightCollisions",
+ "source": "0d02cce274ff0d20ab25a6ed31d73f599c704da28fb2ad4273c16739c2824212",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "932d7a39fb24ab33ac121a180b730614c3d1ef0c9e0104faa04d6b44a8c0715c",
+ "seconds": 6.89,
+ "imports": [
+  "PHI1Paper.CurveSymmetries",
+  "PHI1Paper.EightCrossings",
+  "PHI1Paper.TreeSourceCompactness"
+ ]
+}

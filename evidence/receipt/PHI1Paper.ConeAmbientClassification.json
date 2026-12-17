@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.ConeAmbientClassification",
+ "source": "1f5d80b1256efcd27193b3afe39e5ca7bff4a8b4e491d9502d22596e54195a9e",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4d58390c75a94535ffdd0fd32d1b9c8a9fe8d50f773a6f8b3d21bc06e0135791",
+ "seconds": 2.63,
+ "imports": [
+  "PHI1Paper.ConeFiniteGram",
+  "PHI1Paper.ProjectiveAmbientClassification"
+ ]
+}

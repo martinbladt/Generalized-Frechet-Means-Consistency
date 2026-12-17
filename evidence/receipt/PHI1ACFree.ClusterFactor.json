@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.ClusterFactor",
+ "source": "03b83b7b63a1b6edad6cba4a2c0a1cf5d5bed49e4f287b6bec5711f4c3dde641",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "c2a54321b784668a6b42c00ea1a00c4881bf235563edb49f93c1c37a07a2797e",
+ "seconds": 1.65,
+ "imports": [
+  "PHI1ACFree.CutCoordinates",
+  "PHI1ACFree.IndexedCompletion"
+ ]
+}

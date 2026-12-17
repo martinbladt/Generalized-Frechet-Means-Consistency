@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.ClusterHeights",
+ "source": "b58690f82f064fc04e831d482811ac069ed1b0fc17a2aa5b60dd7baf7d77babe",
+ "code": 0,
+ "log": "349280603065a728c127aeca00e4c45c74a0ac6790f8626d0e72a9f007ae5dd2",
+ "olean": "605166bbc5e10d224d0f56a1b857ec7a4f2c1caf3b9d2bf547b80a5bc1edc7a5",
+ "seconds": 2.6,
+ "imports": [
+  "PHI1ACFree.MaskStructure"
+ ]
+}

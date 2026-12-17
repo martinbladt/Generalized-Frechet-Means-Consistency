@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.TrigTaylor",
+ "source": "0e02d658ebe273c6becd22a866fdbdc8b46f30900c1e88dfe41cc4ffba3a2878",
+ "code": 0,
+ "log": "121908e7f416bd9ce8ca7655063cdc6cfcea24f6b64060b58d94a2a3311d5235",
+ "olean": "6b3c5d9a9b613eb7fbae2aa148908af1dd212c985a7c6b0617753029733335b5",
+ "seconds": 3.1,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeExpTaylorAddition"
+ ]
+}

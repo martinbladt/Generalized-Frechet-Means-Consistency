@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.CensusDescent",
+ "source": "5942bcaff1783ac8d6546588211c871ad24aa084e7a0cb4de3ca8f7d08b618af",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "a7672682a18212772e2ba0385a0f156db704dc132d3d2c6394bd580d4df9ece4",
+ "seconds": 3.59,
+ "imports": [
+  "PHI1Paper.CensusGroups",
+  "PHI1Paper.RayConverse"
+ ]
+}

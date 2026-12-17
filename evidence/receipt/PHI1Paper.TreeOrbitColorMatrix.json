@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.TreeOrbitColorMatrix",
+ "source": "6e111657946f765d050b011af3fe42420c58086abe52d7444017d49f3077ec10",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "1e7820f89614713e8f988bce434a0b25bd7021cadef633a6c3de61c83f5a342b",
+ "seconds": 1.48,
+ "imports": [
+  "PHI1Paper.FiniteOrbitColors",
+  "PHI1Paper.TreeFreePairClosure"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.UniformErrorSuprema",
+ "source": "6471b91a9934abe5ff0c81668dad595c6e019a59b9365ec391219968cdf9ad16",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "4153fe2062f4d0dff58148b02a2c814453973b824ed0b731158d6b39fec374b9",
+ "seconds": 2.2,
+ "imports": [
+  "PHI1Paper.CenteredConsistency",
+  "PHI1Paper.ExtendedBounds",
+  "PHI1Paper.FixedConsistency"
+ ]
+}

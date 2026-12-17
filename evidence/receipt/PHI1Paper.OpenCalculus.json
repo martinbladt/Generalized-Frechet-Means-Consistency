@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.OpenCalculus",
+ "source": "2cf419f6ce25765cd2f53f72e9fdd9614dd03274a8e1a0d8e881b973788e1586",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0d7c7832937bb5967ee368153486471a835985fb90474fcd2077bdde7fb34e86",
+ "seconds": 89.88,
+ "imports": [
+  "PHI1Paper.RawPath"
+ ]
+}

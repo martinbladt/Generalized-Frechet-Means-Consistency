@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.ContractionSites",
+ "source": "9d32294fc3446653f69d448f1ca8bb30fef6d3cdfaef8d0917aa1d99098a118c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "fe9a6681f20f8f0becaec421476c7f9f722e73041bfe7a2e2c765c0cf026d52a",
+ "seconds": 3.56,
+ "imports": [
+  "PHI1Paper.ExtrapolationBounds"
+ ]
+}

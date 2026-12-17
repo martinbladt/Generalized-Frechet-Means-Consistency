@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.PerturbedLinearCounterexample",
+ "source": "452d82cb81f86ce4bd7c4122698f14977b760c167e40317905d6166cc586122c",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "11447d25d0addea5ebc2d7eed1389bff56b11ca2aec3685435af23944573c681",
+ "seconds": 4.39,
+ "imports": [
+  "PHI1Paper.LossSequenceCompact",
+  "PHI1Paper.TwoPointScaleInvariance"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.GeneralTreeGram",
+ "source": "a1dac767498a26c961f00d08ac9dde22ea33d46ab11407d37e99afae64447d8a",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "f211f28e3169e7751192aa0599d4da14f2ae48b1241af860f8babff5e952595a",
+ "seconds": 2.28,
+ "imports": [
+  "PHI1Paper.ProperTreeCoordinates",
+  "PHI1Paper.SharpGramFactor"
+ ]
+}

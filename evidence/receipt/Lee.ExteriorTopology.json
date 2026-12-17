@@ -1,0 +1,11 @@
+{
+ "module": "Lee.ExteriorTopology",
+ "source": "69e97adbfe339d70f3d50a0fc5bfb7e265f86f204e7fea45b651e72b5425314b",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0a1d74cc86de5fe55dd9133603fa06c2ca0642d62ab040a7e2669d37ca771c19",
+ "seconds": 30.27,
+ "imports": [
+  "Lee.LocalCoordinates"
+ ]
+}

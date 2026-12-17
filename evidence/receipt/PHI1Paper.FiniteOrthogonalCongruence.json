@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.FiniteOrthogonalCongruence",
+ "source": "85c7ee35189f0b09426ce25accd205370ebc65157b4a5040f5db8ff9edf9b454",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6753d5db3477deda0c555ade0d7159e69410360d935acf835beb90830e30d5ca",
+ "seconds": 3.14,
+ "imports": [
+  "PHI1Paper.ConeGramClassification"
+ ]
+}

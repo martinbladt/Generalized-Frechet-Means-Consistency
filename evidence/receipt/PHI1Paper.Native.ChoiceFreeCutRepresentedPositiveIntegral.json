@@ -1,0 +1,12 @@
+{
+ "module": "PHI1Paper.Native.ChoiceFreeCutRepresentedPositiveIntegral",
+ "source": "7e2a55f79efb4991f981f35e908a4857f8d4731619fa7169157328c6c3ad2549",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "7220d7f466ed91bc3eb7561a8f50398df4d64c5353f6e71c8bd77207c4eee319",
+ "seconds": 1.62,
+ "imports": [
+  "PHI1Paper.Native.ChoiceFreeCutPositiveIntegralSymmetry",
+  "PHI1Paper.Native.ChoiceFreeCutRelationalQuantization"
+ ]
+}

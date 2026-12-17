@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveNormalMaps",
+ "source": "7b1bb13b697c239b0806cca5979fa8bef7395a529ae987e03d9928fddc95548d",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "85fac8a7f9c37995839920ec8acffeedf81e0892149f065ad909af2fe261a262",
+ "seconds": 91.86,
+ "imports": [
+  "CutLocus47.ProjectivePowerSeries"
+ ]
+}

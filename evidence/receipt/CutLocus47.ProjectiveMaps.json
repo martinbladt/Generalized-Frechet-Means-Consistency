@@ -1,0 +1,11 @@
+{
+ "module": "CutLocus47.ProjectiveMaps",
+ "source": "7ccf185789d826ba6457b771b8f8974b4039a14c4a42146e4160c6c302f32246",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "99556ba81ef32f6441cc08d6fd59e1965c38d861c3479ae49f8c2f8b3398ec16",
+ "seconds": 5.89,
+ "imports": [
+  "CutLocus47.ProjectiveSymmetry"
+ ]
+}

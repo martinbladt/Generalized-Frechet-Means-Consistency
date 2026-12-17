@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.CauchyIntervalDensity",
+ "source": "12a46810d7c9e3a397705c6382fdded44fb0182ad3a47b44346bee0e1019d493",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "62008fb396a3f2310f67b126f21368e7418dbf841e097ab3e42350c37f697e64",
+ "seconds": 2.62,
+ "imports": [
+  "PHI1Paper.BorelDistanceTools",
+  "PHI1Paper.LossWindowCompletion",
+  "PHI1Paper.TrigPi"
+ ]
+}

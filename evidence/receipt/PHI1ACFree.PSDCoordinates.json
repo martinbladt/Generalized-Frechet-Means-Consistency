@@ -1,0 +1,11 @@
+{
+ "module": "PHI1ACFree.PSDCoordinates",
+ "source": "774aea40c6c1d6eaac9dd19d897c63904b9c5aea8069173c4183372cb7ab4f6f",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "adcf0a9863bbef3556a6fe367fbb0d7defb40da5062868d2755532c59c32f0d7",
+ "seconds": 1.53,
+ "imports": [
+  "PHI1ACFree.PSDGram"
+ ]
+}

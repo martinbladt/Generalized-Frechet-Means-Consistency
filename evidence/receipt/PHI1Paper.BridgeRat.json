@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.BridgeRat",
+ "source": "149860a3a28c2172946497c895c97982f6f91a2fc2122b26c8333cc18db26ecb",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6fc0354a5d59c1f6ab282eb53c9f35b607c3d64c96ae8ee8590c10a6a0d3feaf",
+ "seconds": 1.86,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeRational"
+ ]
+}

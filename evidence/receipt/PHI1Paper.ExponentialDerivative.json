@@ -1,0 +1,13 @@
+{
+ "module": "PHI1Paper.ExponentialDerivative",
+ "source": "6483bbbef6914780dcf034f6e54018f4f13e097f482cb1344c5ad5581f32ef20",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "6fe5fc121773660d230e05ce4ea0e5d12070612c098ace83bdc12a794255f109",
+ "seconds": 4.81,
+ "imports": [
+  "PHI1ACFree.Native.ChoiceFreeCutPowerLoss",
+  "PHI1ACFree.Native.ChoiceFreeUniformIntegral",
+  "PHI1ACFree.Native.Geometry.ChoiceFreeCutEuclidean"
+ ]
+}

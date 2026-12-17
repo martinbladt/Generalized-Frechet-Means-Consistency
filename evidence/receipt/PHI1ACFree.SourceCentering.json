@@ -1,0 +1,12 @@
+{
+ "module": "PHI1ACFree.SourceCentering",
+ "source": "692f2835f37ff7bba8bf1182133c44ab496e946638696bffb4dd17376879f8c5",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "8fb064e16b154a7da63045ea7b9d0cb7a957c23a0d2541e8046e84bb22dd1db7",
+ "seconds": 2.91,
+ "imports": [
+  "PHI1ACFree.ClusterFactor",
+  "PHI1ACFree.NativeClusterCoefficients"
+ ]
+}

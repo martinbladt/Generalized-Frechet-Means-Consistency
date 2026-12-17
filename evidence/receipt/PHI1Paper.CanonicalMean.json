@@ -1,0 +1,11 @@
+{
+ "module": "PHI1Paper.CanonicalMean",
+ "source": "536af7e17273f903a15accfa0e4f077a29d0f302fc92c84b075069ac75ffb598",
+ "code": 0,
+ "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "olean": "0a388c9cdb16126ea7b20b2f6bf0ade1f6ed1cf07f6e1b3cf37228fea2b43ca7",
+ "seconds": 2.52,
+ "imports": [
+  "PHI1Paper.MeanFunction"
+ ]
+}
